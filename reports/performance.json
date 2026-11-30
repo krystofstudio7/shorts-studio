@@ -205,7 +205,7 @@
     "instagram_id": "17915985711490597",
     "facebook_id": "2902894553403164",
     "yt": {
-      "views": 1040,
+      "views": 1041,
       "likes": 18,
       "comments": 0,
       "shares": 0,
@@ -308,8 +308,8 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "view_pct": 48.32,
-      "view_sec": 23.0,
+      "view_pct": 45.61,
+      "view_sec": 21.0,
       "subs": 0
     },
     "ig": {
@@ -337,11 +337,11 @@
     "instagram_id": "17970217050238710",
     "facebook_id": "1148880771205444",
     "yt": {
-      "views": 56,
+      "views": 55,
       "likes": 1,
       "comments": 0,
       "shares": 0,
-      "view_pct": 47.81,
+      "view_pct": 46.71,
       "view_sec": 21.0,
       "subs": 1
     },
@@ -374,7 +374,7 @@
       "likes": 5,
       "comments": 0,
       "shares": 0,
-      "view_pct": 62.17,
+      "view_pct": 62.13000000000001,
       "view_sec": 16.0,
       "subs": 0
     },
@@ -403,12 +403,12 @@
     "instagram_id": "18122603902953404",
     "facebook_id": "1789622975470294",
     "yt": {
-      "views": 109,
+      "views": 111,
       "likes": 1,
       "comments": 0,
       "shares": 0,
-      "view_pct": 39.87,
-      "view_sec": 16.0,
+      "view_pct": 37.45,
+      "view_sec": 15.0,
       "subs": 0
     },
     "ig": {
@@ -436,9 +436,13 @@
     "instagram_id": "18057214076592998",
     "facebook_id": "1440262884427623",
     "yt": {
-      "views": 632,
-      "likes": 7,
-      "comments": 0
+      "views": 770,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 58.160000000000004,
+      "view_sec": 20.0,
+      "subs": 0
     },
     "ig": {
       "views": 117,
@@ -465,9 +469,13 @@
     "instagram_id": "18159718522588104",
     "facebook_id": "1149929831350587",
     "yt": {
-      "views": 441,
-      "likes": 1,
-      "comments": 0
+      "views": 934,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 62.63999999999999,
+      "view_sec": 23.0,
+      "subs": 0
     },
     "ig": {
       "views": 111,
@@ -483,6 +491,39 @@
       "hook_score": 39,
       "screen_hook": "Five heads in a row. Next?",
       "est_seconds": 35,
+      "loop": false
+    }
+  },
+  {
+    "channel": "mind-mites",
+    "id": "brain-test-017",
+    "title": "Brain Test #17: Same choice, different words 🐛",
+    "youtube_id": "ZTsF8sXYgt8",
+    "instagram_id": "18118711745113740",
+    "facebook_id": "1179332018372420",
+    "yt": {
+      "views": 623,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 69.26,
+      "view_sec": 27.0,
+      "subs": 1
+    },
+    "ig": {
+      "views": 139,
+      "reach": 118,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 9517
+    },
+    "episode": {
+      "hook": "A disease threatens six hundred people. Plan A saves two hundred for sure.",
+      "hook_score": 48,
+      "screen_hook": "Same facts. Opposite choices.",
+      "est_seconds": 39,
       "loop": false
     }
   },
@@ -795,8 +836,8 @@
       "likes": 2,
       "comments": 0,
       "shares": 0,
-      "view_pct": 87.47,
-      "view_sec": 37.0,
+      "view_pct": 83.47,
+      "view_sec": 35.0,
       "subs": 0
     },
     "ig": {
@@ -833,13 +874,13 @@
       "subs": 0
     },
     "ig": {
-      "views": 125,
+      "views": 126,
       "reach": 114,
       "shares": 0,
       "saved": 1,
       "likes": 2,
       "comments": 0,
-      "ig_reels_avg_watch_time": 10193
+      "ig_reels_avg_watch_time": 10123
     },
     "episode": {
       "hook": "He held his traitors' letters. He never read them.",
@@ -860,9 +901,9 @@
       "views": 53,
       "likes": 4,
       "comments": 0,
-      "shares": 0,
-      "view_pct": 57.440000000000005,
-      "view_sec": 24.0,
+      "shares": 2,
+      "view_pct": 73.51,
+      "view_sec": 31.0,
       "subs": 1
     },
     "ig": {
@@ -890,12 +931,12 @@
     "instagram_id": "17994384552064576",
     "facebook_id": "1022966384179899",
     "yt": {
-      "views": 249,
+      "views": 250,
       "likes": 6,
       "comments": 0,
       "shares": 0,
-      "view_pct": 71.94,
-      "view_sec": 28.0,
+      "view_pct": 73.64,
+      "view_sec": 29.0,
       "subs": 1
     },
     "ig": {
@@ -923,18 +964,22 @@
     "instagram_id": "17890680282485238",
     "facebook_id": "1685284366566938",
     "yt": {
-      "views": 556,
+      "views": 594,
       "likes": 14,
-      "comments": 0
+      "comments": 0,
+      "shares": 2,
+      "view_pct": 75.28,
+      "view_sec": 32.0,
+      "subs": 1
     },
     "ig": {
-      "views": 116,
+      "views": 118,
       "reach": 102,
       "shares": 0,
       "saved": 2,
       "likes": 5,
       "comments": 0,
-      "ig_reels_avg_watch_time": 8289
+      "ig_reels_avg_watch_time": 8154
     },
     "episode": {
       "hook": "Every morning, Rome's emperor expected the worst people.",
@@ -952,18 +997,22 @@
     "instagram_id": "18131827106483823",
     "facebook_id": "2297340114168673",
     "yt": {
-      "views": 497,
-      "likes": 18,
-      "comments": 0
+      "views": 673,
+      "likes": 23,
+      "comments": 0,
+      "shares": 2,
+      "view_pct": 100.73,
+      "view_sec": 43.0,
+      "subs": 0
     },
     "ig": {
-      "views": 38,
-      "reach": 34,
+      "views": 48,
+      "reach": 44,
       "shares": 0,
       "saved": 0,
       "likes": 0,
       "comments": 0,
-      "ig_reels_avg_watch_time": 6206
+      "ig_reels_avg_watch_time": 6850
     },
     "episode": {
       "hook": "Most suffering comes from one mistake.",
@@ -974,16 +1023,49 @@
     }
   },
   {
+    "channel": "stoic-ember",
+    "id": "story-017-anger-delay",
+    "title": "Seneca's cure for anger is just waiting.",
+    "youtube_id": "nwh43iYVfzA",
+    "instagram_id": "17918410161554860",
+    "facebook_id": "1676741164116233",
+    "yt": {
+      "views": 100,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 67.66,
+      "view_sec": 28.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 6,
+      "reach": 6,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 2972
+    },
+    "episode": {
+      "hook": "Seneca's cure for anger costs nothing.",
+      "hook_score": 41,
+      "screen_hook": "The best cure for anger: wait.",
+      "est_seconds": 49,
+      "loop": false
+    }
+  },
+  {
     "channel": "what-if-institute",
     "id": "what-if-001-jupiter",
     "title": "What if you fell into Jupiter? 🪐",
     "youtube_id": "LtYiEpke1Y8",
     "yt": {
-      "views": 507,
+      "views": 513,
       "likes": 12,
       "comments": 0,
       "shares": 0,
-      "view_pct": 54.59,
+      "view_pct": 55.279999999999994,
       "view_sec": 22.0,
       "subs": 1
     },
@@ -1001,11 +1083,11 @@
     "title": "What if you stood on Mars without a suit? 🔴",
     "youtube_id": "dS5KCzPozwo",
     "yt": {
-      "views": 56,
+      "views": 59,
       "likes": 10,
       "comments": 0,
       "shares": 2,
-      "view_pct": 71.28,
+      "view_pct": 72.02,
       "view_sec": 27.0,
       "subs": 0
     },
@@ -1023,12 +1105,12 @@
     "title": "What if the Moon disappeared tonight? 🌕",
     "youtube_id": "ra-xdMd6N7c",
     "yt": {
-      "views": 73,
+      "views": 74,
       "likes": 12,
       "comments": 0,
       "shares": 0,
-      "view_pct": 51.129999999999995,
-      "view_sec": 20.0,
+      "view_pct": 52.28,
+      "view_sec": 21.0,
       "subs": 0
     },
     "episode": {
@@ -1046,11 +1128,11 @@
     "youtube_id": "w-_NBgyvQzU",
     "facebook_id": "1619725919636326",
     "yt": {
-      "views": 707,
+      "views": 708,
       "likes": 23,
       "comments": 0,
       "shares": 0,
-      "view_pct": 70.25,
+      "view_pct": 70.1,
       "view_sec": 30.0,
       "subs": 2
     },
@@ -1070,11 +1152,11 @@
     "instagram_id": "17904131397373595",
     "facebook_id": "1555758389903204",
     "yt": {
-      "views": 585,
+      "views": 587,
       "likes": 17,
       "comments": 0,
       "shares": 2,
-      "view_pct": 137.21,
+      "view_pct": 137.1,
       "view_sec": 60.0,
       "subs": 4
     },
@@ -1103,12 +1185,12 @@
     "instagram_id": "18117658016111561",
     "facebook_id": "2651171125336345",
     "yt": {
-      "views": 124,
+      "views": 125,
       "likes": 5,
       "comments": 0,
       "shares": 1,
-      "view_pct": 66.43,
-      "view_sec": 31.0,
+      "view_pct": 66.93,
+      "view_sec": 32.0,
       "subs": 1
     },
     "ig": {
@@ -1136,11 +1218,11 @@
     "instagram_id": "17915150310515337",
     "facebook_id": "29510741501947863",
     "yt": {
-      "views": 399,
+      "views": 400,
       "likes": 19,
       "comments": 0,
       "shares": 0,
-      "view_pct": 50.27,
+      "view_pct": 50.51,
       "view_sec": 23.0,
       "subs": 0
     },
@@ -1169,11 +1251,11 @@
     "instagram_id": "18094134857199402",
     "facebook_id": "960678250126306",
     "yt": {
-      "views": 282,
+      "views": 283,
       "likes": 5,
       "comments": 0,
       "shares": 0,
-      "view_pct": 42.37,
+      "view_pct": 42.35,
       "view_sec": 19.0,
       "subs": 0
     },
@@ -1202,11 +1284,11 @@
     "instagram_id": "18077685395755039",
     "facebook_id": "1540709634748344",
     "yt": {
-      "views": 766,
+      "views": 767,
       "likes": 13,
       "comments": 0,
       "shares": 0,
-      "view_pct": 60.0,
+      "view_pct": 60.03000000000001,
       "view_sec": 26.0,
       "subs": 2
     },
@@ -1235,7 +1317,7 @@
     "instagram_id": "17941754922400188",
     "facebook_id": "2198361498223810",
     "yt": {
-      "views": 195,
+      "views": 197,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -1268,12 +1350,12 @@
     "instagram_id": "17972077619965246",
     "facebook_id": "1649171036203716",
     "yt": {
-      "views": 116,
+      "views": 118,
       "likes": 4,
       "comments": 0,
       "shares": 1,
-      "view_pct": 52.190000000000005,
-      "view_sec": 29.0,
+      "view_pct": 53.03,
+      "view_sec": 30.0,
       "subs": 0
     },
     "ig": {
@@ -1301,11 +1383,11 @@
     "instagram_id": "17886210777528502",
     "facebook_id": "1359816359453163",
     "yt": {
-      "views": 324,
+      "views": 325,
       "likes": 3,
       "comments": 0,
       "shares": 0,
-      "view_pct": 55.38000000000001,
+      "view_pct": 55.05,
       "view_sec": 23.0,
       "subs": 0
     },
@@ -1334,12 +1416,12 @@
     "instagram_id": "17986217591905716",
     "facebook_id": "2236520746927658",
     "yt": {
-      "views": 319,
+      "views": 320,
       "likes": 6,
       "comments": 0,
       "shares": 0,
-      "view_pct": 51.800000000000004,
-      "view_sec": 22.0,
+      "view_pct": 53.67999999999999,
+      "view_sec": 23.0,
       "subs": 1
     },
     "ig": {
@@ -1367,12 +1449,12 @@
     "instagram_id": "17969547525195998",
     "facebook_id": "1160822853009174",
     "yt": {
-      "views": 174,
+      "views": 175,
       "likes": 1,
       "comments": 0,
       "shares": 0,
-      "view_pct": 56.720000000000006,
-      "view_sec": 24.0,
+      "view_pct": 58.51,
+      "view_sec": 25.0,
       "subs": 1
     },
     "ig": {
@@ -1400,18 +1482,22 @@
     "instagram_id": "18019171196957562",
     "facebook_id": "1123637133641308",
     "yt": {
-      "views": 252,
+      "views": 271,
       "likes": 2,
-      "comments": 0
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 48.78,
+      "view_sec": 20.0,
+      "subs": 0
     },
     "ig": {
-      "views": 129,
-      "reach": 108,
+      "views": 131,
+      "reach": 109,
       "shares": 0,
       "saved": 0,
       "likes": 0,
       "comments": 0,
-      "ig_reels_avg_watch_time": 8540
+      "ig_reels_avg_watch_time": 8472
     },
     "episode": {
       "hook": "What if you dove to the deepest point in the ocean?",
@@ -1429,9 +1515,13 @@
     "instagram_id": "18172055725471554",
     "facebook_id": "1118193847785244",
     "yt": {
-      "views": 222,
+      "views": 267,
       "likes": 6,
-      "comments": 0
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 111.62999999999998,
+      "view_sec": 51.0,
+      "subs": 0
     },
     "ig": {
       "views": 3,
@@ -1447,6 +1537,72 @@
       "hook_score": 38,
       "screen_hook": "Pack snacks. Lots of snacks.",
       "est_seconds": 40,
+      "loop": false
+    }
+  },
+  {
+    "channel": "what-if-institute",
+    "id": "what-if-017-yellowstone",
+    "title": "What if Yellowstone erupted? 🌋",
+    "youtube_id": "5CxpHqIj3jE",
+    "instagram_id": "18115919648265565",
+    "facebook_id": "1140144895088483",
+    "yt": {
+      "views": 91,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 48.6,
+      "view_sec": 24.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 74,
+      "reach": 68,
+      "shares": 0,
+      "saved": 0,
+      "likes": 1,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 5592
+    },
+    "episode": {
+      "hook": "What if Yellowstone erupted?",
+      "hook_score": 37,
+      "screen_hook": "It's happened before. Three times.",
+      "est_seconds": 45,
+      "loop": true
+    }
+  },
+  {
+    "channel": "what-if-institute",
+    "id": "what-if-018-earth-being-built",
+    "title": "Watch Earth being built, from lava to today 🌍",
+    "youtube_id": "R9z_-7CZEvE",
+    "instagram_id": "18136232125789078",
+    "facebook_id": "1587820013374348",
+    "yt": {
+      "views": 94,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 85.11,
+      "view_sec": 40.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 148,
+      "reach": 128,
+      "shares": 0,
+      "saved": 0,
+      "likes": 1,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 11799
+    },
+    "episode": {
+      "hook": "4.5 billion years of Earth, in under a minute.",
+      "hook_score": 51,
+      "screen_hook": "4.5 billion years. Under a minute.",
+      "est_seconds": 41,
       "loop": false
     }
   }

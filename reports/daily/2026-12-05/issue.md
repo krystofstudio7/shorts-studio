@@ -1,9 +1,11 @@
-# Daily report 2026-12-05: 7 problems to fix
+# Daily report 2026-12-05: 8 problems to fix
 
-Generated 2026-12-05 01:13 UTC, after the daily publish.
+Generated 2026-12-05 22:09 UTC, after the daily publish.
 
 ## 1. Needs fixing
 
+- **Render videos**: [Render videos: Render videos](https://github.com/krystofstudio7/shorts-studio/actions/runs/47575197975) failure (failed step: Fail if an episode did not render or a Reels upload failed).  
+  _Fix:_ Open the run log for the error.
 - **Render videos**: [Render videos: Render videos](https://github.com/krystofstudio7/shorts-studio/actions/runs/47437001299) failure (failed step: Fail if an episode did not render or a Reels upload failed).  
   _Fix:_ Open the run log for the error.
 - **What If Institute**: nothing was published today.  
@@ -34,8 +36,14 @@ Nothing was published today.
 | channel | YouTube | Facebook | Instagram | YouTube subscribers |
 | --- | --- | --- | --- | --- |
 | What If Institute | +0 (5,376 total) | – | +0 (1,932 total) | 11 (+0) |
-| Stoic Ember | +0 (3,798 total) | – | +0 (766 total) | 11 (+0) |
+| Stoic Ember | +1 (3,799 total) | – | +0 (766 total) | 11 (+0) |
 | Mind Mites | +0 (5,999 total) | – | +0 (1,525 total) | 4 (+0) |
+
+### Top movers (views gained, all platforms)
+
+| video | +views | YouTube | Facebook | Instagram |
+| --- | --- | --- | --- | --- |
+| stoic-ember/story-008-marcus-children | +1 | 659 | – | 106 |
 
 The full ranking with what the best videos have in common is in the weekly [performance report](https://github.com/krystofstudio7/shorts-studio/blob/main/reports/performance.md), every Monday.
 

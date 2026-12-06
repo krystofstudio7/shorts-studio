@@ -1,10 +1,10 @@
 # Daily report 2026-12-06: 7 problems to fix
 
-Generated 2026-12-06 00:25 UTC, after the daily publish.
+Generated 2026-12-06 22:15 UTC, after the daily publish.
 
 ## 1. Needs fixing
 
-- **Render videos**: [Render videos: Render videos](https://github.com/krystofstudio7/shorts-studio/actions/runs/47575197975) failure (failed step: Fail if an episode did not render or a Reels upload failed).  
+- **Render videos**: [Render videos: Render videos](https://github.com/krystofstudio7/shorts-studio/actions/runs/47708824139) failure (failed step: Fail if an episode did not render or a Reels upload failed).  
   _Fix:_ Open the run log for the error.
 - **What If Institute**: nothing was published today.  
   _Fix:_ Check the Render videos run below; if the queue is empty, the production thread needs to add episodes.
@@ -35,7 +35,13 @@ Nothing was published today.
 | --- | --- | --- | --- | --- |
 | What If Institute | +0 (5,376 total) | – | +0 (1,932 total) | 11 (+0) |
 | Stoic Ember | +0 (3,799 total) | – | +0 (766 total) | 11 (+0) |
-| Mind Mites | +0 (5,999 total) | – | +0 (1,525 total) | 4 (+0) |
+| Mind Mites | +1 (6,000 total) | – | +0 (1,525 total) | 4 (+0) |
+
+### Top movers (views gained, all platforms)
+
+| video | +views | YouTube | Facebook | Instagram |
+| --- | --- | --- | --- | --- |
+| mind-mites/brain-test-017 | +1 | 624 | – | 139 |
 
 The full ranking with what the best videos have in common is in the weekly [performance report](https://github.com/krystofstudio7/shorts-studio/blob/main/reports/performance.md), every Monday.
 

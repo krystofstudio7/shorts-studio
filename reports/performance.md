@@ -1,6 +1,6 @@
 # Performance report
 
-Generated 2026-11-30 07:02 UTC. Ranked by outlier multiple (views / the channel's median on that platform), then shares per 1k reach. A multiple of 2.0 means twice a normal day for that channel.
+Generated 2026-12-07 17:40 UTC. Ranked by outlier multiple (views / the channel's median on that platform), then shares per 1k reach. A multiple of 2.0 means twice a normal day for that channel.
 
 ## YouTube Shorts
 
@@ -10,16 +10,16 @@ Generated 2026-11-30 07:02 UTC. Ranked by outlier multiple (views / the channel'
 | 2 | mind-mites | brain-test-008 | 1,041 | 8.46 | 0.0 | 47% | 18 | 0 | 56 |
 | 3 | mind-mites | brain-test-016 | 934 | 7.59 | 0.0 | 63% | 4 | 0 | 39 |
 | 4 | stoic-ember | story-016-in-our-control | 673 | 6.73 | 3.0 | 101% | 23 | 0 | 41 |
-| 5 | stoic-ember | story-008-marcus-children | 658 | 6.58 | 7.6 | 86% | 33 | 2 | 29 |
+| 5 | stoic-ember | story-008-marcus-children | 659 | 6.59 | 7.6 | 86% | 33 | 2 | 29 |
 | 6 | mind-mites | brain-test-015 | 770 | 6.26 | 0.0 | 58% | 8 | 0 | 62 |
 | 7 | stoic-ember | story-015-morning-routine | 594 | 5.94 | 3.4 | 75% | 14 | 0 | 56 |
-| 8 | mind-mites | brain-test-017 | 623 | 5.07 | 0.0 | 69% | 7 | 0 | 48 |
+| 8 | mind-mites | brain-test-017 | 624 | 5.07 | 0.0 | 69% | 7 | 0 | 48 |
 | 9 | stoic-ember | story-009-cleanthes | 420 | 4.2 | 2.4 | 100% | 19 | 0 | 47 |
-| 10 | stoic-ember | story-004-zeno-shipwreck | 352 | 3.52 | 0.0 | 73% | 21 | 1 | 60 |
+| 10 | stoic-ember | story-004-zeno-shipwreck | 354 | 3.54 | 0.0 | 73% | 21 | 1 | 60 |
 | 11 | mind-mites | brain-test-002 | 355 | 2.89 | 0.0 | 59% | 6 | 0 | 30 |
 | 12 | what-if-institute | what-if-009-tunnel-through-earth | 767 | 2.85 | 0.0 | 60% | 13 | 0 | 44 |
 | 13 | what-if-institute | what-if-004-stop-spinning | 708 | 2.63 | 0.0 | 70% | 23 | 0 | 39 |
-| 14 | stoic-ember | story-014-musonius-canal | 250 | 2.5 | 0.0 | 74% | 6 | 0 | 51 |
+| 14 | stoic-ember | story-014-musonius-canal | 250 | 2.5 | 0.0 | 74% | 5 | 0 | 51 |
 | 15 | stoic-ember | story-002-epictetus | 243 | 2.43 | 0.0 | 56% | 12 | 0 | 23 |
 | 16 | mind-mites | brain-test-005 | 275 | 2.24 | 0.0 | 53% | 2 | 0 | 37 |
 | 17 | what-if-institute | what-if-005-black-hole | 587 | 2.18 | 3.4 | 137% | 17 | 0 | 36 |
@@ -27,9 +27,9 @@ Generated 2026-11-30 07:02 UTC. Ranked by outlier multiple (views / the channel'
 | 19 | what-if-institute | what-if-007-lava-planet | 400 | 1.49 | 0.0 | 51% | 19 | 0 | 38 |
 | 20 | stoic-ember | story-003-marcus-plague | 148 | 1.48 | 0.0 | 67% | 12 | 1 | 46 |
 | 21 | what-if-institute | what-if-012-moon-twice-as-close | 325 | 1.21 | 0.0 | 55% | 3 | 0 | 47 |
-| 22 | mind-mites | brain-test-007 | 147 | 1.2 | 6.8 | 67% | 7 | 0 | 56 |
-| 23 | what-if-institute | what-if-013-sun-disappears | 320 | 1.19 | 0.0 | 54% | 6 | 0 | 39 |
-| 24 | what-if-institute | what-if-008-moon-radiation | 283 | 1.05 | 0.0 | 42% | 5 | 0 | 59 |
+| 22 | mind-mites | brain-test-007 | 147 | 1.2 | 6.8 | 67% | 7 | 1 | 56 |
+| 23 | what-if-institute | what-if-013-sun-disappears | 321 | 1.19 | 0.0 | 53% | 6 | 0 | 39 |
+| 24 | what-if-institute | what-if-008-moon-radiation | 284 | 1.06 | 0.0 | 42% | 5 | 0 | 59 |
 | 25 | what-if-institute | what-if-015-mariana-trench | 271 | 1.01 | 0.0 | 49% | 2 | 0 | 38 |
 | 26 | mind-mites | brain-test-006 | 123 | 1.0 | 0.0 | 57% | 3 | 0 | 25 |
 | 27 | stoic-ember | story-017-anger-delay | 100 | 1.0 | 0.0 | 68% | 5 | 0 | 41 |
@@ -39,7 +39,7 @@ Generated 2026-11-30 07:02 UTC. Ranked by outlier multiple (views / the channel'
 | 31 | stoic-ember | story-005-stockdale | 85 | 0.85 | 0.0 | 51% | 5 | 0 | 51 |
 | 32 | mind-mites | brain-test-003 | 97 | 0.79 | 0.0 | 60% | 2 | 0 | 51 |
 | 33 | mind-mites | brain-test-009 | 94 | 0.76 | 0.0 | 46% | 2 | 0 | 38 |
-| 34 | what-if-institute | what-if-010-leonid-storm | 197 | 0.73 | 0.0 | 53% | 3 | 0 | 43 |
+| 34 | what-if-institute | what-if-010-leonid-storm | 198 | 0.74 | 0.0 | 52% | 3 | 0 | 43 |
 | 35 | mind-mites | brain-test-001 | 85 | 0.69 | 0.0 | 55% | 2 | 0 | 59 |
 | 36 | what-if-institute | what-if-014-hurricane-eye | 175 | 0.65 | 0.0 | 59% | 1 | 0 | 38 |
 | 37 | mind-mites | brain-test-010 | 74 | 0.6 | 0.0 | 60% | 1 | 0 | 47 |

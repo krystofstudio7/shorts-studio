@@ -1,0 +1,138 @@
+channel: what-if-institute
+id: what-if-027-pyramid-being-built
+series: What If You
+number: 27
+title: Watch the Great Pyramid being built 🏗️
+hook: 2.3 million blocks. Forty seconds.
+description: 'You know what it looks like finished. Here it is going up, course by course, with a live block counter, and the surprise of how little stone sits in the top half.
+
+  '
+sources:
+- 'Encyclopaedia Britannica, Pyramids of Giza: Khufu''s pyramid, c. 2560 BC, originally about 146.6 m tall on a base about 230 m square, roughly 2.3 million blocks; the tallest structure in the world for
+  more than 3,800 years. https://www.britannica.com/topic/Pyramids-of-Giza'
+- 'Herodotus, Histories 2.124: twenty years to build the pyramid itself. Modern estimates of Khufu''s reign are similar (about 23-27 years).'
+- 'Tallet, P. (2017). Les papyrus de la mer Rouge I. Le journal de Merer. IFAO: logbook of an inspector shipping Tura limestone across the Nile to Giza in Khufu''s 27th year.'
+- 'Lehner, M. & Hawass, Z. (2017). Giza and the Pyramids. Thames & Hudson: excavated workers'' town and cemetery show organised, fed, paid labour crews.'
+- 'Geometry: a pyramid''s volume above half its height is (1/2)^3 = 1/8 of the whole. 2.3 million blocks / (20 years x 365 days x 10 hours) = about 31 an hour.'
+lines:
+- text: The Great Pyramid, built in forty seconds.
+  nocap: true
+  pause: 0.3
+  scene:
+    bg: surface
+    colors:
+    - - 250
+      - 190
+      - 120
+    - - 240
+      - 215
+      - 170
+    sim:
+      kind: pyramid_build
+      x: 600
+      y: 1120
+      w: 760
+      hud_y: 1500
+      rise:
+      - 0
+      - 0.03
+    push: 0
+- text: Around 2560 BC, King Khufu's crews level a square two hundred thirty meters wide.
+  caption: Around 2560 BC, King Khufu's crews level a square 230 m wide.
+  update:
+    sim:
+      kind: pyramid_build
+      x: 600
+      y: 1120
+      w: 760
+      hud_y: 1500
+      rise:
+      - 0.03
+      - 0.12
+    tag: GIZA, EGYPT · c. 2560 BC
+- text: Most blocks are cut nearby. Fine white stone comes by boat across the Nile. A boat crew's logbook still survives.
+  update:
+    sim:
+      kind: pyramid_build
+      x: 600
+      y: 1120
+      w: 760
+      hud_y: 1500
+      rise:
+      - 0.12
+      - 0.25
+- text: About two point three million blocks in all. That's roughly one every two or three minutes, for twenty years.
+  caption: About 2.3 million blocks. Roughly one every 2-3 minutes, for 20 years.
+  update:
+    sim:
+      kind: pyramid_build
+      x: 600
+      y: 1120
+      w: 760
+      hud_y: 1500
+      rise:
+      - 0.25
+      - 0.5
+- text: Now watch the year counter. Half the height took about eighteen of the twenty years.
+  caption: Half the height took about 18 of the 20 years.
+  update:
+    sim:
+      kind: pyramid_build
+      x: 600
+      y: 1120
+      w: 760
+      hud_y: 1500
+      rise:
+      - 0.5
+      - 0.5
+- text: A pyramid holds most of its stone near the bottom. The whole top half is only one eighth of the blocks.
+  caption: The whole top half is only 1/8 of the blocks.
+  update:
+    sim:
+      kind: pyramid_build
+      x: 600
+      y: 1120
+      w: 760
+      hud_y: 1500
+      rise:
+      - 0.5
+      - 0.9
+- text: How they raised the last stones is still debated. Ramps, levers, or both.
+  update:
+    sim:
+      kind: pyramid_build
+      x: 600
+      y: 1120
+      w: 760
+      hud_y: 1500
+      rise:
+      - 0.9
+      - 1.0
+- text: Then polished white limestone. The tallest building on Earth for nearly four thousand years.
+  caption: Then polished white limestone. The tallest building on Earth for nearly 4,000 years.
+  update:
+    sim:
+      kind: pyramid_build
+      x: 600
+      y: 1120
+      w: 760
+      hud_y: 1500
+      rise:
+      - 1.0
+      - 1.0
+      casing:
+      - 0
+      - 1
+      ramp: false
+- text: Send this to someone who thinks slaves built it. The workers' town says otherwise.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who thinks slaves built it
+    share_y: 360
+    nocaptions: true

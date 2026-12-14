@@ -1,0 +1,137 @@
+channel: what-if-institute
+id: what-if-023-venus
+series: What If You
+number: 23
+title: What if you landed on Venus? 🟠
+hook: The best lander lasted two hours.
+description: |
+  Venus is the hottest planet, even though Mercury is closer to the Sun. Here's what landing there would do to you, and how long the toughest probe survived.
+sources:
+- 'NASA Venus facts: surface about 465 °C; pressure about 90 times Earth''s, like being about 900 m under the sea; one day (243 Earth days) is longer than its year (225 Earth days); it spins backwards. https://science.nasa.gov/venus/venus-facts/'
+- 'NASA NSSDCA, Venera 13 (USSR): landed 1 March 1982 and transmitted from the surface for 127 minutes. https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-106D'
+lines:
+- text: The toughest probe on Venus lasted two hours.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: surface
+    colors:
+    - - 230
+      - 150
+      - 60
+    - - 120
+      - 70
+      - 30
+    scout:
+      x: 760
+      y: 960
+      s: 0.6
+      pose: fall
+    shake: true
+- text: In 1982, a Soviet lander called Venera 13 touched down. It sent pictures for one hundred twenty seven minutes, then went silent.
+  caption: In 1982, Venera 13 touched down. It sent pictures for 127 minutes, then went silent.
+  scene:
+    tag: VENERA 13, 1982
+    bg: surface
+    colors:
+    - - 220
+      - 140
+      - 60
+    - - 100
+      - 60
+      - 30
+    stat:
+      to: 127
+      unit: ' MIN'
+      label: THEN SILENCE
+    stat_y: 520
+- text: The ground is about four hundred sixty five degrees. Hotter than Mercury, which is closer to the Sun.
+  caption: The ground is about 465 °C. Hotter than Mercury, which is closer to the Sun.
+  scene:
+    bg: descent
+    colors:
+    - - 250
+      - 170
+      - 60
+    - - 180
+      - 60
+      - 10
+    speed: 500
+    stat:
+      to: 465
+      unit: ' °C'
+      label: VENUS, DAY AND NIGHT
+    stat_y: 520
+- text: Its thick carbon dioxide air traps the heat. Night is just as hot as day.
+  scene:
+    bg: dark
+    color:
+    - 70
+    - 40
+    - 15
+    big: NO COOL NIGHTS.
+    big_y: 560
+- text: The air presses down ninety times harder than on Earth. Like being nine hundred meters under the sea.
+  caption: The air pushes down about 90 times harder than on Earth. Like 900 m under the sea.
+  scene:
+    bg: descent
+    colors:
+    - - 40
+      - 60
+      - 90
+    - - 10
+      - 20
+      - 40
+    speed: 700
+    stat:
+      to: 90
+      unit: 'x'
+      label: EARTH'S AIR PRESSURE
+    stat_y: 520
+    scout:
+      x: 540
+      y: 1100
+      s: 0.7
+      pose: fall
+- text: And it's strange. Venus spins backwards, so the Sun rises in the west. One day there lasts longer than its whole year.
+  scene:
+    rows:
+    - l: 1 DAY
+      r: 243 EARTH DAYS
+    - l: 1 YEAR
+      r: 225 EARTH DAYS
+    rows_y: 680
+    bg: dark
+    color:
+    - 60
+    - 35
+    - 15
+- text: You'd celebrate your birthday before your first sunset.
+  scene:
+    bg: surface
+    colors:
+    - - 230
+      - 150
+      - 60
+    - - 120
+      - 70
+      - 30
+    big: BIRTHDAY BEFORE SUNSET.
+    big_y: 560
+    scout:
+      x: 760
+      y: 980
+      s: 0.6
+      pose: wave
+- text: Send this to someone who thinks Mercury is hotter than Venus.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who thinks Mercury is the hottest
+    share_y: 360
+    nocaptions: true

@@ -1,0 +1,106 @@
+channel: what-if-institute
+id: what-if-024-saturn-rings
+series: What If You
+number: 24
+title: What if you flew through Saturn's rings? 🪐
+hook: Ten meters thick. Twenty Earths wide.
+description: |
+  Saturn's rings span hundreds of thousands of kilometres, but in many places they're only about ten metres thick. And they're slowly disappearing.
+sources:
+- 'NASA Saturn facts: the main rings extend up to about 282,000 km from the planet but are generally only about 10 m thick; they are mostly chunks of water ice, from dust grains to pieces as big as a house. https://science.nasa.gov/saturn/facts/'
+- 'NASA (2018) and Cassini results: ice from the rings is raining into Saturn; the rings could be gone in about 300 million years, and may be much younger than Saturn. https://science.nasa.gov/solar-system/saturn/saturns-rings/'
+lines:
+- text: Saturn's rings are often only ten meters thick.
+  caption: Saturn's rings are often only ~10 m thick.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    scout:
+      x: 820
+      y: 1300
+      s: 0.6
+      pose: float
+- text: Yet they're wider than twenty Earths. Fly toward them, and they're not solid at all. They're billions of chunks of ice.
+  scene:
+    bg: descent
+    colors:
+    - - 30
+      - 30
+      - 50
+    - - 180
+      - 170
+      - 150
+    speed: 900
+    stat:
+      to: 282000
+      unit: ' KM'
+      label: ACROSS THE MAIN RINGS
+    stat_y: 520
+- text: Some are dust. Some are as big as a house. All of them orbit Saturn, like tiny moons.
+  scene:
+    rows:
+    - l: SMALLEST
+      r: DUST
+    - l: BIGGEST
+      r: HOUSE-SIZED
+    rows_y: 680
+    bg: dark
+    color:
+    - 20
+    - 20
+    - 35
+- text: Thin as they are, a spacecraft would still dodge. NASA's Cassini dived through the gap between the rings and Saturn twenty two times.
+  caption: NASA's Cassini dived through the gap between rings and planet 22 times.
+  scene:
+    tag: CASSINI, 2017
+    bg: space
+    stat:
+      to: 22
+      unit: ' DIVES'
+      label: THROUGH THE GAP
+    stat_y: 520
+    scout:
+      x: 540
+      y: 1050
+      s: 0.8
+      pose: fall
+- text: And here's the twist. The rings are raining into Saturn. Ice falls into the planet every second.
+  scene:
+    bg: descent
+    colors:
+    - - 200
+      - 170
+      - 120
+    - - 120
+      - 90
+      - 60
+    speed: 600
+    big: IT'S RAINING RINGS.
+    big_y: 560
+- text: NASA scientists estimate they could be gone in about three hundred million years.
+  caption: NASA estimates they could be gone in ~300 million years.
+  scene:
+    bg: space
+    stat:
+      to: 300
+      unit: 'M YEARS'
+      label: UNTIL THE RINGS ARE GONE
+    stat_y: 520
+- text: Some scientists think the rings are younger than many dinosaurs. We're lucky to see Saturn with its rings.
+  scene:
+    bg: space
+    big: WE'RE LUCKY.
+    big_y: 560
+- text: Send this to someone who wants to see Saturn's rings in a telescope.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who wants to see Saturn's rings
+    share_y: 360
+    nocaptions: true

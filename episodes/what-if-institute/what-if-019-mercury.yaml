@@ -1,0 +1,121 @@
+channel: what-if-institute
+id: what-if-019-mercury
+series: What If You
+number: 19
+title: What if you flew to Mercury? ☿️
+hook: The closest planet took eight years.
+description: |
+  ESA and JAXA's BepiColombo has just reached Mercury after a trip of about eight years. Why is the nearest planet to the Sun so hard to reach?
+sources:
+- 'ESA BepiColombo mission: launched 20 October 2018; one Earth, two Venus and six Mercury flybys before arrival. https://www.esa.int/Science_Exploration/Space_Science/BepiColombo'
+- 'NASA Mercury facts: about 58 million km from the Sun, day side around 430 °C, night side around -180 °C. https://science.nasa.gov/mercury/facts/'
+lines:
+- text: Mercury is next door. But it took eight years.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    planet:
+      kind: moon
+      r: 300
+      y: 1050
+      zoom: 0.3
+    scout:
+      x: 820
+      y: 1500
+      s: 0.7
+      pose: float
+- text: A European and Japanese probe called BepiColombo left Earth in 2018. It has only just arrived.
+  scene:
+    tag: BEPICOLOMBO, 2018 TO NOW
+    bg: space
+    stat:
+      to: 8
+      unit: ' YEARS'
+      label: TO THE NEAREST PLANET TO THE SUN
+    stat_y: 520
+- text: The problem is speed. Falling toward the Sun, you speed up. Fast enough, and you shoot straight past Mercury.
+  scene:
+    bg: descent
+    colors:
+    - - 255
+      - 200
+      - 90
+    - - 200
+      - 80
+      - 20
+    speed: 1100
+    big: TOO FAST.
+    big_y: 560
+    scout:
+      x: 540
+      y: 1050
+      s: 0.8
+      pose: fall
+- text: So the probe brakes using planets. It swung past Earth once, Venus twice and Mercury six times.
+  scene:
+    bg: space
+    rows:
+    - l: EARTH
+      r: 1 FLYBY
+    - l: VENUS
+      r: 2 FLYBYS
+    - l: MERCURY
+      r: 6 FLYBYS
+    rows_y: 640
+- text: When you get there, the day side is about four hundred thirty degrees. Hot enough to melt lead.
+  caption: The day side reaches about 430 °C. Hot enough to melt lead.
+  scene:
+    bg: surface
+    colors:
+    - - 255
+      - 170
+      - 80
+    - - 120
+      - 110
+      - 100
+    stat:
+      to: 430
+      unit: ' °C'
+      label: MERCURY BY DAY
+    stat_y: 520
+- text: The night side drops to minus one hundred eighty, because there's almost no air to hold the heat.
+  caption: The night side falls to about -180 °C. No air to hold the heat.
+  scene:
+    bg: surface
+    colors:
+    - - 20
+      - 30
+      - 70
+    - - 70
+      - 70
+      - 80
+    big: -180 °C AT NIGHT.
+    big_y: 560
+    scout:
+      x: 760
+      y: 980
+      s: 0.6
+      pose: wave
+- text: Now BepiColombo will map Mercury for years. Nearest the Sun, hardest to reach.
+  scene:
+    bg: space
+    planet:
+      kind: moon
+      r: 380
+      y: 1050
+      spin: 0.12
+    big: HARDEST TO REACH.
+    big_y: 420
+- text: Send this to someone who thinks Mercury is a quick trip.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who thinks Mercury is a quick trip
+    share_y: 360
+    nocaptions: true

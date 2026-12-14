@@ -1,0 +1,109 @@
+channel: what-if-institute
+id: what-if-025-red-giant-sun
+series: What If You
+number: 25
+title: What if the Sun became a red giant? 🔴
+hook: One day the Sun swallows Mercury.
+description: |
+  In about five billion years the Sun runs low on fuel and swells into a red giant. Here's what happens to Earth along the way, and why the real deadline comes much sooner.
+sources:
+- 'NASA, Our Sun: in about 5 billion years the Sun will run out of hydrogen in its core and expand into a red giant, likely engulfing Mercury and Venus and possibly Earth; it ends as a white dwarf. https://science.nasa.gov/sun/facts/'
+- 'NASA Science: the Sun brightens by roughly 10% every billion years, enough to boil away Earth''s oceans in about a billion years. https://science.nasa.gov/sun/'
+lines:
+- text: One day, the Sun will swallow Mercury.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: descent
+    colors:
+    - - 255
+      - 120
+      - 60
+    - - 160
+      - 30
+      - 20
+    speed: 400
+    scout:
+      x: 760
+      y: 1150
+      s: 0.6
+      pose: fall
+    shake: true
+- text: In about five billion years, the Sun runs out of hydrogen in its core. Then it swells up.
+  scene:
+    bg: space
+    stat:
+      to: 5
+      unit: ' BN YRS'
+      label: FROM NOW
+    stat_y: 520
+- text: It becomes a red giant, hundreds of times wider than today. Mercury and Venus are swallowed.
+  scene:
+    bg: descent
+    colors:
+    - - 255
+      - 90
+      - 40
+    - - 120
+      - 20
+      - 10
+    speed: 300
+    big: RED GIANT.
+    big_y: 560
+- text: Earth? It might be swallowed too. Astronomers still aren't sure.
+  scene:
+    bg: space
+    planet:
+      kind: earth
+      r: 300
+      y: 1100
+      spin: 0.1
+    big: MAYBE EARTH TOO.
+    big_y: 420
+- text: But the real deadline comes much sooner. The Sun gets about ten percent brighter every billion years.
+  caption: The Sun gets about 10% brighter every billion years.
+  scene:
+    bg: space
+    stat:
+      to: 10
+      unit: '%'
+      label: BRIGHTER PER BILLION YEARS
+    stat_y: 520
+- text: In roughly a billion years, that's enough to boil Earth's oceans away.
+  scene:
+    bg: surface
+    colors:
+    - - 255
+      - 200
+      - 120
+    - - 150
+      - 100
+      - 60
+    big: OCEANS GONE.
+    big_y: 560
+    scout:
+      x: 760
+      y: 980
+      s: 0.6
+      pose: fall
+- text: After the red giant, the Sun shrinks into a white dwarf, about the size of Earth, slowly cooling for trillions of years.
+  scene:
+    bg: dark
+    color:
+    - 10
+    - 10
+    - 25
+    big: WHITE DWARF.
+    big_y: 560
+- text: Send this to someone who worries too much. The Sun gives us a billion years.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who worries too much
+    share_y: 360
+    nocaptions: true

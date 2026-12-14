@@ -1,0 +1,109 @@
+channel: mind-mites
+id: brain-test-018
+series: Brain Test
+number: 18
+title: 'Brain Test #18: Which would you repeat? 🧊'
+hook: More pain. People chose it anyway.
+description: |
+  60 seconds of icy water, or 90 seconds? Most people picked the longer one. It's the peak-end rule, and it decides how you remember holidays, gifts and dentists. Comment A or B.
+sources:
+- Kahneman, D., Fredrickson, B. L., Schreiber, C. A. & Redelmeier, D. A. (1993). When more pain is preferred to less - adding a better end. Psychological Science, 4(6), 401-405.
+lines:
+- text: Pick one to do again. A, or B?
+  scene:
+    rows:
+    - l: A
+      r: 60 S ICY WATER
+    - l: B
+      r: 90 S, MILDER END
+    rows_y: 760
+    countdown: 3
+    countdown_y: 1620
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+- text: In 1993, volunteers held a hand in fourteen degree water for one minute. That's painfully cold.
+  caption: In 1993, volunteers held a hand in 14 °C water for one minute. Painfully cold.
+  scene:
+    stat:
+      to: 14
+      unit: ' °C'
+      label: FOR 60 SECONDS
+    stat_y: 620
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: sad
+- text: The other trial was the same minute, plus thirty more seconds where the water got one degree warmer. Still cold.
+  scene:
+    big: SAME PAIN, PLUS MORE.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: shock
+- text: B is more pain, by any measure. But when asked which to repeat, sixty nine percent chose B.
+  caption: B is more pain. But 69% chose to repeat B.
+  scene:
+    stat:
+      to: 69
+      unit: '%'
+      label: CHOSE THE LONGER ONE
+    stat_y: 620
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: Your memory doesn't add up every second. It keeps two moments, the worst one and the last one.
+  scene:
+    bg: dark
+    rows:
+    - l: PEAK
+      r: WORST MOMENT
+      mark: ok
+    - l: END
+      r: LAST MOMENT
+      mark: ok
+    rows_y: 700
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: It's called the peak end rule. A gentler ending made the whole thing feel better.
+  caption: It's called the peak-end rule. A gentler ending made the whole thing feel better.
+  scene:
+    bg: dark
+    big: PEAK-END RULE.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: So save the best gift for last. End the party on a high. People will remember it that way.
+  scene:
+    big: END ON A HIGH.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone who'd pick B.
+  pause: 1.0
+  scene:
+    share: Send this to someone who'd pick B
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

@@ -1,0 +1,104 @@
+channel: mind-mites
+id: brain-test-023
+series: Brain Test
+number: 23
+title: 'Brain Test #23: The gift people actually want 🎁'
+hook: Surprise gift, or the one they asked for?
+description: |
+  Givers think a surprise gift shows more thought. Researchers asked the people receiving the gifts. Comment A or B before the answer.
+sources:
+- Gino, F. & Flynn, F. J. (2011). Give them what they want - The benefits of explicitness in gift exchange. Journal of Experimental Social Psychology, 47(5), 915-922.
+lines:
+- text: Which gift would they love more? A or B?
+  scene:
+    rows:
+    - l: A
+      r: A SURPRISE
+    - l: B
+      r: WHAT THEY ASKED FOR
+    rows_y: 760
+    countdown: 3
+    countdown_y: 1620
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+- text: Most givers pick A. A surprise feels more thoughtful. Asking feels lazy.
+  scene:
+    big: GIVERS PICK A.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: smug
+- text: Two researchers tested it, with wedding gift lists and birthday presents. Then they asked the people opening the gifts.
+  scene:
+    big: ASK THE RECEIVER.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: waiting
+- text: Receivers liked B more. The gift they had asked for felt more thoughtful, not less.
+  scene:
+    rows:
+    - l: A
+      r: A SURPRISE
+    - l: B
+      r: WHAT THEY ASKED FOR
+      mark: ok
+    rows_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Givers thought they were showing effort. Receivers just wanted to be listened to.
+  scene:
+    bg: dark
+    rows:
+    - l: GIVER
+      r: SHOW EFFORT
+    - l: RECEIVER
+      r: BE HEARD
+      mark: ok
+    rows_y: 700
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: Being heard is the thoughtful part. Getting the right gift proves you listened.
+  scene:
+    bg: dark
+    big: LISTENING IS THE GIFT.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: So this Christmas, just ask. Or buy the thing they mentioned in October.
+  scene:
+    big: JUST ASK.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone who always picks the surprise gift.
+  pause: 1.0
+  scene:
+    share: Send this to someone who always picks the surprise
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

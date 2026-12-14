@@ -1,0 +1,112 @@
+channel: mind-mites
+id: brain-test-019
+series: Brain Test
+number: 19
+title: 'Brain Test #19: Find your blind spot 👁️'
+hook: Make this ball vanish.
+description: |
+  Every eye has a hole in it where nothing is seen. Your brain paints over it. Try the test, then comment if the ball vanished for you.
+sources:
+- Mariotte, E. (1668). Nouvelle découverte touchant la veüe. Paris. (First description of the blind spot.)
+- 'National Eye Institute: the optic disc, where the optic nerve leaves the eye, has no light-sensing cells. https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work'
+lines:
+- text: Make this ball vanish. Close your right eye.
+  scene:
+    bg: dark
+    big: +
+    big_size: 160
+    big_y: 760
+    icons:
+    - kind: ball
+      x: 990
+      y: 760
+      s: 0.55
+    mite:
+      x: 860
+      y: 1660
+      s: 0.55
+      mood: waiting
+- text: Look only at the plus with your left eye. Bring your phone close to your face, then slowly move it back.
+  pause: 1.5
+  scene:
+    bg: dark
+    big: +
+    big_size: 160
+    big_y: 760
+    icons:
+    - kind: ball
+      x: 990
+      y: 760
+      s: 0.55
+    mite:
+      x: 860
+      y: 1660
+      s: 0.55
+      mood: waiting
+- text: At one distance, the ball vanishes. Gone.
+  pause: 1.0
+  scene:
+    bg: dark
+    big: +
+    big_size: 160
+    big_y: 760
+    icons:
+    - kind: ball
+      x: 990
+      y: 760
+      s: 0.55
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: That's your blind spot. Where the nerve leaves the back of your eye, there are no light sensors at all.
+  scene:
+    big: NO SENSORS HERE.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: smug
+- text: Everyone has one in each eye. So why don't you see two black holes all day?
+  scene:
+    big: WHY NO HOLES?
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: waiting
+- text: Your brain fills them in with whatever is around them. Here it painted plain background over the ball.
+  scene:
+    bg: dark
+    big: YOUR BRAIN GUESSED.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: A French scientist found it in the 1660s. Part of what you see right now is made up.
+  caption: Edme Mariotte described it in the 1660s. Part of what you see is made up.
+  scene:
+    big: PART OF WHAT YOU SEE IS MADE UP.
+    big_y: 700
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: Send this to someone and see if their ball vanishes too.
+  pause: 1.0
+  scene:
+    share: Send this to someone. Does their ball vanish?
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

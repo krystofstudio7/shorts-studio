@@ -1,0 +1,111 @@
+channel: what-if-institute
+id: what-if-021-pluto
+series: What If You
+number: 21
+title: What if you stood on Pluto? 🧊
+hook: Minus 230 degrees. And a heart.
+description: |
+  Pluto is so far away that it hasn't finished one lap of the Sun since we found it. Here's what standing there would be like, from NASA's New Horizons flyby.
+sources:
+- 'NASA Pluto facts: surface about -225 to -240 °C; one orbit takes 248 Earth years; gravity about 1/15 of Earth''s; sunlight takes about 5.5 hours to arrive. https://science.nasa.gov/dwarf-planets/pluto/facts/'
+- 'NASA New Horizons: launched January 2006, flew past Pluto on 14 July 2015 and photographed the heart-shaped Tombaugh Regio. https://science.nasa.gov/mission/new-horizons/'
+lines:
+- text: On Pluto, even the air would freeze.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: surface
+    colors:
+    - - 30
+      - 30
+      - 60
+    - - 210
+      - 190
+      - 170
+    scout:
+      x: 760
+      y: 960
+      s: 0.6
+      pose: stand
+- text: It's about minus two hundred thirty degrees. And so far out that sunlight takes five and a half hours to get there. Noon looks like dusk.
+  caption: About -230 °C. Sunlight takes about 5.5 hours to get there. Noon looks like dusk.
+  scene:
+    bg: space
+    big: -230 °C. NOON LOOKS LIKE DUSK.
+    big_y: 560
+- text: The ground is frozen nitrogen. The mountains are water ice, hard as rock.
+  scene:
+    bg: surface
+    colors:
+    - - 40
+      - 40
+      - 70
+    - - 230
+      - 215
+      - 200
+    big: ICE MOUNTAINS.
+    big_y: 560
+- text: You'd weigh about one fifteenth of what you do on Earth. One jump, and you float for seconds.
+  caption: You'd weigh about 1/15 of your Earth weight. One jump, and you float.
+  scene:
+    bg: surface
+    colors:
+    - - 30
+      - 30
+      - 60
+    - - 210
+      - 190
+      - 170
+    scout:
+      x: 540
+      y: 760
+      s: 0.8
+      pose: float
+      drift: -40
+    big: 1/15 YOUR WEIGHT.
+    big_y: 420
+- text: NASA's New Horizons flew past in 2015, after nine years of travel, and found a giant ice heart.
+  scene:
+    tag: NEW HORIZONS, 2015
+    bg: space
+    big: AN ICE HEART.
+    big_y: 560
+    big_color:
+    - 255
+    - 200
+    - 200
+- text: One Pluto year lasts two hundred forty eight Earth years. Since we discovered it in 1930, it hasn't finished one lap.
+  caption: One Pluto year = 248 Earth years. Found in 1930, it hasn't finished one lap yet.
+  scene:
+    bg: space
+    stat:
+      to: 248
+      unit: ' YEARS'
+      label: ONE PLUTO YEAR
+    stat_y: 520
+- text: Its first full lap since we found it ends in the year 2178.
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 20
+    - 40
+    big: 'YEAR 2178.'
+    big_y: 640
+    scout:
+      x: 760
+      y: 1000
+      s: 0.6
+      pose: wave
+- text: Send this to someone who still says Pluto is a planet.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who still says Pluto is a planet
+    share_y: 360
+    nocaptions: true

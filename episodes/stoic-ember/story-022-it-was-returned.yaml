@@ -1,0 +1,62 @@
+channel: stoic-ember
+id: story-022-it-was-returned
+series: One Stoic Story
+number: 22
+title: For anyone missing someone this Christmas.
+hook: Never say "I have lost it."
+description: |
+  Epictetus lost his freedom, his health and his home. His handbook has a gentle way of thinking about the people and things we lose. One Stoic Story, true and short.
+sources:
+- 'Epictetus, Enchiridion 11, trans. Thomas Wentworth Higginson (1865), public domain.'
+- 'Epictetus was born a slave in Hierapolis, was lame for life, and was banished from Rome by Domitian around AD 93.'
+lines:
+- text: Never say, I have lost it.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: night
+    figures: [{x: 540, pose: standing, h: 520}]
+- text: Epictetus was born a slave. He walked with a limp his whole life. Then an emperor banished him from Rome.
+  scene:
+    tag: ROME · c. AD 93
+    photo:
+      src: assets/stoic/epictetus-commons-3.jpg
+      focus: [0.5, 0.45]
+      zoom: [1.0, 1.15]
+- text: He knew loss. And he taught his students a different way to say it.
+  scene:
+    setting: room
+    figures: [{x: 360, pose: standing, h: 560}, {x: 700, pose: seated, h: 380, facing: -1}]
+    fire_x: 540
+- text: In his handbook it's one short passage.
+  scene:
+    setting: black
+    quote:
+      text: Never say of anything, "I have lost it"; but, "I have returned it."
+      source: Epictetus · Enchiridion 11 · trans. T. W. Higginson
+    quote_y: 820
+    nocaptions: true
+- text: Everything we love is on loan. A home, a friend, a parent. We get to hold them for a while.
+  scene:
+    setting: sea
+    figures: [{x: 540, ground: 1180, pose: standing, h: 220}]
+- text: While you have them, he said, take care of them, like a traveller takes care of an inn.
+  scene:
+    setting: night
+    figures: [{x: 540, pose: seated, h: 480}]
+    big: TAKE CARE OF IT.
+    big_y: 640
+- text: Missing someone this Christmas? Epictetus would say, be grateful you held them at all.
+  scene:
+    setting: black
+    big: GRATEFUL YOU HELD THEM.
+    big_y: 720
+    embers: 1.2
+- text: Send this to someone who is missing someone this year.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures: [{x: 540, ground: 1180, pose: standing, h: 200}]
+    share: Send this to someone who is missing someone this year
+    share_y: 520
+    nocaptions: true

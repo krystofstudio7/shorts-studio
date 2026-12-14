@@ -1,0 +1,112 @@
+channel: mind-mites
+id: brain-test-021
+series: Brain Test
+number: 21
+title: 'Brain Test #21: How long does a habit really take? 🔁'
+hook: It's not 21 days.
+description: |
+  The famous 21 days to form a habit has no good study behind it. A real study tracked people every day and found something more honest, and more hopeful. Guess before the answer.
+sources:
+- Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. & Wardle, J. (2010). How are habits formed - Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009 (published online 2009).
+lines:
+- text: How many days to build a habit? Guess.
+  scene:
+    rows:
+    - l: A
+      r: 21 DAYS
+    - l: B
+      r: 30 DAYS
+    - l: C
+      r: 66 DAYS
+    rows_y: 720
+    countdown: 3
+    countdown_y: 1620
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+- text: Most people say twenty one. But no real study found that number.
+  scene:
+    big: 21 IS A MYTH.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: In a London study, ninety six volunteers picked one new habit, like a glass of water with lunch, and logged it every day.
+  caption: 'In a London study, 96 volunteers picked one new habit, like water with lunch, and logged it daily.'
+  scene:
+    stat:
+      to: 96
+      unit: ''
+      label: VOLUNTEERS, ONE HABIT EACH
+    stat_y: 620
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Typically, it took sixty six days to become automatic. So C.
+  scene:
+    rows:
+    - l: A
+      r: 21 DAYS
+    - l: B
+      r: 30 DAYS
+    - l: C
+      r: 66 DAYS
+      mark: ok
+    rows_y: 720
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: But it ranged from eighteen days to two hundred fifty four. Harder habits took longer.
+  caption: But it ranged from 18 days to 254. Harder habits took longer.
+  scene:
+    bg: dark
+    stat:
+      to: 254
+      unit: ''
+      label: DAYS FOR THE SLOWEST ONE
+    stat_y: 620
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: shock
+- text: The good news. Missing one day didn't ruin it. What mattered was getting back on track.
+  scene:
+    bg: dark
+    big: ONE MISS IS FINE.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: So for new year, pick one small habit, same time each day, and give it two months, not three weeks.
+  scene:
+    big: TWO MONTHS, NOT THREE WEEKS.
+    big_y: 720
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: smug
+- text: Send this to someone who quit on day twenty two.
+  caption: Send this to someone who quit on day 22.
+  pause: 1.0
+  scene:
+    share: Send this to someone who quit on day 22
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

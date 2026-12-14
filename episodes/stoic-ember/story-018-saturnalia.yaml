@@ -1,0 +1,67 @@
+channel: stoic-ember
+id: story-018-saturnalia
+series: One Stoic Story
+number: 18
+title: Rome's wildest week, and Seneca's strange advice for it.
+hook: Rome's party week. Seneca practised poverty.
+description: |
+  Every December, Rome turned upside down for the Saturnalia. Seneca had an odd suggestion for the holidays: rehearse being poor. One Stoic Story, true and short.
+sources:
+- 'Seneca, Moral Letters to Lucilius 18 (on festivals and fasting), trans. Richard M. Gummere (1917), public domain.'
+- 'Macrobius, Saturnalia 1.7 and 1.24: masters served their slaves at the festival; Saturnalia was held from 17 December.'
+lines:
+- text: Rome partied. Seneca ate like a beggar.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: city
+    figures: [{x: 540, pose: standing, h: 560}]
+    fire_x: 760
+- text: Every December, Rome held the Saturnalia. People gambled in the streets, and masters served dinner to their slaves.
+  scene:
+    tag: ROME · SATURNALIA, FROM 17 DECEMBER
+    photo:
+      src: assets/stoic/roman-forum-commons-1.jpg
+      focus: [0.5, 0.5]
+      zoom: [1.0, 1.15]
+- text: Seneca wrote to his friend Lucilius in the middle of it.
+  scene:
+    setting: black
+    quote:
+      text: It is the month of December, and yet the city is at this very moment in a sweat.
+      source: Seneca · Letters 18 · trans. R. M. Gummere
+    quote_y: 820
+    nocaptions: true
+- text: He suggested something strange. Set aside a few days to live on the cheapest food and roughest clothes.
+  scene:
+    setting: room
+    figures: [{x: 380, pose: writing, h: 560}]
+    fire_x: 720
+- text: Then ask yourself one question.
+  scene:
+    setting: black
+    quote:
+      text: Is this the condition that I feared?
+      source: Seneca · Letters 18 · trans. R. M. Gummere
+    quote_y: 820
+    nocaptions: true
+- text: Seneca was one of the richest men in Rome. He practised being poor, so losing his money would never frighten him.
+  scene:
+    photo:
+      src: assets/stoic/seneca-commons-1.jpg
+      focus: [0.5, 0.42]
+      zoom: [1.0, 1.12]
+    big: PRACTISE THE FEAR.
+    big_y: 560
+- text: Try it this holiday. One simple day. You may find you need far less than you think.
+  scene:
+    setting: night
+    figures: [{x: 540, pose: seated, h: 480}]
+- text: Send this to someone who'd eat like Seneca for a day.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures: [{x: 540, ground: 1180, pose: standing, h: 200}]
+    share: Send this to someone who'd eat like Seneca for a day
+    share_y: 520
+    nocaptions: true

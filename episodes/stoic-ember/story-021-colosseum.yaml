@@ -1,0 +1,63 @@
+channel: stoic-ember
+id: story-021-colosseum
+series: One Stoic Story
+number: 21
+title: Seneca went to the games. He came home worse.
+hook: He went to the games. Came back crueller.
+description: |
+  Seneca died before the Colosseum opened, but he watched Rome's arena shows and wrote about what they did to him. One Stoic Story, true and short.
+sources:
+- 'Seneca, Moral Letters to Lucilius 7, trans. Richard M. Gummere (1917), public domain.'
+- 'Seneca died in AD 65; the Colosseum (Flavian Amphitheatre) was opened by Titus in AD 80 with 100 days of games (Suetonius, Titus 7; Cassius Dio 66.25).'
+lines:
+- text: Seneca watched the games. He came home crueller.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/roman-forum-commons-3.jpg
+      focus: [0.5, 0.5]
+      zoom: [1.0, 1.15]
+- text: Seneca never saw the Colosseum. It opened fifteen years after he died. But Rome already loved its arena shows.
+  scene:
+    tag: ROME · c. AD 63
+    setting: city
+    figures: [{x: 300, pose: walking, h: 520, walk: 20}, {x: 600, pose: standing, h: 380}, {x: 820, pose: standing, h: 380, facing: -1}]
+- text: He went to a midday show hoping for something light. He saw men forced to fight to the death.
+  scene:
+    setting: black
+    big: NOTHING LIGHT.
+    big_y: 720
+    embers: 1.4
+- text: What scared him most wasn't the arena. It was the crowd, and what it did to him.
+  scene:
+    setting: city
+    figures: [{x: 540, pose: standing, h: 560}]
+- text: He wrote to his friend Lucilius that night.
+  scene:
+    setting: black
+    quote:
+      text: I come home more greedy, more ambitious, more voluptuous, and even more cruel and inhuman.
+      source: Seneca · Letters 7 · trans. R. M. Gummere
+    quote_y: 820
+    nocaptions: true
+- text: His advice was simple. Choose your company carefully. You become like the crowd you stand in.
+  scene:
+    photo:
+      src: assets/stoic/seneca-commons-1.jpg
+      focus: [0.5, 0.42]
+      zoom: [1.0, 1.12]
+    big: CHOOSE YOUR CROWD.
+    big_y: 560
+- text: Today the arena is a feed. Notice how you feel after scrolling it.
+  scene:
+    setting: night
+    figures: [{x: 540, pose: seated, h: 480}]
+- text: Send this to someone who comes home from the feed feeling worse.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures: [{x: 540, ground: 1180, pose: standing, h: 200}]
+    share: Send this to someone who needs a better feed
+    share_y: 520
+    nocaptions: true

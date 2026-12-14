@@ -1,0 +1,122 @@
+channel: what-if-institute
+id: what-if-026-tilt-makes-winter
+series: What If You
+number: 26
+title: Winter isn't caused by distance from the Sun 🌍
+hook: We're closest to the Sun in January.
+description: |
+  21 December is the winter solstice in the northern hemisphere. Yet Earth is closest to the Sun in early January. Winter comes from Earth's tilt, not its distance.
+sources:
+- 'NASA Space Place, What causes the seasons?: Earth''s axis is tilted about 23.5 degrees; seasons come from the tilt, not distance. https://spaceplace.nasa.gov/seasons/'
+- 'NASA: Earth is about 147 million km from the Sun at perihelion in early January and about 152 million km at aphelion in early July. https://science.nasa.gov/earth/facts/'
+lines:
+- text: We're closest to the Sun in January.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    planet:
+      kind: earth
+      r: 340
+      y: 1050
+      spin: 0.12
+    scout:
+      x: 860
+      y: 1560
+      s: 0.6
+      pose: float
+- text: In early January, Earth is about one hundred forty seven million kilometers from the Sun. In July, five million more.
+  caption: Early January ~147 million km from the Sun. July ~152 million km.
+  scene:
+    bg: space
+    rows:
+    - l: JANUARY
+      r: 147M KM
+    - l: JULY
+      r: 152M KM
+    rows_y: 640
+- text: So if distance made winter, January would be summer. It isn't, at least in the north.
+  scene:
+    bg: surface
+    colors:
+    - - 180
+      - 200
+      - 230
+    - - 240
+      - 245
+      - 255
+    big: SO WHY IS IT COLD?
+    big_y: 560
+    scout:
+      x: 760
+      y: 980
+      s: 0.6
+      pose: stand
+- text: The answer is a tilt. Earth's axis leans about twenty three and a half degrees.
+  caption: Earth's axis leans about 23.5 degrees.
+  scene:
+    bg: space
+    planet:
+      kind: earth
+      r: 380
+      y: 1080
+      spin: 0.15
+    stat:
+      to: 23.5
+      unit: '°'
+      label: EARTH'S TILT
+    stat_y: 420
+- text: In December, the north leans away. Sunlight hits at a low angle and spreads thin, and days are short.
+  scene:
+    rows:
+    - l: LOW SUN
+      r: WEAK LIGHT
+    - l: SHORT DAYS
+      r: LESS HEAT
+    rows_y: 680
+    bg: dark
+    color:
+    - 15
+    - 25
+    - 50
+- text: The south leans toward the Sun. Right now, Australians are at the beach.
+  scene:
+    bg: surface
+    colors:
+    - - 120
+      - 190
+      - 240
+    - - 230
+      - 200
+      - 140
+    big: BEACH IN DECEMBER.
+    big_y: 560
+    scout:
+      x: 760
+      y: 980
+      s: 0.6
+      pose: wave
+- text: Twenty first of December is the solstice, the shortest day up north. From then on, the days get longer.
+  caption: 21 December is the solstice, the shortest day up north. Then days get longer.
+  scene:
+    tag: WINTER SOLSTICE
+    bg: space
+    planet:
+      kind: earth
+      r: 320
+      y: 1180
+      spin: 0.12
+    big: DAYS GROW FROM HERE.
+    big_y: 600
+- text: Send this to someone who thinks winter means we're far from the Sun.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who thinks winter means we're far from the Sun
+    share_y: 360
+    nocaptions: true

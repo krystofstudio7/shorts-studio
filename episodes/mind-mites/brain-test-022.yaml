@@ -1,0 +1,109 @@
+channel: mind-mites
+id: brain-test-022
+series: Brain Test
+number: 22
+title: 'Brain Test #22: Do 92% of New Year''s resolutions fail? 📅'
+hook: That 92% number has no study.
+description: |
+  You've seen "92% of New Year's resolutions fail" everywhere. We looked for the study behind it. Here's what real research found, and one wording trick that helped people succeed.
+sources:
+- Oscarsson, M., Carlbring, P., Andersson, G. & Rozental, A. (2020). A large-scale experiment on New Year's resolutions - Approach-oriented goals are more successful than avoidance-oriented goals. PLOS ONE, 15(12), e0234097.
+- Norcross, J. C., Mrykalo, M. S. & Blagys, M. D. (2002). Auld lang syne - Success predictors, change processes, and self-reported outcomes of New Year's resolvers and nonresolvers. Journal of Clinical Psychology, 58(4), 397-405.
+lines:
+- text: Ninety two percent of resolutions fail. True or false?
+  caption: 92% of resolutions fail. True or false?
+  scene:
+    stat:
+      to: 92
+      unit: '%'
+      label: FAIL?
+    stat_y: 760
+    countdown: 3
+    countdown_y: 1620
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+- text: We couldn't find a published study behind that number. It just gets copied from article to article.
+  scene:
+    big: NO STUDY FOUND.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: Real studies tracked people for a year. In a Swedish one with over a thousand people, fifty five percent said they'd kept their resolution.
+  caption: A Swedish study followed 1,066 people for a year. 55% said they kept their resolution.
+  scene:
+    stat:
+      to: 55
+      unit: '%'
+      label: KEPT IT FOR A YEAR
+    stat_y: 620
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: And the wording mattered. Goals to start something worked better than goals to stop something.
+  scene:
+    bg: dark
+    rows:
+    - l: START
+      r: 59% SUCCESS
+      mark: ok
+    - l: STOP
+      r: 47% SUCCESS
+    rows_y: 700
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: So not, stop eating sweets. Instead, eat fruit after dinner.
+  scene:
+    bg: dark
+    rows:
+    - l: NOT
+      r: STOP SWEETS
+    - l: TRY
+      r: FRUIT AFTER DINNER
+      mark: ok
+    rows_y: 700
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: An older American study found the same pattern. People who made a resolution changed far more often than people who just wanted to.
+  scene:
+    big: MAKING ONE HELPS.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: So the answer is false. And your odds are better than the internet says.
+  scene:
+    big: FALSE. YOUR ODDS ARE BETTER.
+    big_y: 720
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: smug
+- text: Send this to someone who says resolutions never work.
+  pause: 1.0
+  scene:
+    share: Send this to someone who says resolutions never work
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

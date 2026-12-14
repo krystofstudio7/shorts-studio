@@ -1,0 +1,62 @@
+channel: stoic-ember
+id: story-024-plague
+series: One Stoic Story
+number: 24
+title: A plague hit Rome. The emperor feared something worse.
+hook: He ruled through a plague. Wrote this.
+description: |
+  The Antonine Plague swept the Roman Empire while Marcus Aurelius ruled. In his notebook he named something he thought was more dangerous. One Stoic Story, true and short.
+sources:
+- 'Marcus Aurelius, Meditations 9.2 (corruption of the mind is a worse pestilence than any plague in the air).'
+- 'The Antonine Plague spread through the empire from about AD 165, carried back by troops from the eastern campaign.'
+lines:
+- text: Rome had a plague. Marcus feared worse.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/plague-commons-1.jpg
+      focus: [0.5, 0.5]
+      zoom: [1.0, 1.15]
+- text: Around AD 165, soldiers coming home from the east brought a disease with them. It spread across the whole empire.
+  scene:
+    tag: ROMAN EMPIRE · c. AD 165
+    setting: camp
+    figures: [{x: 400, pose: standing, h: 560}, {x: 680, pose: lying, h: 340}]
+- text: Historians call it the Antonine Plague. It killed huge numbers, soldiers and city people alike, for years.
+  scene:
+    setting: black
+    big: THE ANTONINE PLAGUE.
+    big_y: 720
+    embers: 1.2
+- text: The emperor, Marcus Aurelius, had to keep ruling through it.
+  scene:
+    photo:
+      src: assets/stoic/marcus-aurelius-commons-3.jpg
+      focus: [0.5, 0.42]
+      zoom: [1.0, 1.12]
+- text: In his notebook he wrote that a sick body was not the worst thing. Far worse was a sick mind. Lying, cruelty, panic.
+  scene:
+    setting: room
+    figures: [{x: 380, pose: writing, h: 560}]
+    fire_x: 720
+    tag: MEDITATIONS 9.2
+- text: That plague, he said, attacks what makes us human.
+  scene:
+    setting: black
+    big: A SICK MIND IS WORSE.
+    big_y: 720
+- text: You can't always protect your body. You can always guard your character.
+  scene:
+    setting: night
+    figures: [{x: 540, pose: standing, h: 540}]
+    big: GUARD YOUR CHARACTER.
+    big_y: 640
+- text: Send this to someone who stayed kind when things got hard.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures: [{x: 540, ground: 1180, pose: standing, h: 200}]
+    share: Send this to someone who stayed kind when it got hard
+    share_y: 520
+    nocaptions: true

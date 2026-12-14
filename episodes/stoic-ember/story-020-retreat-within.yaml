@@ -1,0 +1,62 @@
+channel: stoic-ember
+id: story-020-retreat-within
+series: One Stoic Story
+number: 20
+title: The emperor wanted a holiday. He found one in his head.
+hook: An emperor who couldn't take holidays.
+description: |
+  Marcus Aurelius ran an empire at war and never got the quiet country house he wrote about. So he built a retreat somewhere else. One Stoic Story, true and short.
+sources:
+- 'Marcus Aurelius, Meditations 4.3, trans. George Long (1862), public domain.'
+- 'Marcus wrote much of the Meditations on campaign along the Danube, c. AD 170-180.'
+lines:
+- text: Marcus Aurelius never got a holiday.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: camp
+    figures: [{x: 540, pose: standing, h: 560}]
+- text: Marcus Aurelius spent years in army camps by the Danube, fighting a war he never wanted.
+  scene:
+    tag: THE DANUBE · c. AD 172
+    photo:
+      src: assets/stoic/marcus-equestrian-commons-1.jpg
+      focus: [0.5, 0.45]
+      zoom: [1.0, 1.12]
+- text: In his notebook, he admitted what everyone wants. A house in the country. The seashore. The mountains.
+  scene:
+    setting: sea
+    figures: [{x: 540, ground: 1180, pose: standing, h: 220}]
+- text: Then he answered himself.
+  scene:
+    setting: black
+    quote:
+      text: It is in thy power whenever thou shalt choose to retire into thyself.
+      source: Marcus Aurelius · Meditations 4.3 · trans. G. Long
+    quote_y: 820
+    nocaptions: true
+- text: No place, he wrote, is quieter than your own mind, if you keep it in order.
+  scene:
+    setting: night
+    figures: [{x: 540, pose: seated, h: 520}]
+- text: So he kept the visit short. A few true thoughts, then back to work.
+  scene:
+    setting: room
+    figures: [{x: 380, pose: writing, h: 560}]
+    fire_x: 720
+    big: A FEW MINUTES.
+    big_y: 560
+- text: You don't need a holiday to get away. Close your eyes for one minute and go there.
+  scene:
+    setting: black
+    big: ONE MINUTE.
+    big_y: 720
+    embers: 1.2
+- text: Send this to someone who can't take a holiday.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures: [{x: 540, ground: 1180, pose: standing, h: 200}]
+    share: Send this to someone who can't take a holiday
+    share_y: 520
+    nocaptions: true

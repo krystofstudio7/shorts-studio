@@ -1,0 +1,125 @@
+channel: what-if-institute
+id: what-if-020-fake-mars-base
+series: What If You
+number: 20
+title: What if you lived a year in a fake Mars base? 🔴
+hook: 378 days. Never went outside.
+description: |
+  NASA locked four volunteers in a 3D-printed Mars habitat in Houston for over a year. Here's what living there was like.
+sources:
+- 'NASA CHAPEA (Crew Health and Performance Exploration Analog): first crew of four lived in the 1,700 sq ft 3D-printed Mars Dune Alpha habitat at Johnson Space Center from 25 June 2023 to 6 July 2024 (378 days). https://www.nasa.gov/humans-in-space/chapea/'
+lines:
+- text: Four people. One fake Mars. Sealed in.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/whatif/mars-surface-nasa-2.jpg
+      focus:
+      - 0.5
+      - 0.55
+      zoom:
+      - 1.0
+      - 1.15
+    scout:
+      x: 760
+      y: 1000
+      s: 0.6
+      pose: wave
+- text: NASA really did this. Four volunteers moved into a 3D-printed habitat in Houston, Texas.
+  scene:
+    tag: NASA CHAPEA, HOUSTON
+    bg: surface
+    colors:
+    - - 210
+      - 120
+      - 80
+    - - 140
+      - 60
+      - 30
+    stat:
+      to: 378
+      unit: ' DAYS'
+      label: SEALED INSIDE
+    stat_y: 520
+- text: The whole home was about one hundred sixty square meters. That's a small house, for four people, for a year.
+  caption: The whole home was about 160 m². For four people. For a year.
+  scene:
+    bg: dark
+    color:
+    - 50
+    - 30
+    - 25
+    big: 160 m² FOR 4.
+    big_y: 560
+- text: Messages home were delayed by up to twenty two minutes, like a real Mars mission.
+  caption: Messages home were delayed by up to 22 minutes, like real Mars.
+  scene:
+    bg: space
+    planet:
+      kind: mars
+      r: 320
+      y: 1080
+      spin: 0.06
+    stat:
+      to: 22
+      unit: ' MIN'
+      label: MESSAGE DELAY
+    stat_y: 420
+- text: They grew salad greens, ran fake Mars walks on a treadmill, and fixed broken equipment on purpose.
+  scene:
+    rows:
+    - l: GROW
+      r: SALAD
+    - l: WALK
+      r: FAKE MARS
+    - l: FIX
+      r: PLANNED FAILURES
+    rows_y: 640
+    bg: dark
+    color:
+    - 40
+    - 25
+    - 20
+- text: NASA studies how the crew's bodies and minds held up, so the first real Mars crew is ready.
+  scene:
+    photo:
+      src: assets/whatif/mars-surface-nasa-4.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    big: PRACTICE FOR MARS.
+    big_y: 420
+- text: Could you do three hundred seventy eight days without going outside?
+  caption: Could you do 378 days without going outside?
+  scene:
+    bg: surface
+    colors:
+    - - 200
+      - 110
+      - 70
+    - - 120
+      - 50
+      - 25
+    big: COULD YOU?
+    big_y: 560
+    scout:
+      x: 540
+      y: 1000
+      s: 0.8
+      pose: fall
+- text: Send this to the friend who'd last one week on fake Mars.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to the friend who'd last one week
+    share_y: 360
+    nocaptions: true

@@ -1,0 +1,63 @@
+channel: stoic-ember
+id: story-019-epictetus-lamp
+series: One Stoic Story
+number: 19
+title: A thief stole Epictetus' lamp. His answer was perfect.
+hook: A thief stole his lamp.
+description: |
+  Someone broke in and stole the philosopher's iron lamp. His reaction, and what happened to his next lamp, is one of the best stories in Stoicism. One Stoic Story, true and short.
+sources:
+- 'Epictetus, Discourses 1.18 and 1.29 (the stolen iron lamp), recorded by Arrian.'
+- 'Lucian, The Ignorant Book-Collector 13: after Epictetus died, his clay lamp was bought for 3,000 drachmas.'
+lines:
+- text: Epictetus lost his lamp. He wasn't angry.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: night
+    figures: [{x: 540, pose: standing, h: 520}]
+- text: Epictetus, a former slave turned teacher, owned almost nothing. But he had a good iron lamp.
+  scene:
+    tag: NICOPOLIS · c. AD 100
+    photo:
+      src: assets/stoic/epictetus-commons-1.jpg
+      focus: [0.5, 0.45]
+      zoom: [1.0, 1.15]
+- text: One night he heard a noise, ran to look, and the lamp was gone.
+  scene:
+    setting: room
+    figures: [{x: 540, pose: standing, h: 540}]
+    fire: false
+    big: STOLEN.
+    big_y: 640
+- text: He told his students the thief had done nothing strange. He'd lost the lamp because the thief was better at staying awake.
+  scene:
+    setting: room
+    figures: [{x: 360, pose: standing, h: 560}, {x: 700, pose: seated, h: 380, facing: -1}]
+    fire_x: 540
+- text: The thief paid a high price. For a lamp, he became a thief. Epictetus lost only a lamp.
+  scene:
+    setting: black
+    big: HE LOST A LAMP. THE THIEF LOST MORE.
+    big_y: 720
+    tag: DISCOURSES 1.18
+- text: Then he bought a cheap clay lamp. Nobody would bother stealing that.
+  scene:
+    setting: room
+    figures: [{x: 380, pose: seated, h: 520}]
+    fire_x: 700
+- text: After he died, a fan paid three thousand drachmas for that clay lamp.
+  caption: After he died, a fan paid 3,000 drachmas for that clay lamp.
+  scene:
+    setting: black
+    big: 3,000 DRACHMAS.
+    big_y: 720
+    embers: 1.2
+- text: Send this to someone who just lost something. Even a lamp.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures: [{x: 540, ground: 1180, pose: standing, h: 200}]
+    share: Send this to someone who just lost something
+    share_y: 520
+    nocaptions: true

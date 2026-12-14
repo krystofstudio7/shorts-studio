@@ -1,0 +1,119 @@
+channel: what-if-institute
+id: what-if-022-iss-sunrises
+series: What If You
+number: 22
+title: What if you lived on the space station? 🛰️
+hook: Sixteen sunrises. Every single day.
+description: |
+  The International Space Station circles Earth about every 90 minutes. Here's what that does to a day, and to your drinking water.
+sources:
+- 'NASA ISS facts and figures: orbits Earth about every 90 minutes at roughly 28,000 km/h, about 16 orbits a day, around 400 km up; continuously crewed since November 2000. https://www.nasa.gov/international-space-station/space-station-facts-and-figures/'
+- 'NASA (June 2023): the station''s life support now recovers about 98% of the water crews bring aboard, including from urine and sweat. https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/'
+lines:
+- text: Up here, you get sixteen sunrises a day.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    planet:
+      kind: earth
+      r: 520
+      y: 1500
+      spin: 0.2
+    scout:
+      x: 800
+      y: 760
+      s: 0.7
+      pose: float
+- text: The station circles Earth every ninety minutes, about four hundred kilometers up.
+  scene:
+    bg: space
+    planet:
+      kind: earth
+      r: 440
+      y: 1250
+      spin: 0.35
+    stat:
+      to: 90
+      unit: ' MIN'
+      label: ONE LAP OF EARTH
+    stat_y: 420
+- text: To stay up there, it moves at about twenty eight thousand kilometers an hour. London to New York in about twelve minutes.
+  caption: About 28,000 km/h. London to New York in roughly 12 minutes.
+  scene:
+    bg: descent
+    colors:
+    - - 10
+      - 20
+      - 50
+    - - 30
+      - 60
+      - 120
+    speed: 1400
+    stat:
+      to: 28000
+      unit: ' KM/H'
+      label: STATION SPEED
+    stat_y: 520
+- text: So astronauts sleep by the clock, not the Sun, strapped into a sleeping bag on the wall.
+  scene:
+    bg: dark
+    color:
+    - 15
+    - 20
+    - 40
+    big: SLEEP ON THE WALL.
+    big_y: 560
+    scout:
+      x: 540
+      y: 1050
+      s: 0.8
+      pose: float
+      angle: 90
+- text: And the water? About ninety eight percent is recycled. Including sweat and urine.
+  caption: About 98% of the water is recycled. Including sweat and urine.
+  scene:
+    bg: space
+    stat:
+      to: 98
+      unit: '%'
+      label: OF WATER RECYCLED
+    stat_y: 520
+    scout:
+      x: 760
+      y: 1000
+      s: 0.6
+      pose: fall
+- text: Yesterday's coffee becomes today's coffee. NASA says it tastes like normal water.
+  scene:
+    bg: dark
+    color:
+    - 15
+    - 20
+    - 40
+    big: YESTERDAY'S COFFEE.
+    big_y: 560
+- text: People have lived up there nonstop since November 2000. There's someone floating above you right now.
+  scene:
+    photo:
+      src: assets/whatif/astronaut-nasa-2.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    big: RIGHT NOW.
+    big_y: 420
+- text: Send this to someone who'd miss sunrise, sixteen times a day.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who loves a sunrise
+    share_y: 360
+    nocaptions: true

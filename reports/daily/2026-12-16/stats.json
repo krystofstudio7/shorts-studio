@@ -3,7 +3,7 @@
   "subs": {
     "what-if-institute": 11,
     "stoic-ember": 11,
-    "mind-mites": 4
+    "mind-mites": 5
   },
   "videos": {
     "mind-mites/brain-test-001": {
@@ -266,14 +266,30 @@
         "reach": null
       },
       "ig": {
-        "views": 46,
+        "views": 49,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "reach": 43
+        "reach": 46
       }
     },
     "mind-mites/brain-test-019": {
+      "yt": {
+        "views": 945,
+        "likes": 9,
+        "comments": 2,
+        "shares": null,
+        "reach": null
+      },
+      "ig": {
+        "views": 128,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "reach": 112
+      }
+    },
+    "mind-mites/brain-test-020": {
       "yt": {
         "views": 0,
         "likes": 0,
@@ -542,21 +558,37 @@
     },
     "stoic-ember/story-018-saturnalia": {
       "yt": {
-        "views": 28,
+        "views": 29,
         "likes": 1,
         "comments": 0,
         "shares": null,
         "reach": null
       },
       "ig": {
-        "views": 12,
+        "views": 14,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "reach": 10
+        "reach": 12
       }
     },
     "stoic-ember/story-019-epictetus-lamp": {
+      "yt": {
+        "views": 52,
+        "likes": 1,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      "ig": {
+        "views": 10,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "reach": 9
+      }
+    },
+    "stoic-ember/story-020-retreat-within": {
       "yt": {
         "views": 0,
         "likes": 0,
@@ -834,7 +866,7 @@
     },
     "what-if-institute/what-if-019-mercury": {
       "yt": {
-        "views": 44,
+        "views": 49,
         "likes": 1,
         "comments": 0,
         "shares": null,
@@ -849,6 +881,22 @@
       }
     },
     "what-if-institute/what-if-020-fake-mars-base": {
+      "yt": {
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      "ig": {
+        "views": 76,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "reach": 68
+      }
+    },
+    "what-if-institute/what-if-021-pluto": {
       "yt": {
         "views": 0,
         "likes": 0,

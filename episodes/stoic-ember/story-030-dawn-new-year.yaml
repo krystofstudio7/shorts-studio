@@ -1,0 +1,88 @@
+channel: stoic-ember
+id: story-030-dawn-new-year
+series: One Stoic Story
+number: 30
+title: Marcus Aurelius on the first morning of the year.
+hook: Why get up? The emperor answered.
+description: 'On mornings he didn''t want to get out of bed, the emperor wrote himself a note. A good one for 1 January. One Stoic Story, true and short.
+
+  '
+sources:
+- Marcus Aurelius, Meditations 5.1, trans. George Long (1862), public domain.
+lines:
+- text: Even the emperor didn't want to get up.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: room
+    figures:
+    - x: 380
+      pose: lying
+      h: 340
+    fire_x: 720
+- text: Marcus Aurelius ruled the Roman Empire. Some mornings, he still wanted to stay under the covers.
+  scene:
+    tag: MEDITATIONS 5.1
+    photo:
+      src: assets/stoic/marcus-aurelius-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.42
+      zoom:
+      - 1.0
+      - 1.12
+- text: So he wrote himself an argument.
+  scene:
+    setting: black
+    quote:
+      text: 'In the morning when thou risest unwillingly, let this thought be present: I am rising to the work of a human being.'
+      source: Marcus Aurelius · Meditations 5.1 · trans. G. Long
+    quote_y: 820
+    nocaptions: true
+- text: Were you made just to stay warm, he asked himself? Look at the plants, the birds, the ants, the bees, each doing its job.
+  scene:
+    setting: black
+    rows:
+    - l: PLANTS
+      r: GROW
+    - l: BEES
+      r: BUILD
+    - l: YOU
+      r: '?'
+    rows_y: 680
+- text: You have work only a person can do. Get up and do it.
+  scene:
+    setting: camp
+    figures:
+    - x: 540
+      pose: standing
+      h: 560
+- text: It's a new year. You don't need a big resolution. Just tomorrow morning, get up for a reason.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: standing
+      h: 540
+    big: GET UP FOR A REASON.
+    big_y: 640
+- text: Write that reason down tonight.
+  scene:
+    setting: room
+    figures:
+    - x: 380
+      pose: writing
+      h: 560
+    fire_x: 720
+- text: Send this to someone who hits snooze five times.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone who hits snooze five times.
+    share_y: 520
+    nocaptions: true

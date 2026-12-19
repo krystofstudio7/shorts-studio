@@ -1,0 +1,95 @@
+channel: stoic-ember
+id: story-029-bathhouse-noise
+series: One Stoic Story
+number: 29
+title: Seneca lived above a noisy bathhouse. On purpose.
+hook: He studied above the loudest place in Rome.
+description: 'Grunting weightlifters, shouting sellers, splashing swimmers. Seneca wrote a whole letter about trying to think above a Roman bathhouse. One Stoic Story.
+
+  '
+sources:
+- Seneca, Moral Letters to Lucilius 56 (On Quiet and Study), trans. Richard M. Gummere (1917), public domain.
+lines:
+- text: He chose to live above the noisiest place in Rome.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: city
+    figures:
+    - x: 300
+      pose: walking
+      h: 520
+      walk: 20
+    - x: 600
+      pose: standing
+      h: 380
+    - x: 820
+      pose: standing
+      h: 380
+      facing: -1
+- text: Seneca wrote to his friend about his new lodgings.
+  scene:
+    setting: black
+    quote:
+      text: I have lodgings right over a bathing establishment.
+      source: Seneca · Letters 56 · trans. R. M. Gummere
+    quote_y: 820
+    nocaptions: true
+- text: He listed the noise. Men grunting as they lifted weights. Someone singing in the bath. Sellers shouting about sausages and cakes.
+  scene:
+    tag: ROME · c. AD 63
+    setting: black
+    rows:
+    - l: GRUNTS
+      r: WEIGHTLIFTERS
+    - l: SINGING
+      r: IN THE BATH
+    - l: SHOUTING
+      r: SELLERS
+    rows_y: 680
+- text: And he kept working. His point was that real quiet isn't outside you.
+  scene:
+    setting: room
+    figures:
+    - x: 380
+      pose: writing
+      h: 560
+    fire_x: 720
+- text: A calm mind can work in a crowd. A restless mind can't rest even in silence.
+  scene:
+    setting: black
+    big: QUIET IS INSIDE.
+    big_y: 720
+    embers: 1.2
+- text: He did admit one thing at the end. Sometimes it's easier to just move.
+  scene:
+    photo:
+      src: assets/stoic/seneca-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.42
+      zoom:
+      - 1.0
+      - 1.12
+    big: OR JUST MOVE.
+    big_y: 560
+- text: Noisy house this holiday? Practise. Then find a quiet walk.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: walking
+      h: 520
+      walk: 15
+- text: Send this to someone with noisy neighbours.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone with noisy neighbours.
+    share_y: 520
+    nocaptions: true

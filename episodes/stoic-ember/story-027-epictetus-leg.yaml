@@ -1,0 +1,86 @@
+channel: stoic-ember
+id: story-027-epictetus-leg
+series: One Stoic Story
+number: 27
+title: His master twisted his leg. Epictetus' reply.
+hook: You'll break it, he said calmly.
+description: 'An old story about Epictetus as a slave, told by a writer a century later. True or not, it became the most famous picture of Stoic calm. One Stoic Story.
+
+  '
+sources:
+- 'Origen, Against Celsus 7.53, quoting Celsus (2nd century AD): the story of Epictetus and his master twisting his leg.'
+- 'Simplicius, Commentary on the Enchiridion, and the Suda: Epictetus was lame; some sources say from birth or illness, not from his master.'
+lines:
+- text: His master twisted his leg. He didn't flinch.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: room
+    figures:
+    - x: 360
+      pose: standing
+      h: 560
+    - x: 700
+      pose: seated
+      h: 380
+      facing: -1
+    fire_x: 540
+- text: Epictetus was born a slave. A story told about a century later says his master once twisted his leg, for fun.
+  scene:
+    tag: ROME · 1ST CENTURY AD
+    photo:
+      src: assets/stoic/epictetus-commons-2.jpg
+      focus:
+      - 0.5
+      - 0.45
+      zoom:
+      - 1.0
+      - 1.12
+- text: Epictetus said calmly, you'll break it. The master kept twisting. The leg broke.
+  scene:
+    setting: black
+    big: '"YOU WILL BREAK IT."'
+    big_y: 720
+    embers: 1.4
+- text: And Epictetus said only, didn't I tell you that you'd break it?
+  scene:
+    setting: black
+    big: DIDN'T I TELL YOU?
+    big_y: 720
+- text: Other ancient writers say his limp came from illness instead. Nobody can check. But the story survived, because it showed what he taught.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: walking
+      h: 520
+      walk: 15
+- text: Pain is in the body. Your reaction to it is yours. Nobody can twist that.
+  scene:
+    setting: black
+    big: YOUR REACTION IS YOURS.
+    big_y: 720
+- text: He went on to teach for decades. An emperor read his words.
+  scene:
+    setting: room
+    figures:
+    - x: 360
+      pose: standing
+      h: 560
+    - x: 700
+      pose: seated
+      h: 380
+      facing: -1
+    fire_x: 540
+- text: Send this to the calmest person you know.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to the calmest person you know.
+    share_y: 520
+    nocaptions: true

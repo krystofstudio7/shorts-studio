@@ -1,0 +1,108 @@
+channel: what-if-institute
+id: what-if-029-quadrantids
+series: What If You
+number: 29
+title: The first meteor shower of 2027 lasts only hours ☄️
+hook: Blink and you'll miss it.
+description: 'The Quadrantids peak around 3-4 January. They can be as strong as the famous Perseids, but the peak lasts only a few hours.
+
+  '
+sources:
+- 'American Meteor Society, Quadrantids: active late December to mid-January, peak around 3-4 January; the sharp peak lasts only a few hours, with rates up to about 120 meteors per hour under ideal dark
+  skies. https://www.amsmeteors.org/meteor-showers/major-meteor-showers/'
+- 'NASA, Quadrantids: the parent body is asteroid 2003 EH1; named after the old constellation Quadrans Muralis. https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/'
+lines:
+- text: This meteor shower lasts only a few hours.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/whatif/meteor-shower-nasa-2.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+    scout:
+      x: 820
+      y: 1500
+      s: 0.6
+      pose: stand
+- text: It's the Quadrantids, the first shower of every year. It peaks around the third and fourth of January.
+  scene:
+    tag: QUADRANTIDS, 3-4 JAN
+    bg: space
+    big: FIRST SHOWER OF THE YEAR.
+    big_y: 560
+- text: At its best, up to one hundred twenty meteors an hour. As strong as the famous August Perseids.
+  caption: At its best, up to ~120 meteors an hour. As strong as the Perseids.
+  scene:
+    bg: space
+    stat:
+      to: 120
+      unit: /HOUR
+      label: AT THE PEAK, DARK SKY
+    stat_y: 520
+- text: The catch? The Perseids stay strong for days. The Quadrantid peak is over in a few hours.
+  scene:
+    bg: dark
+    color:
+    - 10
+    - 15
+    - 35
+    rows:
+    - l: PERSEIDS
+      r: DAYS
+    - l: QUADRANTIDS
+      r: HOURS
+      mark: ok
+    rows_y: 680
+- text: That's because Earth crosses a thin, narrow stream of dust, left by an asteroid called 2003 EH1.
+  scene:
+    bg: descent
+    colors:
+    - - 10
+      - 10
+      - 30
+    - - 40
+      - 30
+      - 70
+    speed: 1200
+    big: A THIN STREAM OF DUST.
+    big_y: 560
+- text: The name comes from a constellation that no longer exists. Quadrans Muralis, the wall quadrant.
+  scene:
+    bg: space
+    big: A LOST CONSTELLATION.
+    big_y: 560
+    scout:
+      x: 760
+      y: 1000
+      s: 0.6
+      pose: wave
+- text: Best plan. Go out after midnight, face north east, and let your eyes adjust for twenty minutes.
+  caption: After midnight, face north-east, give your eyes 20 minutes.
+  scene:
+    photo:
+      src: assets/whatif/meteor-shower-nasa-3.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    big: AFTER MIDNIGHT.
+    big_y: 420
+- text: Send this to someone who'd stay up for a meteor shower.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who'd stay up for a meteor shower.
+    share_y: 360
+    nocaptions: true

@@ -1,0 +1,91 @@
+channel: stoic-ember
+id: story-028-two-ears
+series: One Stoic Story
+number: 28
+title: The founder of Stoicism on why you have two ears.
+hook: Two ears. One mouth. Here's why.
+description: 'A young man talked nonstop at Zeno of Citium, the founder of Stoicism. Zeno''s reply is still quoted 2,300 years later. One Stoic Story, true and short.
+
+  '
+sources:
+- 'Diogenes Laertius, Lives of the Eminent Philosophers 7.23 (Zeno), trans. R. D. Hicks (1925): ''The reason why we have two ears and only one mouth is that we may listen the more and talk the less.'''
+lines:
+- text: Two ears. One mouth. Zeno knew why.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/zeno-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.45
+      zoom:
+      - 1.0
+      - 1.12
+- text: Zeno founded Stoicism in Athens, teaching in a painted porch called the Stoa. That's where the name comes from.
+  scene:
+    tag: ATHENS · c. 300 BC
+    photo:
+      src: assets/stoic/athens-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+- text: One day a young man came to learn from him, and wouldn't stop talking.
+  scene:
+    setting: city
+    figures:
+    - x: 360
+      pose: standing
+      h: 560
+    - x: 700
+      pose: standing
+      h: 520
+      facing: -1
+- text: Zeno finally answered him.
+  scene:
+    setting: black
+    quote:
+      text: The reason why we have two ears and only one mouth is that we may listen the more and talk the less.
+      source: Diogenes Laertius 7.23 · trans. R. D. Hicks
+    quote_y: 820
+    nocaptions: true
+- text: For the Stoics, listening was a skill. You can't learn while you're talking.
+  scene:
+    setting: black
+    big: LISTEN MORE.
+    big_y: 720
+    embers: 1.2
+- text: Try it at the next family dinner. Ask one question, then just listen.
+  scene:
+    setting: room
+    figures:
+    - x: 360
+      pose: seated
+      h: 480
+    - x: 700
+      pose: seated
+      h: 480
+      facing: -1
+    fire_x: 540
+- text: You'll be surprised what you hear.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: seated
+      h: 480
+- text: Send this to someone who needs to hear it. Gently.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone who needs to hear it. Gently.
+    share_y: 520
+    nocaptions: true

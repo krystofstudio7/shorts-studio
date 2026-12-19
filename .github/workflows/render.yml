@@ -3,7 +3,8 @@ name: Render videos
 on:
   # every day: publish the next queued episode of each channel
   schedule:
-    - cron: "0 15 * * *"
+    # off the hour: GitHub delays or drops runs scheduled at :00 when it is busy
+    - cron: "37 14 * * *"
   # new or changed episodes: render only, as a preview in Artifacts
   push:
     branches: [main]

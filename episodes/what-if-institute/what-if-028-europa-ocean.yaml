@@ -1,0 +1,127 @@
+channel: what-if-institute
+id: what-if-028-europa-ocean
+series: What If You
+number: 28
+title: What if you dived into Europa's ocean? 🧊
+hook: More water than Earth. Under ice.
+description: 'Jupiter''s moon Europa hides a salty ocean under a shell of ice. NASA''s Europa Clipper is on its way to find out if it could host life.
+
+  '
+sources:
+- 'NASA, Europa: an ice shell an estimated 15-25 km thick over a salty ocean 60-150 km deep, likely holding about twice as much water as all of Earth''s oceans; surface about -160 °C at the equator. https://science.nasa.gov/jupiter/jupiter-moons/europa/'
+- 'NASA Europa Clipper: launched 14 October 2024, arriving at Jupiter in 2030 to make about 49 flybys of Europa. https://science.nasa.gov/mission/europa-clipper/'
+lines:
+- text: This moon has more water than Earth.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    planet:
+      kind: moon
+      r: 320
+      y: 1080
+      spin: 0.08
+    scout:
+      x: 820
+      y: 1540
+      s: 0.6
+      pose: float
+- text: It's Europa, one of Jupiter's moons. Smaller than our Moon, but covered in a shell of ice.
+  scene:
+    tag: EUROPA, JUPITER
+    bg: surface
+    colors:
+    - - 20
+      - 30
+      - 60
+    - - 220
+      - 215
+      - 205
+    big: A MOON OF ICE.
+    big_y: 560
+- text: Stand on it, and it's about minus one hundred sixty degrees. Jupiter fills the sky.
+  caption: 'Stand on it: about -160 °C. Jupiter fills the sky.'
+  scene:
+    bg: space
+    planet:
+      kind: jupiter
+      r: 420
+      y: 1100
+      spin: 0.05
+    big: -160 °C.
+    big_y: 420
+- text: Now drill down. The ice is probably fifteen to twenty five kilometers thick.
+  caption: Drill down. The ice is probably 15-25 km thick.
+  scene:
+    bg: descent
+    colors:
+    - - 200
+      - 220
+      - 240
+    - - 90
+      - 130
+      - 180
+    speed: 700
+    stat:
+      to: 25
+      unit: ' KM'
+      label: OF ICE, AT MOST
+    stat_y: 520
+    scout:
+      x: 540
+      y: 1100
+      s: 0.7
+      pose: fall
+- text: Under it, a salty ocean up to one hundred fifty kilometers deep. Earth's deepest point is eleven.
+  caption: Under it, a salty ocean up to 150 km deep. Earth's deepest point is 11 km.
+  scene:
+    bg: descent
+    colors:
+    - - 30
+      - 70
+      - 130
+    - - 5
+      - 15
+      - 40
+    speed: 500
+    rows:
+    - l: EUROPA
+      r: UP TO 150 KM
+      mark: ok
+    - l: EARTH
+      r: 11 KM
+    rows_y: 640
+- text: All together, about twice the water of every ocean on Earth.
+  scene:
+    bg: dark
+    color:
+    - 5
+    - 20
+    - 45
+    stat:
+      to: 2
+      unit: x
+      label: EARTH'S OCEANS
+    stat_y: 560
+- text: Water, salt and energy are what life needs. NASA's Europa Clipper arrives in 2030 to check if this ocean could support it.
+  scene:
+    bg: space
+    planet:
+      kind: moon
+      r: 320
+      y: 1100
+      spin: 0.08
+    big: COULD LIFE BE HERE?
+    big_y: 420
+- text: Send this to someone who'd volunteer to dive into Europa.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who'd dive into Europa
+    share_y: 360
+    nocaptions: true

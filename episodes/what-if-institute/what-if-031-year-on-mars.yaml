@@ -1,0 +1,126 @@
+channel: what-if-institute
+id: what-if-031-year-on-mars
+series: What If You
+number: 31
+title: What if you spent New Year on Mars? 🔴
+hook: Your birthday comes every two years.
+description: 'A year on Mars lasts 687 Earth days. Here''s how a Martian calendar would change your life, from the length of a day to how old you are.
+
+  '
+sources:
+- 'NASA Mars facts: one Mars year is 687 Earth days; a day (sol) lasts 24 hours 37 minutes; average temperature about -60 °C; gravity about 38% of Earth''s. https://science.nasa.gov/mars/facts/'
+lines:
+- text: On Mars, your birthday comes every two years.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    planet:
+      kind: mars
+      r: 330
+      y: 1080
+      spin: 0.08
+    scout:
+      x: 820
+      y: 1540
+      s: 0.6
+      pose: wave
+- text: One lap of the Sun takes Mars six hundred eighty seven days. So New Year comes about every twenty two months.
+  caption: One Mars year is 687 Earth days. New Year comes about every 22 months.
+  scene:
+    bg: space
+    stat:
+      to: 687
+      unit: ' DAYS'
+      label: ONE MARS YEAR
+    stat_y: 520
+- text: Your age? Divide by almost two. A thirty year old on Earth is about sixteen in Mars years.
+  caption: A 30-year-old on Earth is about 16 in Mars years.
+  scene:
+    bg: surface
+    colors:
+    - - 210
+      - 140
+      - 100
+    - - 150
+      - 70
+      - 40
+    big: 30 = 16.
+    big_y: 560
+- text: The days feel familiar. A Mars day lasts twenty four hours and thirty seven minutes.
+  caption: A Mars day lasts 24 h 37 min.
+  scene:
+    bg: surface
+    colors:
+    - - 200
+      - 150
+      - 110
+    - - 140
+      - 70
+      - 40
+    rows:
+    - l: EARTH DAY
+      r: 24 H
+    - l: MARS DAY
+      r: 24 H 37 MIN
+      mark: ok
+    rows_y: 640
+- text: So you'd get an extra thirty seven minutes of sleep every night. NASA rover teams have actually lived on Mars time.
+  scene:
+    bg: dark
+    color:
+    - 40
+    - 20
+    - 15
+    big: +37 MIN OF SLEEP.
+    big_y: 560
+- text: New Year's Eve outside? About minus sixty degrees on average, and the air is almost all carbon dioxide.
+  caption: 'Outside: about -60 °C on average, and the air is mostly CO₂.'
+  scene:
+    photo:
+      src: assets/whatif/mars-surface-nasa-3.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    stat:
+      to: 60
+      unit: ' °C'
+      label: BELOW ZERO, ON AVERAGE
+    stat_y: 420
+- text: But the fireworks would fly far. Mars gravity is only thirty eight percent of Earth's.
+  caption: Mars gravity is only 38% of Earth's.
+  scene:
+    bg: surface
+    colors:
+    - - 210
+      - 140
+      - 100
+    - - 150
+      - 70
+      - 40
+    stat:
+      to: 38
+      unit: '%'
+      label: OF EARTH'S GRAVITY
+    stat_y: 520
+    scout:
+      x: 540
+      y: 900
+      s: 0.8
+      pose: float
+      drift: -40
+- text: Send this to someone who'd like to be half their age on Mars.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who'd like to be half their age
+    share_y: 360
+    nocaptions: true

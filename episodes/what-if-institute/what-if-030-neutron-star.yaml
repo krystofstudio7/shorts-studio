@@ -1,0 +1,110 @@
+channel: what-if-institute
+id: what-if-030-neutron-star
+series: What If You
+number: 30
+title: What if you landed on a neutron star? ⭐
+hook: A teaspoon weighs a billion tonnes.
+description: 'A neutron star packs more mass than the Sun into a ball about the size of a city. Here''s what that does to everything near it.
+
+  '
+sources:
+- 'NASA Goddard, Neutron stars: about 1.4 times the Sun''s mass in a sphere about 20 km across; a teaspoon of its material would weigh about a billion tons on Earth; some spin hundreds of times a second.
+  https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html'
+- 'Hessels et al. 2006, Science 311: pulsar PSR J1748-2446ad spins 716 times per second. https://doi.org/10.1126/science.1123430'
+lines:
+- text: A teaspoon of this star weighs a billion tonnes.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    scout:
+      x: 820
+      y: 1500
+      s: 0.6
+      pose: fall
+- text: It's a neutron star. What's left after a giant star explodes and its core collapses.
+  scene:
+    bg: descent
+    colors:
+    - - 150
+      - 180
+      - 255
+    - - 40
+      - 40
+      - 120
+    speed: 900
+    big: A COLLAPSED STAR.
+    big_y: 560
+    shake: true
+- text: It holds more mass than our Sun, squeezed into a ball about twenty kilometers wide. The size of a city.
+  caption: More mass than the Sun, in a ball ~20 km wide. The size of a city.
+  scene:
+    bg: space
+    stat:
+      to: 20
+      unit: ' KM'
+      label: WIDE. MORE MASS THAN THE SUN
+    stat_y: 520
+- text: Its gravity is so strong that a ship falling in would hit the surface at about half the speed of light.
+  scene:
+    bg: descent
+    colors:
+    - - 60
+      - 80
+      - 200
+    - - 10
+      - 10
+      - 40
+    speed: 1500
+    big: HALF LIGHT SPEED.
+    big_y: 560
+    scout:
+      x: 540
+      y: 1100
+      s: 0.7
+      pose: fall
+- text: Mountains there would be millimeters tall. Anything taller gets crushed flat.
+  scene:
+    bg: surface
+    colors:
+    - - 20
+      - 20
+      - 50
+    - - 180
+      - 190
+      - 230
+    big: MILLIMETER MOUNTAINS.
+    big_y: 560
+- text: And some spin fast. The record holder turns seven hundred sixteen times every second.
+  caption: The record holder spins 716 times every second.
+  scene:
+    bg: space
+    stat:
+      to: 716
+      unit: ''
+      label: SPINS PER SECOND
+    stat_y: 520
+- text: Astronomers spot them as cosmic lighthouses, sweeping beams across space like a clock.
+  scene:
+    photo:
+      src: assets/whatif/nebula-nasa-2.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+    big: COSMIC LIGHTHOUSES.
+    big_y: 420
+- text: Send this to someone who thinks a teaspoon can't weigh a billion tonnes.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who'd lift the teaspoon
+    share_y: 360
+    nocaptions: true

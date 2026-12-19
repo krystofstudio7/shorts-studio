@@ -1,0 +1,98 @@
+channel: mind-mites
+id: brain-test-030
+series: Brain Test
+number: 30
+title: 'Brain Test #30: You learn a word, then see it everywhere 👀'
+hook: Now you'll see it everywhere.
+description: 'You notice a new car model and suddenly it''s on every street. Nothing changed but your attention. Comment the last thing you started seeing everywhere.
+
+  '
+sources:
+- 'Zwicky, A. (2005). Just between Dr. Language and I. Language Log: names the ''frequency illusion''.'
+- 'Wolfe, J. M. (2021). Guided Search 6.0 - An updated model of visual search. Psychonomic Bulletin & Review, 28, 1060-1092: what you are looking for guides what you notice.'
+lines:
+- text: Count the red cars you saw today.
+  scene:
+    big: RED CARS TODAY?
+    big_y: 900
+    countdown: 3
+    countdown_y: 1620
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+- text: No idea, right? Now, tomorrow you'll notice them everywhere.
+  scene:
+    big: 'TOMORROW: EVERYWHERE.'
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: smug
+- text: It's the frequency illusion. You learn a new word or see a new car, and suddenly it's in every street and article.
+  scene:
+    bg: dark
+    big: FREQUENCY ILLUSION.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: The world didn't change. Your brain just added it to the search list.
+  scene:
+    bg: dark
+    rows:
+    - l: WORLD
+      r: SAME
+    - l: YOUR FILTER
+      r: UPDATED
+      mark: ok
+    rows_y: 700
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: Your brain filters out most of what your eyes see. It keeps what you've told it matters.
+  scene:
+    big: YOU SEE WHAT MATTERS TO YOU.
+    big_y: 720
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: The trap. Then you think it's a trend, or a sign, when it's only your attention.
+  scene:
+    bg: dark
+    big: NOT A SIGN.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: shock
+- text: Use it on purpose. Tell your brain what to look for this year, and it will find it.
+  scene:
+    big: TELL IT WHAT TO FIND.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone. Now they'll see red cars too.
+  pause: 1.0
+  scene:
+    share: Send this to someone. Now they'll see red cars too.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

@@ -1,0 +1,101 @@
+channel: mind-mites
+id: brain-test-029
+series: Brain Test
+number: 29
+title: 'Brain Test #29: How good are you, really? 📊'
+hook: The worst scorers thought they were above average.
+description: 'In a famous study, people who scored lowest on logic and grammar tests guessed they did better than most. Comment where you''d rank yourself.
+
+  '
+sources:
+- Kruger, J. & Dunning, D. (1999). Unskilled and unaware of it - How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6),
+  1121-1134.
+lines:
+- text: Are you better than most people at logic? Quick, rank yourself.
+  scene:
+    rows:
+    - l: A
+      r: TOP HALF
+    - l: B
+      r: BOTTOM HALF
+    rows_y: 760
+    countdown: 3
+    countdown_y: 1620
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+- text: Most people pick A. But only half of us can be in the top half.
+  scene:
+    big: ONLY HALF CAN BE.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: smug
+- text: In 1999, students took tests in logic, grammar and humour, then guessed how they ranked.
+  scene:
+    big: TAKE THE TEST. GUESS YOUR RANK.
+    big_y: 720
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: The lowest scorers really ranked around the twelfth percentile, on average. They guessed sixty second.
+  caption: The lowest scorers really ranked ~12th percentile on average. They guessed 62nd.
+  scene:
+    rows:
+    - l: REAL
+      r: 12TH
+    - l: GUESSED
+      r: 62ND
+    rows_y: 720
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: The skills you need to do something well are the same skills you need to spot your own mistakes.
+  scene:
+    bg: dark
+    big: SAME SKILL.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: And the top scorers? They often guessed a bit too low. They assumed it was easy for everyone.
+  scene:
+    bg: dark
+    big: EXPERTS UNDERSELL.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: The fix is feedback. Ask someone honest how you're doing, and believe them.
+  scene:
+    big: GET FEEDBACK.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone who's sure they're above average.
+  pause: 1.0
+  scene:
+    share: Send this to someone who's sure they're above average.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

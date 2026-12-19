@@ -1,0 +1,102 @@
+channel: what-if-institute
+id: what-if-032-pale-blue-dot
+series: What If You
+number: 32
+title: What if you looked back at Earth from 6 billion km? 🌍
+hook: Everyone you know is this pixel.
+description: 'On 14 February 1990, Voyager 1 turned around and photographed Earth from about 6 billion kilometres away. The famous Pale Blue Dot.
+
+  '
+sources:
+- 'NASA JPL, Pale Blue Dot: Voyager 1 took the image on 14 February 1990 from about 6 billion km (40 AU); Earth fills less than a pixel (0.12 pixel). https://science.nasa.gov/resource/voyager-1s-pale-blue-dot/'
+- 'NASA, Voyager 1: launched 5 September 1977; now the most distant human-made object, more than 24 billion km from Earth. https://science.nasa.gov/mission/voyager/voyager-1/'
+lines:
+- text: Everyone you've ever known is on this dot.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: dark
+    color:
+    - 8
+    - 8
+    - 14
+    planet:
+      kind: earth
+      r: 10
+      x: 540
+      y: 960
+      spin: 0.1
+- text: In 1990, the Voyager 1 probe was leaving our solar system. Scientists asked it to turn around and take one last photo of home.
+  scene:
+    tag: VOYAGER 1, 14 FEB 1990
+    bg: space
+    big: ONE LAST PHOTO.
+    big_y: 560
+    scout:
+      x: 760
+      y: 1000
+      s: 0.6
+      pose: float
+- text: It was about six billion kilometers away. Light from Earth took more than five hours to reach it.
+  caption: About 6 billion km away. Light took over 5 hours to reach it.
+  scene:
+    bg: space
+    stat:
+      to: 6
+      unit: ' BN KM'
+      label: FROM HOME
+    stat_y: 520
+- text: In the picture, Earth is smaller than one pixel. A pale blue dot in a ray of sunlight.
+  scene:
+    bg: dark
+    color:
+    - 25
+    - 20
+    - 18
+    big: SMALLER THAN A PIXEL.
+    big_y: 560
+- text: Every war, every love story, every person who ever lived. All on that speck.
+  scene:
+    bg: space
+    planet:
+      kind: earth
+      r: 40
+      y: 1000
+      spin: 0.1
+    big: ALL OF US.
+    big_y: 560
+- text: Voyager 1 is still out there, now more than twenty four billion kilometers away, and still talking to us.
+  caption: Voyager 1 is still out there, 24+ billion km away, still talking to us.
+  scene:
+    bg: space
+    stat:
+      to: 24
+      unit: ' BN KM'
+      label: VOYAGER 1 TODAY
+    stat_y: 520
+    scout:
+      x: 760
+      y: 1000
+      s: 0.6
+      pose: wave
+- text: Next time a small thing feels huge, remember the dot.
+  scene:
+    bg: dark
+    color:
+    - 8
+    - 8
+    - 14
+    big: REMEMBER THE DOT.
+    big_y: 640
+- text: Send this to someone who's on the dot with you.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who's on the dot with you.
+    share_y: 360
+    nocaptions: true

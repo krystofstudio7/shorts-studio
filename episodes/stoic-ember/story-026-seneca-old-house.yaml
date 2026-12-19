@@ -1,0 +1,89 @@
+channel: stoic-ember
+id: story-026-seneca-old-house
+series: One Stoic Story
+number: 26
+title: Seneca visited his old house. It changed how he saw ageing.
+hook: The old doorkeeper was his childhood friend.
+description: 'Seneca went back to his country house and complained it was falling apart. Then he realised he had built it. One Stoic Story, true and short.
+
+  '
+sources:
+- Seneca, Moral Letters to Lucilius 12 (On Old Age), trans. Richard M. Gummere (1917), public domain.
+lines:
+- text: Seneca went home and met his own old age.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: city
+    figures:
+    - x: 540
+      pose: standing
+      h: 560
+- text: At his country house, he complained to the manager. The walls were crumbling, the trees dying.
+  scene:
+    tag: SENECA · LETTERS 12
+    setting: city
+    figures:
+    - x: 360
+      pose: standing
+      h: 560
+    - x: 700
+      pose: standing
+      h: 520
+      facing: -1
+- text: The manager said it wasn't his fault. The trees were just old. Seneca had planted them himself.
+  scene:
+    setting: black
+    big: HE PLANTED THEM.
+    big_y: 720
+    embers: 1.2
+- text: At the door sat a frail old man. I'm your steward's son, he said. I was your childhood playmate.
+  scene:
+    setting: night
+    figures:
+    - x: 360
+      pose: standing
+      h: 540
+    - x: 700
+      pose: seated
+      h: 380
+      facing: -1
+- text: Everywhere he looked, he saw his own age. So he made peace with it.
+  scene:
+    setting: black
+    quote:
+      text: Let us cherish and love old age; for it is full of pleasure if one knows how to use it.
+      source: Seneca · Letters 12 · trans. R. M. Gummere
+    quote_y: 820
+    nocaptions: true
+- text: Fruit tastes best just before it's over, he wrote. Live each day as if it closes the series.
+  scene:
+    photo:
+      src: assets/stoic/seneca-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.42
+      zoom:
+      - 1.0
+      - 1.12
+    big: EACH DAY, A WHOLE LIFE.
+    big_y: 560
+- text: Another year is ending. Don't count it as lost. Count what it gave you.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: seated
+      h: 480
+- text: Send this to someone who worries about getting older.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone who worries about getting older.
+    share_y: 520
+    nocaptions: true

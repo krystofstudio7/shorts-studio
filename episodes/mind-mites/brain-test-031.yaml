@@ -1,0 +1,104 @@
+channel: mind-mites
+id: brain-test-031
+series: Brain Test
+number: 31
+title: 'Brain Test #31: Why January feels so long 📅'
+hook: Why January lasts forever.
+description: Some months fly, some drag. Your brain judges time by how many new memories it made. Comment which month felt longest to you.
+sources:
+- Avni-Babad, D. & Ritov, I. (2003). Routine and the perception of time. Journal of Experimental Psychology - General, 132(4), 543-550.
+- Wittmann, M. (2009). The inner experience of time. Philosophical Transactions of the Royal Society B, 364(1525), 1955-1967.
+lines:
+- text: Which month feels longest? A or B?
+  scene:
+    rows:
+    - l: A
+      r: DECEMBER
+    - l: B
+      r: JANUARY
+    rows_y: 760
+    countdown: 3
+    countdown_y: 1620
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+- text: Most people say January. It has the same thirty one days.
+  scene:
+    rows:
+    - l: A
+      r: DECEMBER
+    - l: B
+      r: JANUARY
+      mark: ok
+    rows_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: smug
+- text: Here's the twist. Time feels slow while it's dull, but busy weeks feel long when you look back.
+  scene:
+    big: SLOW NOW. SHORT LATER.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: Your brain measures past time by counting new memories. Lots of new events, lots of time.
+  scene:
+    bg: dark
+    big: MEMORIES = TIME.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: Studies found routine weeks felt shorter in memory than weeks full of new things.
+  scene:
+    bg: dark
+    rows:
+    - l: ROUTINE
+      r: FEELS SHORT
+    - l: NEW
+      r: FEELS LONG
+      mark: ok
+    rows_y: 700
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: December is packed with new events, so it flies while it happens. January is the same days over, so it drags while you're in it.
+  scene:
+    big: JANUARY DRAGS.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: sad
+- text: The fix. Add one new thing each week. A new walk, a new recipe. Your year will feel longer, in a good way.
+  scene:
+    big: ONE NEW THING A WEEK.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone who's dreading January.
+  pause: 1.0
+  scene:
+    share: Send this to someone who's dreading January.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

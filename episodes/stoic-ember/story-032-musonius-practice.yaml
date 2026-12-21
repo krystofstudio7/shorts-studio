@@ -1,0 +1,84 @@
+channel: stoic-ember
+id: story-032-musonius-practice
+series: One Stoic Story
+number: 32
+title: The Stoic who said virtue is like learning the flute.
+hook: Nobody learns medicine by reading.
+description: 'Musonius Rufus, teacher of Epictetus, said goodness is a skill you practise, like medicine or music. Useful for any New Year''s resolution. One Stoic Story.
+
+  '
+sources:
+- 'Musonius Rufus, Lecture 5 (That practice is more important than theory), in Cora E. Lutz, Musonius Rufus: The Roman Socrates (1947), Yale Classical Studies 10. Paraphrased here, not quoted.'
+- 'Epictetus, Discourses 1.1 and 1.9: Musonius was his teacher.'
+lines:
+- text: You can't learn the flute by reading.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: room
+    figures:
+    - x: 380
+      pose: seated
+      h: 520
+    fire_x: 720
+- text: Musonius Rufus was the most famous Stoic teacher in Rome. Epictetus was his student.
+  scene:
+    tag: ROME · 1ST CENTURY AD
+    setting: city
+    figures:
+    - x: 360
+      pose: standing
+      h: 560
+    - x: 700
+      pose: seated
+      h: 380
+      facing: -1
+- text: His students once asked, which matters more, knowing the rules, or practising them?
+  scene:
+    setting: black
+    rows:
+    - l: A
+      r: THEORY
+    - l: B
+      r: PRACTICE
+    rows_y: 680
+- text: Practice, he said. Would you trust a doctor who had read every book but never treated a patient?
+  scene:
+    setting: black
+    big: PRACTICE.
+    big_y: 720
+    embers: 1.2
+- text: Or a musician who could explain every note but never played? Being good works the same way.
+  scene:
+    setting: room
+    figures:
+    - x: 380
+      pose: seated
+      h: 520
+    fire_x: 720
+- text: You don't become patient by reading about patience. You practise it on a hard day.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: standing
+      h: 540
+    big: PRACTISE ON HARD DAYS.
+    big_y: 640
+- text: So for this year's resolution, skip the plan. Pick one small thing and do it today.
+  scene:
+    setting: black
+    big: DO IT TODAY.
+    big_y: 720
+- text: Send this to someone with a big plan and no first step.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone with a big plan and no first step.
+    share_y: 520
+    nocaptions: true

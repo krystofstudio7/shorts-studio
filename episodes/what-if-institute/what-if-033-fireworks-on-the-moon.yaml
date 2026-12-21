@@ -1,0 +1,99 @@
+channel: what-if-institute
+id: what-if-033-fireworks-on-the-moon
+series: What If You
+number: 33
+title: What if New Year fireworks went off on the Moon? 🎆
+hook: No bang. No smoke. Huge sparks.
+description: 'Fireworks need oxygen? Not quite: they carry their own. Here''s what a New Year show would really look like on the Moon.
+
+  '
+sources:
+- 'NASA Glenn, What is a rocket / combustion: fireworks and rocket propellants carry their own oxidiser (e.g. potassium nitrate or perchlorate), so they burn without air. https://www.grc.nasa.gov/www/k-12/rocket/rktpow.html'
+- 'NASA Moon facts: no substantial atmosphere, so sound cannot travel; gravity about 1/6 of Earth''s (1.62 m/s²). https://science.nasa.gov/moon/facts/'
+lines:
+- text: Fireworks on the Moon. Total silence.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/whatif/moon-surface-nasa-2.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    scout:
+      x: 820
+      y: 1500
+      s: 0.6
+      pose: stand
+- text: First, would they even light? Yes. Fireworks carry their own oxygen, packed into the powder.
+  scene:
+    bg: dark
+    color:
+    - 15
+    - 15
+    - 25
+    big: THEY BRING THEIR OWN OXYGEN.
+    big_y: 560
+- text: But you'd hear nothing. Sound needs air to travel, and the Moon has almost none.
+  scene:
+    bg: space
+    big: NO BANG.
+    big_y: 560
+    scout:
+      x: 760
+      y: 1000
+      s: 0.6
+      pose: wave
+- text: No air also means no smoke clouds and no drag. Sparks fly in perfect straight lines and arcs.
+  scene:
+    bg: surface
+    colors:
+    - - 5
+      - 5
+      - 15
+    - - 150
+      - 150
+      - 150
+    big: PERFECT ARCS.
+    big_y: 560
+- text: With one sixth of Earth's gravity, they'd climb about six times higher and hang in the sky much longer.
+  caption: With 1/6 of Earth's gravity, they'd climb ~6x higher and hang much longer.
+  scene:
+    bg: space
+    stat:
+      to: 6
+      unit: x
+      label: HIGHER
+    stat_y: 520
+- text: And the shells would burst into perfect spheres. No wind to bend them.
+  scene:
+    bg: space
+    big: PERFECT SPHERES.
+    big_y: 560
+- text: So a Moon New Year would be beautiful, slow, and completely silent. You'd count down by radio.
+  scene:
+    photo:
+      src: assets/whatif/moon-surface-nasa-4.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    big: COUNT DOWN BY RADIO.
+    big_y: 420
+- text: Send this to someone who hates loud fireworks.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who hates loud fireworks.
+    share_y: 360
+    nocaptions: true

@@ -1,0 +1,107 @@
+channel: what-if-institute
+id: what-if-034-see-every-star
+series: What If You
+number: 34
+title: How many stars can you actually see? 🔭
+hook: Your eyes see about 4,500 stars.
+description: 'On a perfectly dark night, the human eye can see a few thousand stars. A space telescope sees millions in one patch of sky.
+
+  '
+sources:
+- 'Yale Bright Star Catalogue / NASA Space Place: about 9,000 stars are visible to the naked eye over the whole sky in perfect conditions, so about 4,500 from one place at one time, and far fewer from a
+  city. https://spaceplace.nasa.gov/'
+- 'NASA Nancy Grace Roman Space Telescope: designed to image areas of sky about 200 times larger than Hubble''s infrared camera, capturing millions of stars in a single survey. https://science.nasa.gov/mission/roman-space-telescope/'
+- 'ESA Gaia: has mapped positions of about 1.8 billion stars in the Milky Way. https://www.esa.int/Science_Exploration/Space_Science/Gaia'
+lines:
+- text: From a dark field, you can see about four thousand five hundred stars.
+  caption: From a dark field you can see about 4,500 stars.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/whatif/galaxy-nasa-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+    scout:
+      x: 820
+      y: 1500
+      s: 0.6
+      pose: stand
+- text: That's half the sky, on a perfect moonless night. About nine thousand across the whole sky.
+  scene:
+    bg: space
+    stat:
+      to: 9000
+      unit: ''
+      label: VISIBLE OVER THE WHOLE SKY
+    stat_y: 520
+- text: From a city? Often just a few dozen. Light pollution washes out the rest.
+  scene:
+    bg: dark
+    color:
+    - 40
+    - 30
+    - 50
+    big: A FEW DOZEN.
+    big_y: 560
+- text: Now zoom with a space telescope. One deep image can hold millions of stars in a patch smaller than the full Moon.
+  scene:
+    photo:
+      src: assets/whatif/nebula-nasa-3.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.3
+    big: MILLIONS.
+    big_y: 420
+- text: Europe's Gaia mission has mapped nearly two billion stars in our galaxy.
+  caption: ESA's Gaia has mapped about 1.8 billion stars in our galaxy.
+  scene:
+    bg: space
+    stat:
+      to: 1.8
+      unit: ' BN'
+      label: STARS MAPPED BY GAIA
+      decimals: 1
+    stat_y: 520
+- text: And that's only about one percent of the Milky Way.
+  scene:
+    bg: space
+    big: ABOUT 1%.
+    big_y: 560
+    scout:
+      x: 760
+      y: 1000
+      s: 0.6
+      pose: fall
+- text: Want to see more tonight? Get away from lights and give your eyes twenty minutes in the dark.
+  caption: Get away from lights and give your eyes 20 minutes in the dark.
+  scene:
+    photo:
+      src: assets/whatif/meteor-shower-nasa-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    big: 20 MINUTES IN THE DARK.
+    big_y: 420
+- text: Send this to someone who's never seen a truly dark sky.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who's never seen a truly dark sky.
+    share_y: 360
+    nocaptions: true

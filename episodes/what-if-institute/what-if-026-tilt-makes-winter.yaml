@@ -4,8 +4,9 @@ series: What If You
 number: 26
 title: Winter isn't caused by distance from the Sun 🌍
 hook: We're closest to the Sun in January.
-description: |
-  21 December is the winter solstice in the northern hemisphere. Yet Earth is closest to the Sun in early January. Winter comes from Earth's tilt, not its distance.
+description: '21 December is the winter solstice in the northern hemisphere. Yet Earth is closest to the Sun in early January. Winter comes from Earth''s tilt, not its distance.
+
+  '
 sources:
 - 'NASA Space Place, What causes the seasons?: Earth''s axis is tilted about 23.5 degrees; seasons come from the tilt, not distance. https://spaceplace.nasa.gov/seasons/'
 - 'NASA: Earth is about 147 million km from the Sun at perihelion in early January and about 152 million km at aphelion in early July. https://science.nasa.gov/earth/facts/'
@@ -63,8 +64,9 @@ lines:
       spin: 0.15
     stat:
       to: 23.5
-      unit: '°'
+      unit: °
       label: EARTH'S TILT
+      decimals: 1
     stat_y: 420
 - text: In December, the north leans away. Sunlight hits at a low angle and spreads thin, and days are short.
   scene:

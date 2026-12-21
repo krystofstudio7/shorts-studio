@@ -1,0 +1,97 @@
+channel: stoic-ember
+id: story-031-janus-new-year
+series: One Stoic Story
+number: 31
+title: Why the year starts in January. Blame Rome.
+hook: The year once started in March.
+description: 'Rome''s year originally began in March. In 153 BC, 1 January took over, the month of Janus, the god who looks both ways. Marcus Aurelius had a different view of time. One Stoic Story.
+
+  '
+sources:
+- 'Livy, Periochae 47, and Fasti Praenestini: from 153 BC the consuls entered office on 1 January, which became the start of the civil year.'
+- 'Ovid, Fasti 1: Janus, two-faced god of beginnings, gives his name to January.'
+- Marcus Aurelius, Meditations 2.14, trans. George Long (1862), public domain.
+lines:
+- text: The year used to start in March.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/roman-forum-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+- text: Rome's oldest calendar began in spring. That's why September, October, November and December mean seventh, eighth, ninth and tenth.
+  scene:
+    tag: ROME
+    setting: black
+    rows:
+    - l: SEPTEM
+      r: '7'
+    - l: OCTO
+      r: '8'
+    - l: NOVEM
+      r: '9'
+    - l: DECEM
+      r: '10'
+    rows_y: 640
+- text: In 153 BC, Rome moved the start of the official year to the first of January, when new consuls took office.
+  scene:
+    tag: 153 BC
+    setting: city
+    figures:
+    - x: 360
+      pose: standing
+      h: 560
+    - x: 700
+      pose: standing
+      h: 520
+      facing: -1
+- text: January belongs to Janus, the god with two faces. One looks back at the old year, one looks ahead.
+  scene:
+    setting: black
+    big: ONE FACE BACK. ONE FACE AHEAD.
+    big_y: 720
+    embers: 1.2
+- text: Marcus Aurelius would add a third direction. Now.
+  scene:
+    setting: black
+    quote:
+      text: The present is the same to all... for a man cannot lose either the past or the future.
+      source: Marcus Aurelius · Meditations 2.14 · trans. G. Long
+    quote_y: 820
+    nocaptions: true
+- text: You can't lose the past, he said, because it's gone. Or the future, because you don't have it yet. Only this moment is yours.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: seated
+      h: 480
+- text: So look back once, look ahead once, and then live today.
+  scene:
+    photo:
+      src: assets/stoic/marcus-aurelius-commons-2.jpg
+      focus:
+      - 0.5
+      - 0.42
+      zoom:
+      - 1.0
+      - 1.12
+    big: THEN LIVE TODAY.
+    big_y: 560
+- text: Send this to someone who's already planning next December.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone who's already planning next year
+    share_y: 520
+    nocaptions: true

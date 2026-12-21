@@ -5,7 +5,7 @@
     "title": "Brain Test #1: Most people get this wrong 🐛",
     "youtube_id": "SguR-Rqp4WM",
     "yt": {
-      "views": 85,
+      "views": 86,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -27,7 +27,7 @@
     "title": "Brain Test #2: The lily pad trick 🐛",
     "youtube_id": "3EvUwQWRcB0",
     "yt": {
-      "views": 355,
+      "views": 356,
       "likes": 6,
       "comments": 0,
       "shares": 0,
@@ -106,7 +106,7 @@
     "instagram_id": "18119355719319247",
     "facebook_id": "1311773491046887",
     "yt": {
-      "views": 275,
+      "views": 276,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -205,11 +205,11 @@
     "instagram_id": "17915985711490597",
     "facebook_id": "2902894553403164",
     "yt": {
-      "views": 1041,
+      "views": 1042,
       "likes": 18,
       "comments": 0,
       "shares": 0,
-      "view_pct": 46.86,
+      "view_pct": 46.89,
       "view_sec": 17.0,
       "subs": 0
     },
@@ -528,6 +528,229 @@
     }
   },
   {
+    "channel": "mind-mites",
+    "id": "brain-test-018",
+    "title": "Brain Test #18: Which would you repeat? 🧊",
+    "youtube_id": "yQ7VxhVGz9U",
+    "instagram_id": "18127723309907960",
+    "facebook_id": "1562989682325582",
+    "yt": {
+      "views": 41,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 35.74,
+      "view_sec": 14.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 49,
+      "reach": 46,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 8521
+    },
+    "episode": {
+      "hook": "Pick one to do again. A, or B?",
+      "hook_score": 30,
+      "screen_hook": "More pain. People chose it anyway.",
+      "est_seconds": 39,
+      "loop": true
+    }
+  },
+  {
+    "channel": "mind-mites",
+    "id": "brain-test-019",
+    "title": "Brain Test #19: Find your blind spot 👁️",
+    "youtube_id": "NoxjPQt1WLQ",
+    "instagram_id": "18027573965719152",
+    "facebook_id": "1133006659552097",
+    "yt": {
+      "views": 952,
+      "likes": 9,
+      "comments": 2,
+      "shares": 0,
+      "view_pct": 38.85,
+      "view_sec": 15.0,
+      "subs": 1
+    },
+    "ig": {
+      "views": 128,
+      "reach": 112,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 9010
+    },
+    "episode": {
+      "hook": "Make this ball vanish. Close your right eye.",
+      "hook_score": 47,
+      "screen_hook": "Make this ball vanish.",
+      "est_seconds": 41,
+      "loop": true
+    }
+  },
+  {
+    "channel": "mind-mites",
+    "id": "brain-test-020",
+    "title": "Brain Test #20: Why songs grow on you 🎵",
+    "youtube_id": "RcOLl0xNA_E",
+    "instagram_id": "18148498261717461",
+    "facebook_id": "2175152646458253",
+    "yt": {
+      "views": 1002,
+      "likes": 8,
+      "comments": 1,
+      "shares": 0,
+      "view_pct": 46.65,
+      "view_sec": 17.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 13,
+      "reach": 12,
+      "shares": 0,
+      "saved": 0,
+      "likes": 1,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 4609
+    },
+    "episode": {
+      "hook": "Which of these words means something good?",
+      "hook_score": 30,
+      "screen_hook": "You like it because you've seen it.",
+      "est_seconds": 38,
+      "loop": false
+    }
+  },
+  {
+    "channel": "mind-mites",
+    "id": "brain-test-021",
+    "title": "Brain Test #21: How long does a habit really take? 🔁",
+    "youtube_id": "0s1pHEILjnU",
+    "instagram_id": "18201891379399883",
+    "facebook_id": "2370816927044508",
+    "yt": {
+      "views": 603,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 45.9,
+      "view_sec": 16.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 10,
+      "reach": 8,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 11032
+    },
+    "episode": {
+      "hook": "How many days to build a habit? Guess.",
+      "hook_score": 39,
+      "screen_hook": "It's not 21 days.",
+      "est_seconds": 38,
+      "loop": false
+    }
+  },
+  {
+    "channel": "mind-mites",
+    "id": "brain-test-022",
+    "title": "Brain Test #22: Do 92% of New Year's resolutions fail? 📅",
+    "youtube_id": "aJu5VaGouGE",
+    "instagram_id": "17915707587307266",
+    "facebook_id": "4303610036438940",
+    "yt": {
+      "views": 159,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 27.66,
+      "view_sec": 11.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 111,
+      "reach": 98,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 4033
+    },
+    "episode": {
+      "hook": "Ninety two percent of resolutions fail. True or false?",
+      "hook_score": 63,
+      "screen_hook": "That 92% number has no study.",
+      "est_seconds": 39,
+      "loop": true
+    }
+  },
+  {
+    "channel": "mind-mites",
+    "id": "brain-test-023",
+    "title": "Brain Test #23: The gift people actually want 🎁",
+    "youtube_id": "AJNDaPE0N5U",
+    "instagram_id": "18115022462251390",
+    "facebook_id": "2377851819669831",
+    "yt": {
+      "views": 242,
+      "likes": 3,
+      "comments": 0
+    },
+    "ig": {
+      "views": 2,
+      "reach": 2,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 3286
+    },
+    "episode": {
+      "hook": "Which gift would they love more? A or B?",
+      "hook_score": 30,
+      "screen_hook": "Surprise gift, or the one they asked for?",
+      "est_seconds": 34,
+      "loop": true
+    }
+  },
+  {
+    "channel": "mind-mites",
+    "id": "brain-test-024",
+    "title": "Brain Test #24: Read this sign out loud 👀",
+    "youtube_id": "wXbdCJy2t8M",
+    "instagram_id": "18019728419990989",
+    "facebook_id": "987797600862693",
+    "yt": {
+      "views": 881,
+      "likes": 4,
+      "comments": 0
+    },
+    "ig": {
+      "views": 12,
+      "reach": 12,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 12228
+    },
+    "episode": {
+      "hook": "Read this out loud. Is anything wrong?",
+      "hook_score": 47,
+      "screen_hook": "Read this. Find the mistake.",
+      "est_seconds": 37,
+      "loop": true
+    }
+  },
+  {
     "channel": "stoic-ember",
     "id": "story-001-seneca-corsica",
     "title": "Seneca was exiled for 8 years. Here's what he wrote home.",
@@ -578,7 +801,7 @@
     "youtube_id": "UhltYc9sV0Y",
     "yt": {
       "views": 148,
-      "likes": 12,
+      "likes": 11,
       "comments": 1,
       "shares": 0,
       "view_pct": 66.78,
@@ -601,8 +824,8 @@
     "instagram_id": "18167519848519757",
     "facebook_id": "952000854371923",
     "yt": {
-      "views": 355,
-      "likes": 21,
+      "views": 359,
+      "likes": 20,
       "comments": 1,
       "shares": 0,
       "view_pct": 72.92,
@@ -634,12 +857,12 @@
     "instagram_id": "18106122203570220",
     "facebook_id": "1148200054670976",
     "yt": {
-      "views": 86,
+      "views": 88,
       "likes": 5,
       "comments": 0,
       "shares": 0,
-      "view_pct": 50.71,
-      "view_sec": 21.0,
+      "view_pct": 48.76,
+      "view_sec": 20.0,
       "subs": 0
     },
     "ig": {
@@ -733,7 +956,7 @@
     "instagram_id": "18029707040696476",
     "facebook_id": "29141238525528184",
     "yt": {
-      "views": 660,
+      "views": 661,
       "likes": 33,
       "comments": 2,
       "shares": 5,
@@ -1056,6 +1279,229 @@
     }
   },
   {
+    "channel": "stoic-ember",
+    "id": "story-018-saturnalia",
+    "title": "Rome's wildest week, and Seneca's strange advice for it.",
+    "youtube_id": "WXwUAzj_3GU",
+    "instagram_id": "18140014742502973",
+    "facebook_id": "1524480556238234",
+    "yt": {
+      "views": 31,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 51.93,
+      "view_sec": 19.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 14,
+      "reach": 12,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 4150
+    },
+    "episode": {
+      "hook": "Rome partied. Seneca ate like a beggar.",
+      "hook_score": 39,
+      "screen_hook": "Rome's party week. Seneca practised poverty.",
+      "est_seconds": 43,
+      "loop": true
+    }
+  },
+  {
+    "channel": "stoic-ember",
+    "id": "story-019-epictetus-lamp",
+    "title": "A thief stole Epictetus' lamp. His answer was perfect.",
+    "youtube_id": "r-Zeg71ao0k",
+    "instagram_id": "18111218267204400",
+    "facebook_id": "984665104507108",
+    "yt": {
+      "views": 58,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 54.88000000000001,
+      "view_sec": 20.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 12,
+      "reach": 11,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 4125
+    },
+    "episode": {
+      "hook": "Epictetus lost his lamp. He wasn't angry.",
+      "hook_score": 44,
+      "screen_hook": "A thief stole his lamp.",
+      "est_seconds": 44,
+      "loop": true
+    }
+  },
+  {
+    "channel": "stoic-ember",
+    "id": "story-020-retreat-within",
+    "title": "The emperor wanted a holiday. He found one in his head.",
+    "youtube_id": "ArJDyvMGXF8",
+    "instagram_id": "18226104808352794",
+    "facebook_id": "1187889143699132",
+    "yt": {
+      "views": 382,
+      "likes": 10,
+      "comments": 1,
+      "shares": 1,
+      "view_pct": 55.03,
+      "view_sec": 18.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 9,
+      "reach": 8,
+      "shares": 0,
+      "saved": 1,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 11135
+    },
+    "episode": {
+      "hook": "Marcus Aurelius never got a holiday.",
+      "hook_score": 60,
+      "screen_hook": "An emperor who couldn't take holidays.",
+      "est_seconds": 39,
+      "loop": true
+    }
+  },
+  {
+    "channel": "stoic-ember",
+    "id": "story-021-colosseum",
+    "title": "Seneca went to the games. He came home worse.",
+    "youtube_id": "0BlLy0SmjhA",
+    "instagram_id": "17955331365354504",
+    "facebook_id": "1216323967641928",
+    "yt": {
+      "views": 163,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 72.92,
+      "view_sec": 27.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 36,
+      "reach": 34,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 6785
+    },
+    "episode": {
+      "hook": "Seneca watched the games. He came home crueller.",
+      "hook_score": 30,
+      "screen_hook": "He went to the games. Came back crueller.",
+      "est_seconds": 44,
+      "loop": true
+    }
+  },
+  {
+    "channel": "stoic-ember",
+    "id": "story-022-it-was-returned",
+    "title": "For anyone missing someone this Christmas.",
+    "youtube_id": "v7Cs0KZBQ2k",
+    "instagram_id": "18108503123032289",
+    "facebook_id": "1425748099412926",
+    "yt": {
+      "views": 537,
+      "likes": 10,
+      "comments": 0,
+      "shares": 1,
+      "view_pct": 62.44,
+      "view_sec": 21.0,
+      "subs": 1
+    },
+    "ig": {
+      "views": 121,
+      "reach": 107,
+      "shares": 2,
+      "saved": 3,
+      "likes": 3,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 8784
+    },
+    "episode": {
+      "hook": "Never say, I have lost it.",
+      "hook_score": 55,
+      "screen_hook": "Never say \"I have lost it.\"",
+      "est_seconds": 43,
+      "loop": false
+    }
+  },
+  {
+    "channel": "stoic-ember",
+    "id": "story-023-thank-you-list",
+    "title": "The emperor's private book starts with a thank-you list.",
+    "youtube_id": "woJnFKY5xno",
+    "instagram_id": "18035964872874321",
+    "facebook_id": "2733932337068060",
+    "yt": {
+      "views": 506,
+      "likes": 2,
+      "comments": 0
+    },
+    "ig": {
+      "views": 90,
+      "reach": 72,
+      "shares": 3,
+      "saved": 0,
+      "likes": 2,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 7044
+    },
+    "episode": {
+      "hook": "Marcus Aurelius started his diary with thank you.",
+      "hook_score": 47,
+      "screen_hook": "The emperor's diary starts with thanks.",
+      "est_seconds": 41,
+      "loop": false
+    }
+  },
+  {
+    "channel": "stoic-ember",
+    "id": "story-024-plague",
+    "title": "A plague hit Rome. The emperor feared something worse.",
+    "youtube_id": "DiZoN9spn18",
+    "instagram_id": "18138289552815685",
+    "facebook_id": "1407332654653487",
+    "yt": {
+      "views": 1317,
+      "likes": 30,
+      "comments": 0
+    },
+    "ig": {
+      "views": 0,
+      "reach": 0,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 0
+    },
+    "episode": {
+      "hook": "Rome had a plague. Marcus feared worse.",
+      "hook_score": 39,
+      "screen_hook": "He ruled through a plague. Wrote this.",
+      "est_seconds": 43,
+      "loop": false
+    }
+  },
+  {
     "channel": "what-if-institute",
     "id": "what-if-001-jupiter",
     "title": "What if you fell into Jupiter? 🪐",
@@ -1129,7 +1575,7 @@
     "facebook_id": "1619725919636326",
     "yt": {
       "views": 708,
-      "likes": 22,
+      "likes": 21,
       "comments": 0,
       "shares": 0,
       "view_pct": 70.1,
@@ -1604,6 +2050,229 @@
       "screen_hook": "4.5 billion years. Under a minute.",
       "est_seconds": 41,
       "loop": false
+    }
+  },
+  {
+    "channel": "what-if-institute",
+    "id": "what-if-019-mercury",
+    "title": "What if you flew to Mercury? ☿️",
+    "youtube_id": "WwkvzpmW7kU",
+    "instagram_id": "17873070177678419",
+    "facebook_id": "1185567037275246",
+    "yt": {
+      "views": 50,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 26.43,
+      "view_sec": 12.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 117,
+      "reach": 101,
+      "shares": 0,
+      "saved": 0,
+      "likes": 1,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 9999
+    },
+    "episode": {
+      "hook": "Mercury is next door. But it took eight years.",
+      "hook_score": 59,
+      "screen_hook": "The closest planet took eight years.",
+      "est_seconds": 43,
+      "loop": true
+    }
+  },
+  {
+    "channel": "what-if-institute",
+    "id": "what-if-020-fake-mars-base",
+    "title": "What if you lived a year in a fake Mars base? 🔴",
+    "youtube_id": "qK2eRdiqY7o",
+    "instagram_id": "18161949514518813",
+    "facebook_id": "1162431976782704",
+    "yt": {
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 29.74,
+      "view_sec": 13.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 112,
+      "reach": 101,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 9712
+    },
+    "episode": {
+      "hook": "Four people. One fake Mars. Sealed in.",
+      "hook_score": 51,
+      "screen_hook": "378 days. Never went outside.",
+      "est_seconds": 41,
+      "loop": true
+    }
+  },
+  {
+    "channel": "what-if-institute",
+    "id": "what-if-021-pluto",
+    "title": "What if you stood on Pluto? 🧊",
+    "youtube_id": "q3uoxcoFqeo",
+    "instagram_id": "18652282222006150",
+    "facebook_id": "1712099986927990",
+    "yt": {
+      "views": 143,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 45.36,
+      "view_sec": 23.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 1,
+      "reach": 1,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 4306
+    },
+    "episode": {
+      "hook": "On Pluto, even the air would freeze.",
+      "hook_score": 39,
+      "screen_hook": "Minus 230 degrees. And a heart.",
+      "est_seconds": 45,
+      "loop": true
+    }
+  },
+  {
+    "channel": "what-if-institute",
+    "id": "what-if-022-iss-sunrises",
+    "title": "What if you lived on the space station? 🛰️",
+    "youtube_id": "-rMeAdpU9ys",
+    "instagram_id": "18155567209609943",
+    "facebook_id": "2545560732642830",
+    "yt": {
+      "views": 94,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 35.97,
+      "view_sec": 16.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 72,
+      "reach": 62,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 7994
+    },
+    "episode": {
+      "hook": "Up here, you get sixteen sunrises a day.",
+      "hook_score": 38,
+      "screen_hook": "Sixteen sunrises. Every single day.",
+      "est_seconds": 40,
+      "loop": true
+    }
+  },
+  {
+    "channel": "what-if-institute",
+    "id": "what-if-023-venus",
+    "title": "What if you landed on Venus? 🟠",
+    "youtube_id": "FJaEWpjm1eg",
+    "instagram_id": "17903268630396420",
+    "facebook_id": "1862103641773639",
+    "yt": {
+      "views": 82,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "view_pct": 78.21,
+      "view_sec": 39.0,
+      "subs": 0
+    },
+    "ig": {
+      "views": 65,
+      "reach": 63,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 7740
+    },
+    "episode": {
+      "hook": "The toughest probe on Venus lasted two hours.",
+      "hook_score": 47,
+      "screen_hook": "The best lander lasted two hours.",
+      "est_seconds": 43,
+      "loop": true
+    }
+  },
+  {
+    "channel": "what-if-institute",
+    "id": "what-if-024-saturn-rings",
+    "title": "What if you flew through Saturn's rings? 🪐",
+    "youtube_id": "AEVCzHbYBVg",
+    "instagram_id": "17962153170330702",
+    "facebook_id": "1170185445623158",
+    "yt": {
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    "ig": {
+      "views": 112,
+      "reach": 99,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 8895
+    },
+    "episode": {
+      "hook": "Saturn's rings are often only ten meters thick.",
+      "hook_score": 56,
+      "screen_hook": "Ten meters thick. Twenty Earths wide.",
+      "est_seconds": 46,
+      "loop": true
+    }
+  },
+  {
+    "channel": "what-if-institute",
+    "id": "what-if-025-red-giant-sun",
+    "title": "What if the Sun became a red giant? 🔴",
+    "youtube_id": "fBYko1yNPrk",
+    "instagram_id": "18127406476940103",
+    "facebook_id": "2782759315488086",
+    "yt": {
+      "views": 14,
+      "likes": 0,
+      "comments": 0
+    },
+    "ig": {
+      "views": 160,
+      "reach": 140,
+      "shares": 0,
+      "saved": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig_reels_avg_watch_time": 21139
+    },
+    "episode": {
+      "hook": "One day, the Sun will swallow Mercury.",
+      "hook_score": 42,
+      "screen_hook": "One day the Sun swallows Mercury.",
+      "est_seconds": 42,
+      "loop": true
     }
   }
 ]

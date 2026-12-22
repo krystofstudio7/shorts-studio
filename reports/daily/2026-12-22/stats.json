@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
   "subs": {
-    "what-if-institute": 12,
-    "stoic-ember": 16,
+    "what-if-institute": 11,
+    "stoic-ember": 18,
     "mind-mites": 6
   },
   "videos": {
@@ -11,7 +11,7 @@
         "views": 86,
         "likes": 2,
         "comments": 0,
-        "shares": null,
+        "shares": 0,
         "reach": null
       }
     },
@@ -54,7 +54,7 @@
         "views": 276,
         "likes": 2,
         "comments": 0,
-        "shares": null,
+        "shares": 0,
         "reach": null
       },
       "ig": {
@@ -355,10 +355,10 @@
     },
     "mind-mites/brain-test-024": {
       "yt": {
-        "views": 879,
-        "likes": 4,
+        "views": 1025,
+        "likes": 5,
         "comments": 0,
-        "shares": null,
+        "shares": 1,
         "reach": null
       },
       "ig": {
@@ -371,8 +371,24 @@
     },
     "mind-mites/brain-test-025": {
       "yt": {
-        "views": 171,
-        "likes": 3,
+        "views": 218,
+        "likes": 2,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      "ig": {
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "reach": 1
+      }
+    },
+    "mind-mites/brain-test-026": {
+      "yt": {
+        "views": 2,
+        "likes": 0,
         "comments": 0,
         "shares": null,
         "reach": null
@@ -702,7 +718,7 @@
     },
     "stoic-ember/story-022-it-was-returned": {
       "yt": {
-        "views": 538,
+        "views": 540,
         "likes": 10,
         "comments": 0,
         "shares": 3,
@@ -734,10 +750,10 @@
     },
     "stoic-ember/story-024-plague": {
       "yt": {
-        "views": 1323,
+        "views": 1353,
         "likes": 30,
         "comments": 0,
-        "shares": null,
+        "shares": 0,
         "reach": null
       },
       "ig": {
@@ -750,18 +766,34 @@
     },
     "stoic-ember/story-025-only-time-is-ours": {
       "yt": {
-        "views": 168,
-        "likes": 4,
+        "views": 1147,
+        "likes": 18,
         "comments": 0,
         "shares": null,
         "reach": null
       },
       "ig": {
-        "views": 2,
+        "views": 12,
         "likes": 0,
         "comments": 0,
         "shares": 0,
-        "reach": 2
+        "reach": 10
+      }
+    },
+    "stoic-ember/story-026-seneca-old-house": {
+      "yt": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      "ig": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "reach": 0
       }
     },
     "what-if-institute/what-if-001-jupiter": {
@@ -1109,7 +1141,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "shares": null,
+        "shares": 0,
         "reach": null
       },
       "ig": {
@@ -1122,10 +1154,10 @@
     },
     "what-if-institute/what-if-025-red-giant-sun": {
       "yt": {
-        "views": 18,
-        "likes": 0,
+        "views": 53,
+        "likes": 1,
         "comments": 0,
-        "shares": null,
+        "shares": 0,
         "reach": null
       },
       "ig": {
@@ -1138,18 +1170,34 @@
     },
     "what-if-institute/what-if-026-tilt-makes-winter": {
       "yt": {
-        "views": 206,
+        "views": 580,
         "likes": 8,
         "comments": 0,
         "shares": null,
         "reach": null
       },
       "ig": {
-        "views": 142,
+        "views": 176,
         "likes": 3,
         "comments": 0,
         "shares": 0,
-        "reach": 121
+        "reach": 149
+      }
+    },
+    "what-if-institute/what-if-028-europa-ocean": {
+      "yt": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      "ig": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "reach": 0
       }
     }
   }

@@ -1,0 +1,94 @@
+channel: stoic-ember
+id: story-039-suffer-in-imagination
+series: One Stoic Story
+number: 39
+title: Seneca on why worrying hurts more than the thing itself.
+hook: Most of your fears never happen.
+description: 'Seneca''s Letter 13: we suffer more often in imagination than in reality. One Stoic Story.
+
+  '
+sources:
+- 'Seneca, Moral Letters to Lucilius 13 (On Groundless Fears), trans. Richard M. Gummere (1917), public domain: "There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer
+  more often in imagination than in reality."'
+- Letter 13 advises asking whether the evil is certain, and notes that many feared things never arrive.
+lines:
+- text: Most of your fears never happen.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/seneca-commons-3.jpg
+      focus:
+      - 0.5
+      - 0.35
+      zoom:
+      - 1.0
+      - 1.15
+- text: Seneca served Nero, an emperor who could have him killed any day.
+  scene:
+    tag: ROME · AD 60s
+    photo:
+      src: assets/stoic/roman-forum-commons-3.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+      pan:
+      - 0.05
+      - 0
+- text: Yet in a letter to his friend Lucilius, he wrote this.
+  scene:
+    setting: black
+    quote:
+      text: We suffer more often in imagination than in reality.
+      source: Seneca · Letters 13 · trans. R. M. Gummere
+    quote_y: 820
+    nocaptions: true
+- text: A bad thing happens once. But if you worry about it for weeks first, you live through it a hundred times.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: standing
+      h: 540
+    rows:
+    - l: THE EVENT
+      r: ONCE
+    - l: THE WORRY
+      r: EVERY DAY
+    rows_y: 560
+- text: And often it never comes at all. Seneca said there are more things that can scare us than can crush us.
+  scene:
+    setting: black
+    big: MORE SCARES THAN WOUNDS.
+    big_y: 720
+    embers: 1.2
+- text: His test was simple. Is this certain? Is it happening now? If not, put it down until it is.
+  scene:
+    setting: room
+    figures:
+    - x: 380
+      pose: seated
+      h: 520
+    fire_x: 720
+    big: IS IT HAPPENING NOW?
+    big_y: 560
+- text: Write down the worry on your mind today. Check back in a month and see if it happened.
+  scene:
+    setting: black
+    big: CHECK BACK IN A MONTH.
+    big_y: 720
+- text: Send this to someone who worries at night.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone who worries at night.
+    share_y: 520
+    nocaptions: true

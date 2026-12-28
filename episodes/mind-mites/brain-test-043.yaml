@@ -1,0 +1,97 @@
+channel: mind-mites
+id: brain-test-043
+series: Brain Test
+number: 43
+title: 'Brain Test #43: Does Mozart make babies smarter? 🎻'
+hook: Does Mozart make babies smarter?
+description: The Mozart effect came from one small 1993 study of students, with a 15-minute boost. Big reviews found almost nothing. Music lessons are a different story.
+sources:
+- Rauscher, F. H., Shaw, G. L., & Ky, K. N. (1993). Music and spatial task performance. Nature 365, 611. 36 college students; effect lasted about 10-15 minutes.
+- 'Pietschnig, J., Voracek, M., & Formann, A. K. (2010). Mozart effect-Shmozart effect: A meta-analysis. Intelligence 38(3), 314-323. About 3,000 participants, small and unreliable effect.'
+- In 1998, Georgia governor Zell Miller proposed giving every newborn a classical music CD (New York Times, 15 January 1998).
+lines:
+- text: Does listening to Mozart make you smarter?
+  scene:
+    rows:
+    - l: A
+      r: YES, FOR LIFE
+    - l: B
+      r: 15 MINUTES, MAYBE
+    - l: C
+      r: 'NO'
+    rows_y: 720
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+    countdown: 3
+    countdown_y: 1620
+- text: In 1993, a short paper said students did better on a folding-paper puzzle after ten minutes of Mozart.
+  scene:
+    bg: dark
+    big: 10 MINUTES OF MOZART.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: Newspapers turned that into Mozart makes you smarter. A US governor even proposed giving every newborn a classical CD.
+  scene:
+    big: A CD FOR EVERY BABY.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: But the study had thirty-six college students, no babies. And the boost lasted about fifteen minutes.
+  caption: 36 college students, no babies. The boost lasted about 15 minutes.
+  scene:
+    bg: dark
+    rows:
+    - l: PEOPLE
+      r: 36 STUDENTS
+    - l: BABIES
+      r: ZERO
+    - l: LASTED
+      r: ABOUT 15 MIN
+    rows_y: 680
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: A review of about three thousand people later found the effect small and unreliable. Closer to B, or C.
+  caption: A review of about 3,000 people found it small and unreliable.
+  scene:
+    big: SMALL AND UNRELIABLE.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: Any music you enjoy can wake you up for a few minutes. Playing an instrument for years is a different question.
+  scene:
+    bg: dark
+    big: ENJOY IT ANYWAY.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: Send this to someone who played Mozart to their bump.
+  pause: 1.0
+  scene:
+    share: Send this to someone who played Mozart to their bump.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

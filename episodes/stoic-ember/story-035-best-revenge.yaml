@@ -1,0 +1,97 @@
+channel: stoic-ember
+id: story-035-best-revenge
+series: One Stoic Story
+number: 35
+title: Marcus Aurelius on the best way to get revenge.
+hook: The best revenge, according to an emperor.
+description: 'Meditations 6.6: the best way to avenge yourself is not to become like the person who wronged you. One Stoic Story.
+
+  '
+sources:
+- 'Marcus Aurelius, Meditations 6.6, trans. George Long (1862), public domain: "The best way of avenging thyself is not to become like the wrong doer."'
+- 'Cassius Dio, Roman History 72 (71).27-28: Marcus''s response to the revolt of Avidius Cassius in AD 175, wishing he could have pardoned him.'
+lines:
+- text: An emperor's strange idea of revenge.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/marcus-equestrian-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.4
+      zoom:
+      - 1.0
+      - 1.15
+- text: Marcus Aurelius could punish almost anyone. People lied to him, plotted against him, insulted him.
+  scene:
+    tag: ROME · AD 170s
+    photo:
+      src: assets/stoic/roman-forum-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+      pan:
+      - 0.05
+      - 0
+- text: In his private notebook, he wrote one line about it.
+  scene:
+    setting: black
+    quote:
+      text: The best way of avenging thyself is not to become like the wrong doer.
+      source: Marcus Aurelius · Meditations 6.6 · trans. G. Long
+    quote_y: 800
+    nocaptions: true
+- text: Think about what revenge usually means. Someone was cruel, so you become cruel back. Now there are two of them.
+  scene:
+    setting: night
+    figures:
+    - x: 360
+      pose: standing
+      h: 540
+    - x: 720
+      pose: standing
+      h: 540
+      facing: -1
+    big: NOW THERE ARE TWO.
+    big_y: 560
+- text: When his general Avidius Cassius rebelled and was killed, the historian Cassius Dio says Marcus grieved that he never got the chance to forgive him.
+  caption: When a general rebelled, Marcus regretted he never got to forgive him.
+  scene:
+    photo:
+      src: assets/stoic/roman-soldiers-commons-2.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+- text: For Marcus, the win wasn't hurting them back. It was staying who you are.
+  scene:
+    setting: black
+    big: STAY WHO YOU ARE.
+    big_y: 720
+    embers: 1.2
+- text: Someone wrong you lately? Don't let them change you. That's the revenge.
+  scene:
+    setting: room
+    figures:
+    - x: 380
+      pose: seated
+      h: 520
+    fire_x: 720
+- text: Send this to someone who wants to get even.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone who wants to get even.
+    share_y: 520
+    nocaptions: true

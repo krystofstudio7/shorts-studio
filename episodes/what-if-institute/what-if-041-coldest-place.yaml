@@ -1,0 +1,131 @@
+channel: what-if-institute
+id: what-if-041-coldest-place
+series: What If You
+number: 41
+title: What if you stood in the coldest place on Earth? 🥶
+hook: Minus 98 degrees. And it's real.
+description: 'Satellites found spots on the Antarctic plateau that reach about -98 °C on clear winter nights. The thermometer record is -89.2 °C at Vostok.
+
+  '
+sources:
+- 'Scambos, T. A. et al. (2018). Ultralow surface temperatures in East Antarctica from satellite thermal infrared mapping: the coldest places on Earth. Geophysical Research Letters 45, 6124-6133. Surface
+  temperatures near -98 °C in shallow hollows on the high plateau.'
+- 'World Meteorological Organization: lowest recorded air temperature -89.2 °C, Vostok Station, Antarctica, 21 July 1983. https://wmo.asu.edu/'
+- 'NSIDC news on the 2018 study: lead author said breathing such air could hurt the lungs within a few breaths.'
+lines:
+- text: Minus ninety-eight degrees. The coldest place on Earth.
+  caption: -98 °C. The coldest place on Earth.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: surface
+    colors:
+    - - 150
+      - 180
+      - 220
+    - - 225
+      - 235
+      - 245
+    stat:
+      to: -98
+      unit: ' °C'
+      label: COLDEST ON EARTH
+    stat_y: 760
+    scout:
+      x: 820
+      y: 1500
+      s: 0.6
+      pose: stand
+- text: Satellites found them in shallow dips high on the Antarctic ice plateau.
+  scene:
+    bg: surface
+    colors:
+    - - 60
+      - 80
+      - 130
+    - - 210
+      - 225
+      - 240
+    tag: EAST ANTARCTICA
+    big: TINY HOLLOWS IN THE ICE.
+    big_y: 560
+- text: On clear, still winter nights, the coldest air sinks into those dips, and keeps losing heat to the black sky.
+  scene:
+    bg: space
+    big: COLD AIR SINKS.
+    big_y: 560
+- text: The plateau is over three kilometres high, so the air is thin and dry. There's almost nothing to hold the heat.
+  scene:
+    bg: surface
+    colors:
+    - - 40
+      - 60
+      - 110
+    - - 200
+      - 215
+      - 235
+    rows:
+    - l: HIGH
+      r: THIN AIR
+    - l: DRY
+      r: NO CLOUDS
+    - l: DARK
+      r: NO SUN
+      mark: ok
+    rows_y: 620
+- text: The record with a thermometer is minus eighty-nine point two, at Russia's Vostok Station in 1983.
+  caption: The thermometer record is -89.2 °C, at Vostok Station in 1983.
+  scene:
+    bg: surface
+    colors:
+    - - 40
+      - 60
+      - 110
+    - - 200
+      - 215
+      - 235
+    stat:
+      to: -89.2
+      unit: ' °C'
+      label: VOSTOK 1983
+      decimals: 1
+    stat_y: 520
+- text: The lead scientist said breathing air that cold could hurt your lungs within a few breaths.
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 30
+    - 50
+    big: A FEW BREATHS.
+    big_y: 640
+- text: Right now it's summer there. Vostok is only around minus thirty.
+  caption: Right now it's summer there. Vostok is only around -30 °C.
+  scene:
+    bg: surface
+    colors:
+    - - 150
+      - 180
+      - 220
+    - - 225
+      - 235
+      - 245
+    big: ONLY -30 °C.
+    big_y: 560
+    scout:
+      x: 760
+      y: 1250
+      s: 0.6
+      pose: wave
+- text: Send this to someone who says it's the coldest day ever.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who says it's the coldest day ever.
+    share_y: 360
+    nocaptions: true

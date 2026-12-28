@@ -1,0 +1,122 @@
+channel: what-if-institute
+id: what-if-043-coin-from-skyscraper
+series: What If You
+number: 43
+title: What if you dropped a coin from a skyscraper? 🪙
+hook: A falling coin can't kill you.
+description: 'A coin dropped from a skyscraper flutters and reaches only about 40 km/h. It stings, but it won''t kill. Terminal velocity, explained.
+
+  '
+sources:
+- 'Louis Bloomfield, physicist, University of Virginia: tested pennies in a wind tunnel and from a balloon; top speed about 40 km/h (25 mph); hit feels like a bug. Reported by Scientific American and NPR.'
+- 'NASA Glenn Research Center, Terminal velocity: drag grows with speed until it equals weight. https://www.grc.nasa.gov/www/k-12/airplane/termv.html'
+- Skydiver belly-down terminal velocity about 195 km/h (USPA); large raindrops about 9 m/s (about 32 km/h).
+lines:
+- text: A falling coin can't kill you.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: dark
+    color:
+    - 30
+    - 40
+    - 60
+    big: IT WON'T KILL.
+    big_y: 760
+    scout:
+      x: 800
+      y: 1500
+      s: 0.6
+      pose: stand
+- text: A coin is flat and light, so it flips and flutters. Air pushes back harder and harder as it speeds up.
+  scene:
+    bg: descent
+    colors:
+    - - 30
+      - 50
+      - 80
+    - - 120
+      - 160
+      - 200
+    big: IT FLUTTERS.
+    big_y: 640
+- text: Within a few seconds, the push of the air equals its weight. It stops speeding up. That's called terminal velocity.
+  scene:
+    bg: dark
+    color:
+    - 30
+    - 40
+    - 60
+    rows:
+    - l: GRAVITY
+      r: PULLS DOWN
+    - l: AIR
+      r: PUSHES UP
+    - l: EQUAL
+      r: NO MORE SPEED
+      mark: ok
+    rows_y: 620
+- text: For a coin, that top speed is only about forty kilometres an hour.
+  caption: A coin's top speed is only about 40 km/h.
+  scene:
+    bg: dark
+    color:
+    - 30
+    - 40
+    - 60
+    stat:
+      to: 40
+      unit: ' KM/H'
+      label: A COIN'S TOP SPEED
+    stat_y: 520
+- text: A physicist tested it with pennies. He said getting hit feels like being hit by a bug.
+  scene:
+    bg: dark
+    color:
+    - 30
+    - 40
+    - 60
+    big: LIKE A BUG.
+    big_y: 640
+    scout:
+      x: 760
+      y: 1050
+      s: 0.6
+      pose: wave
+- text: Everything has its own limit. A raindrop tops out around thirty kilometres an hour. A skydiver, about two hundred.
+  caption: A raindrop tops out around 30 km/h. A skydiver, about 200.
+  scene:
+    bg: dark
+    color:
+    - 30
+    - 40
+    - 60
+    rows:
+    - l: RAINDROP
+      r: ABOUT 30 KM/H
+    - l: COIN
+      r: ABOUT 40 KM/H
+    - l: SKYDIVER
+      r: ABOUT 200 KM/H
+    rows_y: 620
+- text: Heavy, pointed things are the real danger. A dropped tool can kill. So still, don't drop anything.
+  scene:
+    bg: dark
+    color:
+    - 50
+    - 25
+    - 20
+    big: STILL, DON'T.
+    big_y: 640
+- text: Send this to someone who believed the coin myth.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who believed the coin myth.
+    share_y: 360
+    nocaptions: true

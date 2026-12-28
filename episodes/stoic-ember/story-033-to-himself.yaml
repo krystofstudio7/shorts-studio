@@ -1,0 +1,95 @@
+channel: stoic-ember
+id: story-033-to-himself
+series: One Stoic Story
+number: 33
+title: The emperor's famous book was never meant for us.
+hook: He never meant anyone to read this.
+description: 'Marcus Aurelius'' Meditations were private notes. The old manuscripts call them Ta eis heauton, "to himself". One Stoic Story.
+
+  '
+sources:
+- Marcus Aurelius, Meditations. The Greek manuscript title is Ta eis heauton ("things to himself"). Book 1 ends "Among the Quadi at the Granua"; Book 2 ends "This in Carnuntum." Trans. George Long (1862),
+  public domain.
+- Romans drafted everyday writing on wax tablets with a stylus, and wrote finished texts on papyrus. We do not know exactly what Marcus himself wrote on.
+- 'Hadot, P. (1998). The Inner Citadel: The Meditations of Marcus Aurelius. Harvard University Press: the Meditations as personal spiritual exercises, not a book for readers.'
+lines:
+- text: This book was never meant for you.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/marcus-aurelius-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.35
+      zoom:
+      - 1.0
+      - 1.15
+- text: Marcus Aurelius ruled Rome for nineteen years. For much of that time, he was at war on the Danube.
+  caption: Marcus ruled Rome for 19 years, much of it at war on the Danube.
+  scene:
+    tag: THE DANUBE FRONTIER · AD 170s
+    photo:
+      src: assets/stoic/roman-soldiers-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+      pan:
+      - 0.05
+      - 0
+- text: In camp at night, he wrote short notes to himself. Reminders. Arguments with his own temper.
+  scene:
+    setting: camp
+    figures:
+    - x: 420
+      pose: writing
+      h: 520
+    fire_x: 760
+- text: The old manuscripts give the book a plain title. Ta eis heauton. To himself.
+  scene:
+    setting: black
+    quote:
+      text: Ta eis heauton. To himself.
+      source: The Greek title of the Meditations
+    quote_y: 820
+    nocaptions: true
+- text: Some notes even say where. Among the Quadi. In Carnuntum. Army camps.
+  scene:
+    setting: camp
+    figures:
+    - x: 420
+      pose: writing
+      h: 520
+    fire_x: 760
+    tag: AMONG THE QUADI
+- text: That's why it repeats itself, and why it's so honest. He wasn't performing. He was practising.
+  scene:
+    setting: black
+    big: NOT PERFORMING. PRACTISING.
+    big_y: 720
+    embers: 1.2
+- text: Try it tonight. Three lines, just for you. What went wrong, and what you'll do better.
+  scene:
+    setting: room
+    figures:
+    - x: 380
+      pose: writing
+      h: 520
+    fire_x: 720
+    big: THREE LINES. FOR YOU.
+    big_y: 560
+- text: Send this to someone who keeps a journal.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone who keeps a journal.
+    share_y: 520
+    nocaptions: true

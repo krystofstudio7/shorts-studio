@@ -1,0 +1,106 @@
+channel: mind-mites
+id: brain-test-034
+series: Brain Test
+number: 34
+title: 'Brain Test #34: Why you still write last year 📅'
+hook: You'll write the wrong year. Here's why.
+description: Every January people write last year's date. Habits run on autopilot, triggered by context, and it takes a while to retrain them.
+sources:
+- 'Wood, W., Quinn, J. M., & Kashy, D. A. (2002). Habits in everyday life: Thought, emotion, and action. Journal of Personality and Social Psychology 83(6), 1281-1297. About 43% of daily behaviours were
+  performed almost daily in the same context, often while thinking about something else.'
+- Wood, W., & Neal, D. T. (2007). A new look at habits and the habit-goal interface. Psychological Review 114(4), 843-863.
+lines:
+- text: How long until you stop writing last year's date?
+  scene:
+    rows:
+    - l: A
+      r: A DAY
+    - l: B
+      r: A FEW WEEKS
+    - l: C
+      r: IT DEPENDS
+    rows_y: 720
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+    countdown: 3
+    countdown_y: 1620
+- text: Every January, millions of people write the old year on forms, notes and cheques. You know the year. Your hand doesn't.
+  scene:
+    bg: dark
+    big: YOUR HAND DOESN'T KNOW.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: You've written that year hundreds of times. Your brain stored it as a habit, a shortcut that fires without asking you.
+  scene:
+    big: A SHORTCUT.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: In one study, about forty-three percent of what people did each day was habit, done while thinking about something else.
+  caption: In one study, about 43% of daily actions were habits.
+  scene:
+    bg: dark
+    stat:
+      to: 43
+      unit: '%'
+      label: OF DAILY ACTIONS ARE HABITS
+    stat_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: shock
+- text: Habits are triggered by context. Pen, form, date box, and out comes the old number.
+  scene:
+    rows:
+    - l: CUE
+      r: DATE BOX
+    - l: HABIT
+      r: OLD YEAR
+    rows_y: 720
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: smug
+- text: So C. It depends on how often you write the date. Every repetition of the new year overwrites the old shortcut.
+  scene:
+    bg: dark
+    big: REPETITION WINS.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: Want to fix it faster? Write the new year ten times today. Same trick works for any habit you want to change.
+  scene:
+    big: WRITE IT 10 TIMES.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone who already wrote the wrong year.
+  pause: 1.0
+  scene:
+    share: Send this to someone who already wrote the wrong year.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

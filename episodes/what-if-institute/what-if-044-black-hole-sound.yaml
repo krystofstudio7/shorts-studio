@@ -1,0 +1,101 @@
+channel: what-if-institute
+id: what-if-044-black-hole-sound
+series: What If You
+number: 44
+title: What does a black hole sound like? 🕳️
+hook: This black hole hums a B-flat.
+description: 'The black hole in the Perseus galaxy cluster makes pressure waves in hot gas: a B-flat 57 octaves below middle C. NASA sped it up so we can hear it.
+
+  '
+sources:
+- 'NASA Chandra X-ray Observatory (2003): ripples in hot gas around the supermassive black hole in the Perseus cluster correspond to a B-flat 57 octaves below middle C; one wave takes about 10 million years.
+  https://chandra.harvard.edu/photo/2003/perseus/'
+- 'NASA (2022), Black hole sonification: the Perseus sound waves scaled up 57 and 58 octaves, 144 quadrillion and 288 quadrillion times their original frequency. https://www.nasa.gov/image-article/new-nasa-black-hole-sonifications-with-remix/'
+lines:
+- text: This black hole hums a B-flat.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/whatif/black-hole-nasa-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+    big: ONE NOTE.
+    big_y: 760
+- text: It sits in the Perseus galaxy cluster, about two hundred and forty million light years away.
+  caption: It's in the Perseus cluster, about 240 million light years away.
+  scene:
+    bg: space
+    sim:
+      kind: black_hole
+      y: 1080
+      r: 130
+    tag: PERSEUS CLUSTER
+- text: Space is mostly empty, so sound can't travel. But this cluster is filled with thin, hot gas. And gas carries sound.
+  scene:
+    bg: space
+    rows:
+    - l: EMPTY SPACE
+      r: SILENT
+    - l: HOT GAS
+      r: CARRIES SOUND
+      mark: ok
+    rows_y: 640
+- text: The black hole's outbursts push ripples through that gas. NASA's Chandra telescope saw them in X-rays.
+  scene:
+    photo:
+      src: assets/whatif/black-hole-nasa-2.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+    big: RIPPLES.
+    big_y: 420
+- text: The note is a B-flat, fifty-seven octaves below middle C. A piano has only about seven.
+  caption: A B-flat, 57 octaves below middle C. A piano has about 7.
+  scene:
+    bg: space
+    stat:
+      to: 57
+      unit: ''
+      label: OCTAVES BELOW MIDDLE C
+    stat_y: 520
+- text: One wave takes about ten million years to pass. That's one beat of this song.
+  caption: One wave takes about 10 million years to pass.
+  scene:
+    bg: space
+    sim:
+      kind: black_hole
+      y: 1080
+      r: 130
+    big: 10 MILLION YEARS.
+    big_y: 480
+- text: In 2022, NASA sped the waves up by up to two hundred and eighty-eight quadrillion times, so human ears could hear them. It sounds like a low, eerie groan.
+  caption: NASA sped it up by up to 288 quadrillion times so we can hear it.
+  scene:
+    bg: space
+    big: A LOW GROAN.
+    big_y: 560
+    scout:
+      x: 760
+      y: 1050
+      s: 0.6
+      pose: float
+- text: Send this to someone who thinks a black hole is silent.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who thinks a black hole is silent.
+    share_y: 360
+    nocaptions: true

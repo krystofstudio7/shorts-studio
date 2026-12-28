@@ -1,0 +1,94 @@
+channel: mind-mites
+id: brain-test-044
+series: Brain Test
+number: 44
+title: 'Brain Test #44: Which ski trip would you take? 🎿'
+hook: You paid for both trips. Pick one.
+description: In the classic ski trip test, most people pick the expensive trip they'd enjoy less. The sunk cost fallacy.
+sources:
+- 'Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes 35(1), 124-140. Ski trip problem: 54% chose the $100 trip they expected to enjoy less;
+  theatre season-ticket field experiment.'
+lines:
+- text: Two paid ski trips, same weekend. Which do you take?
+  scene:
+    rows:
+    - l: A
+      r: $100, LESS FUN
+    - l: B
+      r: $50, MORE FUN
+    rows_y: 720
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+    countdown: 3
+    countdown_y: 1620
+- text: No refunds, so the money's gone either way. All that's left is which weekend you'd enjoy more. B is the obvious pick.
+  scene:
+    bg: dark
+    big: THE MONEY'S GONE.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: But when psychologists asked this in 1985, more than half chose the hundred-dollar trip.
+  caption: More than half, 54%, chose the $100 trip.
+  scene:
+    stat:
+      to: 54
+      unit: '%'
+      label: PICKED THE WORSE TRIP
+    stat_y: 640
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: It's called the sunk cost fallacy. Money already spent feels like a reason to keep going.
+  scene:
+    bg: dark
+    big: THE SUNK COST FALLACY.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: It's why we finish bad films, keep broken plans, and stay in queues too long.
+  scene:
+    rows:
+    - l: BAD FILM
+      r: WATCH IT ALL
+    - l: BAD PLAN
+      r: KEEP GOING
+    rows_y: 720
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: sad
+- text: The fix is one question. Starting from today, ignoring what I've spent, would I still choose this?
+  scene:
+    bg: dark
+    big: STARTING TODAY, WOULD I?
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: Send this to someone who finishes every bad film.
+  pause: 1.0
+  scene:
+    share: Send this to someone who finishes every bad film.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

@@ -1,0 +1,65 @@
+channel: stoic-ember
+id: story-041-promontory
+series: One Stoic Story
+number: 41
+title: Marcus Aurelius on being a rock when everything crashes.
+hook: Be the rock, not the wave.
+description: 'Meditations 4.49: be like the promontory the waves keep breaking against. It stands firm and tames the water around it. One Stoic Story.
+
+  '
+sources:
+- 'Marcus Aurelius, Meditations 4.49, trans. George Long (1862), public domain: "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it."'
+- 'The same passage continues: it is not misfortune that this happened, but good fortune to bear it nobly.'
+lines:
+- text: Be the rock, not the wave.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: sea
+    figures:
+    - {x: 540, ground: 1180, pose: standing, h: 220}
+- text: Marcus Aurelius had a lot crashing into him. War, plague, betrayal, the deaths of his children.
+  scene:
+    tag: ROME · AD 160s-180
+    photo: {src: assets/stoic/marcus-aurelius-commons-3.jpg, focus: [0.5, 0.35], zoom: [1.0, 1.15]}
+- text: In his notebook he gave himself a picture to hold onto.
+  scene:
+    setting: camp
+    figures:
+    - {x: 420, pose: writing, h: 520}
+    fire_x: 760
+- text: Here it is.
+  scene:
+    setting: black
+    quote:
+      text: Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.
+      source: Marcus Aurelius · Meditations 4.49 · trans. G. Long
+    quote_y: 760
+    nocaptions: true
+- text: A promontory is a cliff sticking out into the sea. Waves hit it all day. They don't stop. It doesn't move.
+  scene:
+    setting: sea
+    figures:
+    - {x: 540, ground: 1180, pose: standing, h: 200}
+    big: THE WAVES DON'T STOP.
+    big_y: 560
+- text: And the water around it calms. Someone steady makes the room calmer too.
+  scene:
+    setting: black
+    big: STEADY CALMS OTHERS.
+    big_y: 720
+    embers: 1.2
+- text: When the next wave hits, an email, a fight, a bill, notice it. Let it break. Stay where you are.
+  scene:
+    setting: night
+    figures:
+    - {x: 540, pose: standing, h: 540}
+- text: Send this to someone who is the rock for everyone else.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - {x: 540, ground: 1180, pose: standing, h: 200}
+    share: Send this to someone who is the rock for everyone else.
+    share_y: 520
+    nocaptions: true

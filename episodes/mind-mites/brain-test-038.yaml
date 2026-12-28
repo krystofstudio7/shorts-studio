@@ -1,0 +1,112 @@
+channel: mind-mites
+id: brain-test-038
+series: Brain Test
+number: 38
+title: 'Brain Test #38: Will anyone help? 🙋'
+hook: Would a crowd help you? Probably, actually.
+description: The bystander effect is real in labs, but CCTV of real street fights shows someone usually steps in. And danger makes people help more.
+sources:
+- 'Darley, J. M., & Latane, B. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology 8(4), 377-383. Alone, 85% helped before the end of
+  the seizure; with four others present, 31%.'
+- 'Fischer, P. et al. (2011). The bystander-effect: A meta-analytic review. Psychological Bulletin 137(4), 517-537. Effect weaker in dangerous emergencies.'
+- Philpot, R., Liebst, L. S., Levine, M., Bernasco, W., & Lindegaard, M. R. (2020). Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts. American Psychologist
+  75(1), 66-75. Someone intervened in 9 of 10 conflicts.
+lines:
+- text: You're in trouble in a busy street. Will someone help?
+  scene:
+    rows:
+    - l: A
+      r: PROBABLY NOT
+    - l: B
+      r: PROBABLY YES
+    rows_y: 720
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+    countdown: 3
+    countdown_y: 1620
+- text: In a famous 1968 study, students heard someone having a seizure over an intercom. Alone, most helped quickly.
+  caption: Alone, 85% helped in time.
+  scene:
+    bg: dark
+    stat:
+      to: 85
+      unit: '%'
+      label: HELPED WHEN ALONE
+    stat_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: When they thought four others could hear too, only about a third helped in time. Everyone waited for someone else.
+  caption: With four others listening, only 31% helped in time.
+  scene:
+    stat:
+      to: 31
+      unit: '%'
+      label: HELPED WITH 4 OTHERS
+    stat_y: 640
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: That's the bystander effect. But real life looks different.
+  scene:
+    bg: dark
+    big: BUT REAL LIFE...
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: Researchers watched CCTV of over two hundred real street fights in three countries. In nine of ten, at least one person stepped in. So B.
+  caption: In real CCTV of street fights, someone stepped in 9 times out of 10. So B.
+  scene:
+    big: 9 IN 10. SO B.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Bigger crowds mean each person is less likely to act, but more people who might. And clear danger makes people act faster.
+  scene:
+    bg: dark
+    rows:
+    - l: EACH ONE
+      r: LESS LIKELY
+    - l: SOMEONE
+      r: VERY LIKELY
+      mark: ok
+    rows_y: 680
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: If you need help, point at one person and ask them directly. That breaks the waiting game.
+  scene:
+    big: POINT AT ONE PERSON.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone who thinks nobody would help.
+  pause: 1.0
+  scene:
+    share: Send this to someone who thinks nobody would help.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

@@ -1,0 +1,69 @@
+channel: stoic-ember
+id: story-038-be-one
+series: One Stoic Story
+number: 38
+title: Marcus Aurelius told himself to stop talking and start.
+hook: Stop talking about it. Be it.
+description: 'Meditations 10.16: no longer talk about what a good person should be, but be one. One Stoic Story.
+
+  '
+sources:
+- 'Marcus Aurelius, Meditations 10.16, trans. George Long (1862), public domain: "No longer talk at all about the kind of man that a good man ought to be, but be such."'
+- 'Meditations Book 10 was written late in Marcus''s life; he died in AD 180 on campaign.'
+lines:
+- text: Marcus Aurelius told himself to stop talking. And start.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo: {src: assets/stoic/marcus-aurelius-commons-2.jpg, focus: [0.5, 0.35], zoom: [1.0, 1.15]}
+- text: He'd studied philosophy since he was a boy. By his fifties, he knew every argument about how to live.
+  scene:
+    tag: LATE IN HIS LIFE
+    setting: room
+    figures:
+    - {x: 380, pose: writing, h: 520}
+    fire_x: 720
+- text: Late in his notebook, he got impatient with himself.
+  scene:
+    setting: camp
+    figures:
+    - {x: 420, pose: seated, h: 500}
+    fire_x: 760
+- text: He wrote this.
+  scene:
+    setting: black
+    quote:
+      text: No longer talk at all about the kind of man that a good man ought to be, but be such.
+      source: Marcus Aurelius · Meditations 10.16 · trans. G. Long
+    quote_y: 780
+    nocaptions: true
+- text: Reading about patience is not patience. Planning to be kind is not kindness. Only the doing counts.
+  scene:
+    setting: black
+    rows:
+    - {l: READING, r: NOT YET}
+    - {l: PLANNING, r: NOT YET}
+    - {l: DOING, r: THIS, mark: ok}
+    rows_y: 640
+- text: It's a good line for the first weeks of a new year, when we talk most about who we'll become.
+  scene:
+    setting: night
+    figures:
+    - {x: 540, pose: standing, h: 540}
+    big: LESS TALK.
+    big_y: 560
+- text: Pick the one thing you keep saying you'll do. Do the first minute of it today.
+  scene:
+    setting: black
+    big: THE FIRST MINUTE. TODAY.
+    big_y: 720
+    embers: 1.2
+- text: Send this to someone who keeps talking about starting.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - {x: 540, ground: 1180, pose: standing, h: 200}
+    share: Send this to someone who keeps talking about starting.
+    share_y: 520
+    nocaptions: true

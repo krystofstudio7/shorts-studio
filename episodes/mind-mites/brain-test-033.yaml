@@ -1,0 +1,105 @@
+channel: mind-mites
+id: brain-test-033
+series: Brain Test
+number: 33
+title: 'Brain Test #33: Is willpower a battery? 🔋'
+hook: Is willpower a battery that runs out?
+description: A famous 1998 study said willpower runs out like fuel. A 23-lab replication in 2016 found almost nothing. What seems to matter instead.
+sources:
+- 'Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? Journal of Personality and Social Psychology 74(5), 1252-1265. Radish eaters
+  quit unsolvable puzzles after about 8 minutes vs about 19 for chocolate eaters.'
+- Hagger, M. S. et al. (2016). A multilab preregistered replication of the ego-depletion effect. Perspectives on Psychological Science 11(4), 546-573. 23 labs, 2,141 participants, effect near zero (d =
+  0.04).
+- Job, V., Dweck, C. S., & Walton, G. M. (2010). Ego depletion - is it all in your head? Psychological Science 21(11), 1686-1693.
+lines:
+- text: Does willpower run out, like a battery?
+  scene:
+    rows:
+    - l: A
+      r: YES, IT DRAINS
+    - l: B
+      r: NOT REALLY
+    rows_y: 720
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+    countdown: 3
+    countdown_y: 1620
+- text: In 1998, a famous study put fresh cookies in front of hungry students. Some were told to eat radishes instead.
+  scene:
+    bg: dark
+    big: COOKIES OR RADISHES.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: Then everyone tried an impossible puzzle. The radish group quit after about eight minutes. The cookie group lasted about nineteen.
+  caption: The radish group quit after about 8 minutes. The cookie group, about 19.
+  scene:
+    rows:
+    - l: RADISHES
+      r: ABOUT 8 MIN
+    - l: COOKIES
+      r: ABOUT 19 MIN
+    rows_y: 720
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: Resisting cookies used up their willpower, the researchers said. The idea took over self-help for years.
+  scene:
+    bg: dark
+    big: WILLPOWER AS FUEL.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: Then in 2016, twenty-three labs ran a careful version with over two thousand people. The effect almost vanished.
+  caption: In 2016, 23 labs tested over 2,000 people. The effect almost vanished.
+  scene:
+    big: 23 LABS. ALMOST NOTHING.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: What does seem to matter? Other studies found that people who believe willpower runs out tire faster.
+  scene:
+    bg: dark
+    big: BELIEF MATTERS.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: So B. You're not a phone at five percent. If you feel drained, rest, eat, or change the task. Not because the tank is empty.
+  caption: So B. You're not a phone at 5%.
+  scene:
+    big: YOU'RE NOT A BATTERY.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone who says they're out of willpower.
+  pause: 1.0
+  scene:
+    share: Send this to someone who says they're out of willpower.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

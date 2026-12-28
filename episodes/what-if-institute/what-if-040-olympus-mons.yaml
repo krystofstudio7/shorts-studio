@@ -1,0 +1,128 @@
+channel: what-if-institute
+id: what-if-040-olympus-mons
+series: What If You
+number: 40
+title: What if you climbed the biggest volcano in the solar system? 🔴
+hook: You can't see this mountain from on top.
+description: 'Olympus Mons on Mars is about 22 km tall but about 600 km wide, so gentle that from on top it just looks like a flat plain.
+
+  '
+sources:
+- 'NASA, Olympus Mons: about 22 km (2.5 times Everest) high and about 600 km across, roughly the area of Arizona or Poland; the largest volcano known in the solar system. https://science.nasa.gov/mars/'
+- 'USGS / NASA: Mars has no plate tectonics, so a volcano stays over its magma source and keeps growing; lower gravity also lets volcanoes grow taller.'
+- 'NASA Mars facts: surface air pressure about 1% of Earth''s, thinner still at the summit of Olympus Mons.'
+lines:
+- text: This volcano is too big to see.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/whatif/mars-surface-nasa-2.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+    scout:
+      x: 800
+      y: 1500
+      s: 0.6
+      pose: stand
+- text: Olympus Mons on Mars rises about twenty-two kilometres. That's two and a half Mount Everests.
+  caption: Olympus Mons is about 22 km high, about 2.5 Everests.
+  scene:
+    bg: space
+    planet:
+      kind: mars
+      r: 320
+      y: 1150
+      spin: 0.08
+    stat:
+      to: 22
+      unit: ' KM'
+      label: HIGH
+    stat_y: 480
+- text: But it's about six hundred kilometres wide. Its base would cover a country the size of Poland.
+  caption: About 600 km wide, roughly the size of Poland.
+  scene:
+    bg: surface
+    colors:
+    - - 200
+      - 120
+      - 80
+    - - 150
+      - 70
+      - 40
+    stat:
+      to: 600
+      unit: ' KM'
+      label: WIDE
+    stat_y: 520
+- text: So the slopes are gentle, just a few degrees. Walk up it and it feels like a long ramp.
+  scene:
+    bg: surface
+    colors:
+    - - 200
+      - 120
+      - 80
+    - - 150
+      - 70
+      - 40
+    big: A FEW DEGREES.
+    big_y: 560
+    scout:
+      x: 540
+      y: 1250
+      s: 0.7
+      pose: walking
+- text: Mars is small, so the horizon is close. From the top, the edges of the volcano are hidden over it.
+  scene:
+    bg: surface
+    colors:
+    - - 200
+      - 120
+      - 80
+    - - 150
+      - 70
+      - 40
+    big: THE EDGES ARE BEHIND THE HORIZON.
+    big_y: 560
+- text: Why so big? Mars has no moving plates. The lava kept rising in one spot for millions of years. Low gravity let it stack higher.
+  scene:
+    bg: dark
+    color:
+    - 40
+    - 20
+    - 14
+    rows:
+    - l: NO PLATES
+      r: ONE HOT SPOT
+    - l: LOW GRAVITY
+      r: TALLER PILES
+      mark: ok
+    rows_y: 640
+- text: On Earth, plates slide over hot spots, so you get a chain of islands like Hawaii instead.
+  scene:
+    photo:
+      src: assets/whatif/earth-nasa-3.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    big: EARTH MAKES CHAINS.
+    big_y: 420
+- text: Send this to someone who thinks Everest is big.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who thinks Everest is big.
+    share_y: 360
+    nocaptions: true

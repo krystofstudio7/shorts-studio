@@ -1,0 +1,114 @@
+channel: what-if-institute
+id: what-if-035-artemis-free-return
+series: What If You
+number: 35
+title: What if you flew around the Moon and back? 🌕
+hook: The Moon throws you home for free.
+description: 'Artemis II''s free-return path: one burn toward the Moon, then the Moon''s own gravity swings the crew back to Earth in a figure eight.
+
+  '
+sources:
+- 'NASA, Artemis II mission overview: crew of four, about 10 days, high Earth orbit checkout, lunar flyby on a free-return trajectory, about 7,400 km (4,600 miles) beyond the far side, re-entry near 40,000
+  km/h. https://www.nasa.gov/mission/artemis-ii/'
+- 'NASA, Apollo 13: after the oxygen tank failure, the crew returned to a free-return path around the Moon to get home. https://www.nasa.gov/mission/apollo-13/'
+lines:
+- text: The Moon can throw you home for free.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/whatif/artemis-nasa-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+    big: FREE RETURN.
+    big_y: 760
+- text: That's the path planned for Artemis Two, the first crew to go around the Moon since 1972.
+  caption: Artemis II, the first crew around the Moon since 1972.
+  scene:
+    bg: space
+    planet:
+      kind: moon
+      r: 300
+      y: 1100
+      spin: 0.05
+    big: ARTEMIS II
+    big_y: 520
+- text: Then one big engine burn points them at the Moon. After that, they mostly just coast for days.
+  scene:
+    bg: space
+    big: ONE BURN. THEN COAST.
+    big_y: 640
+    scout:
+      x: 540
+      y: 1000
+      s: 0.7
+      pose: float
+      drift: 40
+- text: They swing behind the far side, about seven thousand four hundred kilometres beyond the Moon.
+  caption: They swing about 7,400 km beyond the Moon's far side.
+  scene:
+    bg: space
+    planet:
+      kind: moon
+      r: 260
+      y: 1150
+      spin: 0.06
+    stat:
+      to: 7400
+      unit: ' KM'
+      label: BEYOND THE FAR SIDE
+    stat_y: 480
+- text: The Moon's gravity bends their path into a figure eight that falls back toward Earth by itself. If the engine failed, they'd still come home.
+  scene:
+    bg: space
+    big: A FIGURE EIGHT.
+    big_y: 640
+    rows:
+    - l: OUT
+      r: ONE BURN
+    - l: BACK
+      r: GRAVITY ONLY
+      mark: ok
+    rows_y: 900
+- text: Apollo 13 got home this way, after an explosion on the way out.
+  scene:
+    photo:
+      src: assets/whatif/earth-nasa-2.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    big: HOW APOLLO 13 GOT HOME.
+    big_y: 420
+- text: They hit the atmosphere at about forty thousand kilometres an hour, and a heat shield slows them down.
+  caption: They hit the air at about 40,000 km/h.
+  scene:
+    bg: space
+    planet:
+      kind: earth
+      r: 360
+      y: 1250
+      spin: 0.1
+    stat:
+      to: 40000
+      unit: ' KM/H'
+      label: RE-ENTRY SPEED
+    stat_y: 480
+- text: Send this to someone who thinks you need fuel to get home.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who thinks you need fuel to get home.
+    share_y: 360
+    nocaptions: true

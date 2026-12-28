@@ -1,0 +1,97 @@
+channel: stoic-ember
+id: story-043-times-of-vespasian
+series: One Stoic Story
+number: 43
+title: Marcus Aurelius' trick for when everything feels urgent.
+hook: Think of the times of Vespasian.
+description: 'Meditations 4.32: picture the busy world of a century earlier. Everyone marrying, quarrelling, chasing money. All of it gone. One Stoic Story.
+
+  '
+sources:
+- 'Marcus Aurelius, Meditations 4.32, trans. George Long (1862), public domain: "Consider, for example, the times of Vespasian." The passage lists people marrying, bringing up children, sick, dying, warring,
+  feasting, flattering, plotting, grumbling, heaping up treasure, and says that life no longer exists at all. The rest is paraphrased here.'
+- Vespasian ruled AD 69-79, about a century before Marcus wrote.
+lines:
+- text: Feeling rushed? The emperor pictured the dead.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/memento-mori-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+- text: Marcus Aurelius had an exercise for when life felt overwhelming.
+  scene:
+    setting: camp
+    figures:
+    - x: 420
+      pose: writing
+      h: 520
+    fire_x: 760
+- text: He started it like this.
+  scene:
+    setting: black
+    quote:
+      text: Consider, for example, the times of Vespasian.
+      source: Marcus Aurelius · Meditations 4.32 · trans. G. Long
+    quote_y: 820
+    nocaptions: true
+- text: Vespasian ruled Rome a hundred years before him. Marcus pictured that whole busy world.
+  scene:
+    tag: ROME · AD 69-79
+    photo:
+      src: assets/stoic/roman-triumph-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+      pan:
+      - 0.05
+      - 0
+- text: People marrying, raising children, falling sick, feasting, fighting, flattering, plotting, grumbling, piling up money.
+  scene:
+    setting: city
+    figures:
+    - x: 300
+      pose: standing
+      h: 520
+    - x: 560
+      pose: walking
+      h: 540
+    - x: 800
+      pose: seated
+      h: 380
+      facing: -1
+- text: Every one of those urgent lives was gone. Then he did the same for his own era. That will go too.
+  scene:
+    setting: black
+    big: ALL OF IT, GONE.
+    big_y: 720
+    embers: 1.2
+- text: It's not meant to depress you. It shrinks the small stuff, so you spend today on what matters.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: standing
+      h: 540
+    big: SHRINK THE SMALL STUFF.
+    big_y: 560
+- text: Send this to someone stressing about something that won't matter in a year.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone stressing about something that won't matter in a year.
+    share_y: 520
+    nocaptions: true

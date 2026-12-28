@@ -1,0 +1,96 @@
+channel: stoic-ember
+id: story-040-agrippinus-dinner
+series: One Stoic Story
+number: 40
+title: Sentenced to exile, he asked about lunch.
+hook: Exiled? Fine. Let's eat.
+description: 'Epictetus tells how the Stoic senator Paconius Agrippinus heard his sentence of exile, and simply went to lunch. One Stoic Story.
+
+  '
+sources:
+- 'Epictetus, Discourses 1.1.28-30, recorded by Arrian, trans. George Long (1877), public domain. Agrippinus, told he was condemned to exile and that his property was not taken, said: let us go to Aricia
+  then, and dine. Paraphrased here.'
+- 'Tacitus, Annals 16.28-33: Paconius Agrippinus was banished by Nero in AD 66.'
+lines:
+- text: Exiled by Nero, he asked about lunch.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: city
+    figures:
+    - x: 540
+      pose: standing
+      h: 560
+- text: His name was Paconius Agrippinus, a Stoic. In AD sixty-six, the Senate was trying him on Nero's orders.
+  caption: Paconius Agrippinus, a Stoic, on trial under Nero in AD 66.
+  scene:
+    tag: ROME · AD 66
+    photo:
+      src: assets/stoic/roman-forum-commons-4.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+      pan:
+      - 0.05
+      - 0
+- text: He didn't go to watch. He went for his usual exercise and a cold bath.
+  scene:
+    setting: room
+    figures:
+    - x: 380
+      pose: standing
+      h: 520
+    fire_x: 720
+- text: A messenger ran in. You've been condemned. Agrippinus asked, to exile, or to death? Exile.
+  scene:
+    setting: city
+    figures:
+    - x: 360
+      pose: standing
+      h: 560
+    - x: 700
+      pose: walking
+      h: 540
+      facing: -1
+    rows:
+    - l: EXILE
+      r: OR DEATH?
+    rows_y: 520
+- text: And my property? Not taken. Then, he said, let's go to Aricia, and have lunch there.
+  scene:
+    setting: black
+    big: THEN LET'S HAVE LUNCH.
+    big_y: 720
+    embers: 1.2
+- text: Epictetus told this story to his students. The verdict wasn't his to choose. How he met it was.
+  scene:
+    setting: black
+    rows:
+    - l: THE VERDICT
+      r: NOT HIS
+    - l: HIS ANSWER
+      r: HIS
+      mark: ok
+    rows_y: 640
+- text: Bad news today? Decide the next ordinary, good thing to do. Then do it.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: standing
+      h: 540
+- text: Send this to someone who just got bad news.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone who just got bad news.
+    share_y: 520
+    nocaptions: true

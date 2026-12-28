@@ -1,0 +1,83 @@
+channel: stoic-ember
+id: story-045-they-are-men
+series: One Stoic Story
+number: 45
+title: Rome said they were only slaves. Seneca disagreed.
+hook: They are slaves. No, they are people.
+description: 'Seneca''s Letter 47: "They are slaves," people declare. Nay, rather they are men. How you treat those below you. One Stoic Story.
+
+  '
+sources:
+- 'Seneca, Moral Letters to Lucilius 47 (On Master and Slave), trans. Richard M. Gummere (1917), public domain: "''They are slaves,'' people declare. Nay, rather they are men." Seneca describes slaves standing
+  silent and hungry while masters overeat, and asks Lucilius to treat those below him as he would wish to be treated by those above.'
+- Seneca did not call for ending slavery, and was himself a wealthy slave owner; the letter argues for humane treatment.
+lines:
+- text: Rome said slaves. Seneca said people.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/seneca-commons-1.jpg
+      focus:
+      - 0.5
+      - 0.35
+      zoom:
+      - 1.0
+      - 1.15
+- text: At a rich Roman dinner, slaves stood all night against the walls, forbidden to speak, while guests overate.
+  scene:
+    tag: ROME · AD 60s
+    setting: room
+    figures:
+    - x: 300
+      pose: seated
+      h: 420
+    - x: 760
+      pose: standing
+      h: 560
+      facing: -1
+    fire_x: 540
+- text: Seneca wrote to his friend about it, with a line that was surprising for its time.
+  scene:
+    setting: black
+    quote:
+      text: They are slaves, people declare. Nay, rather they are men.
+      source: Seneca · Letters 47 · trans. R. M. Gummere
+    quote_y: 820
+    nocaptions: true
+- text: Seneca was no hero. He owned slaves himself and never called for freeing them. But he pushed his readers to look again.
+  scene:
+    setting: black
+    big: NOT A HERO. STILL RIGHT HERE.
+    big_y: 720
+- text: His rule was simple. Treat those below you the way you'd want those above you to treat you.
+  scene:
+    setting: black
+    rows:
+    - l: UPWARD
+      r: WHAT YOU WANT
+    - l: DOWNWARD
+      r: THE SAME
+      mark: ok
+    rows_y: 640
+- text: Watch how you speak to waiters, cleaners and new staff this week. That's your real character.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: standing
+      h: 540
+    big: YOUR REAL CHARACTER.
+    big_y: 560
+- text: Send this to someone who treats everyone the same.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone who treats everyone the same.
+    share_y: 520
+    nocaptions: true

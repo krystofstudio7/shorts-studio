@@ -1,0 +1,89 @@
+channel: what-if-institute
+id: what-if-036-antimatter-truck
+series: What If You
+number: 36
+title: What if a truck carrying antimatter crashed? ⚛️
+hook: This truck carries antimatter. Relax.
+description: 'CERN is building a portable trap to drive antimatter between labs. If it crashed, the amount is so tiny you would never notice.
+
+  '
+sources:
+- 'CERN, BASE-STEP: a transportable trap built to move antiprotons out of CERN''s noisy antimatter hall to quieter labs for more precise measurements; in a 2024 test it was driven around the CERN site by
+  truck with trapped ordinary protons. https://home.cern/news/news/experiments/base-step-takes-antimatter-road'
+- 'CERN, antimatter FAQ: all the antimatter CERN has ever made, annihilated at once, would light an electric bulb for only a few minutes. https://home.cern/science/physics/antimatter'
+- 'Energy per proton-antiproton annihilation: 2 x 938 MeV, about 3 x 10^-10 joules. One million pairs: about 3 x 10^-4 J; lifting a 0.03 g grain of rice by 1 m: about 3 x 10^-4 J.'
+lines:
+- text: An antimatter truck crash? You wouldn't even notice.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 24
+    - 40
+    big: YOU WOULDN'T NOTICE.
+    big_y: 760
+    scout:
+      x: 800
+      y: 1500
+      s: 0.6
+      pose: stand
+- text: This is real. CERN built a portable trap to drive antimatter to quieter labs, and has already test-driven it on a truck.
+  caption: CERN built a portable trap to drive antimatter, and test-drove it on a truck.
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 24
+    - 40
+    tag: CERN · GENEVA
+    big: ANTIMATTER, BY ROAD.
+    big_y: 640
+- text: When antimatter touches normal matter, both vanish and all their mass turns into energy. That's E equals m c squared.
+  caption: Antimatter and matter vanish together. All the mass becomes energy.
+  scene:
+    bg: space
+    big: E = MC²
+    big_y: 640
+- text: Even a million antiprotons, all hitting matter at once, release about as much energy as lifting a grain of rice by one metre.
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 24
+    - 40
+    rows:
+    - l: 1 MILLION
+      r: ANTIPROTONS
+    - l: ENERGY
+      r: LIFTING A GRAIN OF RICE
+      mark: ok
+    rows_y: 680
+- text: CERN says all the antimatter it has ever made would light a light bulb for just a few minutes.
+  scene:
+    bg: space
+    big: A FEW MINUTES OF LIGHT.
+    big_y: 640
+    scout:
+      x: 760
+      y: 1050
+      s: 0.6
+      pose: float
+- text: So why drive it? In a quieter lab, scientists can measure antiprotons more precisely, to learn why the universe is made of matter at all.
+  scene:
+    bg: space
+    big: WHY IS THERE MATTER AT ALL?
+    big_y: 640
+- text: Send this to someone who thinks antimatter is a bomb.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who thinks antimatter is a bomb.
+    share_y: 360
+    nocaptions: true

@@ -1,0 +1,103 @@
+channel: mind-mites
+id: brain-test-046
+series: Brain Test
+number: 46
+title: 'Brain Test #46: Do we only use 10% of our brain? 🧠'
+hook: Do you only use 10% of your brain?
+description: Brain scans show every region is active over a day. The brain is about 2% of your weight but uses about 20% of your energy.
+sources:
+- Beyerstein, B. L. (1999). Whence cometh the myth that we only use 10% of our brains? In S. Della Sala (Ed.), Mind Myths. Wiley.
+- Raichle, M. E., & Gusnard, D. A. (2002). Appraising the brain's energy budget. PNAS 99(16), 10237-10239. The brain is about 2% of body weight and uses about 20% of the body's energy.
+lines:
+- text: How much of your brain do you actually use?
+  scene:
+    rows:
+    - l: A
+      r: 10%
+    - l: B
+      r: ABOUT HALF
+    - l: C
+      r: ALL OF IT
+    rows_y: 720
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+    countdown: 3
+    countdown_y: 1620
+- text: The ten percent idea is in films, ads and self-help books. It's been around for more than a century.
+  caption: The 10% idea is everywhere. It's over a century old.
+  scene:
+    bg: dark
+    big: THE 10% MYTH.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: Brain scans show every region lights up over the course of a day. There's no silent ninety percent waiting. So C.
+  scene:
+    big: ALL OF IT. C.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: Your brain is about two percent of your body weight, but uses about twenty percent of your energy.
+  caption: About 2% of your weight. About 20% of your energy.
+  scene:
+    bg: dark
+    rows:
+    - l: WEIGHT
+      r: ABOUT 2%
+    - l: ENERGY
+      r: ABOUT 20%
+    rows_y: 680
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: shock
+- text: Evolution wouldn't keep such an expensive organ if ninety percent did nothing.
+  scene:
+    big: TOO EXPENSIVE TO WASTE.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: smug
+- text: And damage to almost any small area causes some problem. There are no spare parts.
+  scene:
+    bg: dark
+    big: NO SPARE PARTS.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: sad
+- text: Not all of it fires at once, which is good. That would be a seizure. You use all of it, just at different times.
+  scene:
+    big: ALL OF IT, IN TURNS.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone who still believes the 10% myth.
+  pause: 1.0
+  scene:
+    share: Send this to someone who still believes the 10% myth.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

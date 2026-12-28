@@ -1,0 +1,98 @@
+channel: what-if-institute
+id: what-if-048-voyager-one-light-day
+series: What If You
+number: 48
+title: What if you sent a message to Voyager 1? 📡
+hook: Saying hi to Voyager takes a day.
+description: 'Voyager 1 is now about one light-day from Earth. A message takes 24 hours to reach it, and the reply takes another day.
+
+  '
+sources:
+- 'NASA/JPL, Voyager mission status: launched 5 September 1977, the most distant human-made object, reaching about one light-day (about 26 billion km) from Earth in late 2026. https://science.nasa.gov/mission/voyager/'
+- 'NASA/JPL: Voyager''s transmitter is about 23 watts, roughly a refrigerator light bulb; signals are received by the Deep Space Network''s 70 m antennas.'
+- 'NASA, The Golden Record: greetings in 55 languages, music and sounds of Earth. https://science.nasa.gov/mission/voyager/golden-record/'
+lines:
+- text: Saying hi to Voyager takes a whole day.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    big: IT ARRIVES TOMORROW.
+    big_y: 760
+    scout:
+      x: 820
+      y: 1500
+      s: 0.6
+      pose: float
+- text: Voyager One launched in 1977. It's the farthest thing humans have ever made, now about one light-day from Earth.
+  caption: Launched in 1977, now about one light-day from Earth.
+  scene:
+    bg: space
+    stat:
+      to: 26
+      unit: ' BN KM'
+      label: FROM EARTH
+    stat_y: 520
+- text: Light is the fastest thing there is. It still takes about twenty-four hours to get there.
+  caption: Even light takes about 24 hours to get there.
+  scene:
+    bg: space
+    stat:
+      to: 24
+      unit: ' HOURS'
+      label: ONE WAY
+    stat_y: 520
+- text: Ask a question, and the answer comes back two days later.
+  scene:
+    bg: space
+    rows:
+    - l: YOUR MESSAGE
+      r: 1 DAY
+    - l: ITS REPLY
+      r: 1 DAY
+    - l: TOTAL
+      r: 2 DAYS
+      mark: ok
+    rows_y: 620
+- text: Its radio has about twenty-three watts. About the power of a fridge light bulb.
+  caption: Its radio has about 23 watts, like a fridge light bulb.
+  scene:
+    bg: space
+    big: A FRIDGE BULB.
+    big_y: 560
+- text: By the time that signal reaches Earth, it's unbelievably faint. NASA catches it with dishes seventy metres wide.
+  caption: NASA catches the faint signal with 70-metre dishes.
+  scene:
+    photo:
+      src: assets/whatif/earth-nasa-4.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    big: 70-METRE DISHES.
+    big_y: 420
+- text: It carries a golden record, with greetings in fifty-five languages, in case anyone out there finds it.
+  caption: It carries a golden record with greetings in 55 languages.
+  scene:
+    bg: space
+    big: HELLO, IN 55 LANGUAGES.
+    big_y: 560
+    scout:
+      x: 760
+      y: 1050
+      s: 0.6
+      pose: wave
+- text: Send this to someone who takes a day to text back.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who takes a day to text back.
+    share_y: 360
+    nocaptions: true

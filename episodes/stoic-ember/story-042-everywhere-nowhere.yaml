@@ -1,0 +1,87 @@
+channel: stoic-ember
+id: story-042-everywhere-nowhere
+series: One Stoic Story
+number: 42
+title: Seneca's 2,000-year-old warning about too much scrolling.
+hook: Everywhere means nowhere. Seneca, 2,000 years ago.
+description: 'Seneca''s Letter 2: reading a little of everything leaves you with nothing. Everywhere means nowhere. One Stoic Story.
+
+  '
+sources:
+- 'Seneca, Moral Letters to Lucilius 2 (On Discursiveness in Reading), trans. Richard M. Gummere (1917), public domain: "Everywhere means nowhere." Also: food that is vomited up as soon as eaten does not
+  help the body; a plant often moved cannot grow strong.'
+lines:
+- text: Read everything, remember nothing. Seneca warned us.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/seneca-commons-4.jpg
+      focus:
+      - 0.5
+      - 0.35
+      zoom:
+      - 1.0
+      - 1.15
+- text: His friend Lucilius loved books. He jumped from author to author, a few pages of each.
+  scene:
+    tag: ROME · AD 60s
+    setting: room
+    figures:
+    - x: 380
+      pose: seated
+      h: 520
+    fire_x: 720
+- text: In his second letter, Seneca told him to stop.
+  scene:
+    setting: black
+    quote:
+      text: Everywhere means nowhere.
+      source: Seneca · Letters 2 · trans. R. M. Gummere
+    quote_y: 820
+    nocaptions: true
+- text: A traveller who never stays anywhere, he said, meets lots of people, and makes no friends.
+  scene:
+    setting: city
+    figures:
+    - x: 540
+      pose: walking
+      h: 560
+    big: MANY FACES, NO FRIENDS.
+    big_y: 520
+- text: A plant moved too often can't take root. Food that passes straight through doesn't feed you.
+  scene:
+    setting: black
+    rows:
+    - l: MOVED PLANT
+      r: NO ROOTS
+    - l: RUSHED MEAL
+      r: NO FUEL
+    rows_y: 640
+- text: Now picture a feed that changes every three seconds. Seneca didn't have one. He'd have hated it.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: standing
+      h: 540
+    big: EVERY 3 SECONDS.
+    big_y: 560
+- text: His advice was to pick a few great writers and stay with them. Take one idea a day, and chew on it.
+  scene:
+    setting: black
+    big: ONE IDEA A DAY.
+    big_y: 720
+    embers: 1.2
+- text: Send this to someone with forty open tabs.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone with forty open tabs.
+    share_y: 520
+    nocaptions: true

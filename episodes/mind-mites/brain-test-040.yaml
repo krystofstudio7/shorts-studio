@@ -1,0 +1,104 @@
+channel: mind-mites
+id: brain-test-040
+series: Brain Test
+number: 40
+title: 'Brain Test #40: Guess my rule: 2, 4, 6 🔢'
+hook: 2, 4, 6. Guess my rule.
+description: 'Peter Wason''s 2-4-6 task: most people only test guesses that confirm their idea, and miss the real rule. Confirmation bias.'
+sources:
+- Wason, P. C. (1960). On the failure to eliminate hypotheses in a conceptual task. Quarterly Journal of Experimental Psychology 12(3), 129-140. Only 6 of 29 participants announced the correct rule at their
+  first attempt.
+lines:
+- text: Two, four, six fits my rule. What's the rule?
+  caption: 2, 4, 6 fits my rule. What's the rule?
+  scene:
+    rows:
+    - l: A
+      r: EVEN NUMBERS
+    - l: B
+      r: ADD 2 EACH TIME
+    - l: C
+      r: SOMETHING ELSE
+    rows_y: 720
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+    countdown: 3
+    countdown_y: 1620
+- text: In 1960, psychologist Peter Wason let people test any three numbers. He'd say if they fit.
+  scene:
+    bg: dark
+    big: TEST ANY THREE.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: Most tried eight, ten, twelve. Fits. Twenty, twenty-two, twenty-four. Fits. So the rule is add two, right?
+  caption: 8, 10, 12? Fits. 20, 22, 24? Fits.
+  scene:
+    rows:
+    - l: 8, 10, 12
+      r: FITS
+    - l: 20, 22, 24
+      r: FITS
+    rows_y: 720
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: smug
+- text: Wrong. The rule was just any three numbers going up. One, two, ninety-nine fits too. So C.
+  caption: 'The rule: any three increasing numbers. 1, 2, 99 fits. So C.'
+  scene:
+    bg: dark
+    big: ANY NUMBERS GOING UP. C.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: shock
+- text: Only about one in five got it on their first try. People tested guesses that would say yes, never ones that might say no.
+  scene:
+    big: ONLY ABOUT 1 IN 5.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: That's confirmation bias. We look for proof we're right, instead of trying to prove ourselves wrong.
+  scene:
+    bg: dark
+    big: TRY TO PROVE YOURSELF WRONG.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: happy
+- text: Next time you're sure about something, ask what would change your mind. Then go look for it.
+  scene:
+    big: WHAT WOULD CHANGE YOUR MIND?
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone who's always sure they're right.
+  pause: 1.0
+  scene:
+    share: Send this to someone who's always sure they're right.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

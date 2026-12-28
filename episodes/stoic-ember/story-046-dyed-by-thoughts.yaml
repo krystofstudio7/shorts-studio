@@ -1,0 +1,86 @@
+channel: stoic-ember
+id: story-046-dyed-by-thoughts
+series: One Stoic Story
+number: 46
+title: Marcus Aurelius on why your thoughts become you.
+hook: Your mind takes the colour of your thoughts.
+description: 'Meditations 5.16: such as are your habitual thoughts, such will be the character of your mind, for the soul is dyed by the thoughts. One Stoic Story.
+
+  '
+sources:
+- 'Marcus Aurelius, Meditations 5.16, trans. George Long (1862), public domain: "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts."'
+- Roman cloth was dyed by repeated soaking; Tyrian purple needed many dippings to set the colour.
+lines:
+- text: Your thoughts are dyeing your mind.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/stoic/marcus-aurelius-commons-4.jpg
+      focus:
+      - 0.5
+      - 0.35
+      zoom:
+      - 1.0
+      - 1.15
+- text: Roman cloth was dyed by soaking it again and again. Each soak, a little deeper.
+  scene:
+    tag: ROME
+    setting: city
+    figures:
+    - x: 540
+      pose: standing
+      h: 560
+- text: Marcus Aurelius used that picture for the mind.
+  scene:
+    setting: black
+    quote:
+      text: Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.
+      source: Marcus Aurelius · Meditations 5.16 · trans. G. Long
+    quote_y: 760
+    nocaptions: true
+- text: Note the word habitual. Not one angry thought. The ones you repeat every day.
+  scene:
+    setting: black
+    big: HABITUAL.
+    big_y: 720
+    embers: 1.2
+- text: Complain every morning, and you become a complainer. Notice one good thing every morning, and that sets in instead.
+  scene:
+    setting: black
+    rows:
+    - l: GRIPES
+      r: BITTER
+    - l: THANKS
+      r: GRATEFUL
+      mark: ok
+    rows_y: 640
+- text: You can't control every thought. But you choose which ones you keep coming back to.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: standing
+      h: 540
+- text: Choose one thought to soak in this week. Repeat it every morning.
+  scene:
+    setting: room
+    figures:
+    - x: 380
+      pose: seated
+      h: 520
+    fire_x: 720
+    big: ONE THOUGHT, EVERY MORNING.
+    big_y: 560
+- text: Send this to someone whose thoughts need a new colour.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone whose thoughts need a new colour.
+    share_y: 520
+    nocaptions: true

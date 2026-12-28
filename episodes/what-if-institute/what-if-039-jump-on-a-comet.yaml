@@ -1,0 +1,113 @@
+channel: what-if-institute
+id: what-if-039-jump-on-a-comet
+series: What If You
+number: 39
+title: What if you jumped on a comet? ☄️
+hook: Jump here and you'd never land.
+description: 'On comet 67P, gravity is so weak that a strong jump would carry you off into space. ESA''s Philae lander bounced for nearly two hours.
+
+  '
+sources:
+- 'ESA, Rosetta mission: comet 67P/Churyumov-Gerasimenko, about 4 km across, mass about 10 billion tonnes; Rosetta orbited it from 2014 to 2016. https://www.esa.int/Science_Exploration/Space_Science/Rosetta'
+- 'ESA: escape velocity from 67P is about 1 m/s. Surface gravity from its mass and size is about 1/50,000 of Earth''s (an 80 kg person weighs about as much as 2 grams on Earth).'
+- 'ESA, Philae landing 12 November 2014: the lander bounced, flew for nearly two hours, and came to rest in shadow. https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Three_touchdowns_for_Rosetta_s_lander'
+- 'ESA Rosetta blog, The perfume of 67P (2014): ROSINA detected hydrogen sulphide (rotten eggs), ammonia (horse stable) and other molecules.'
+lines:
+- text: Jump on this comet, and you'd never land.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    planet:
+      kind: moon
+      r: 240
+      y: 1350
+      spin: 0.15
+    scout:
+      x: 540
+      y: 820
+      s: 0.8
+      pose: float
+      drift: -60
+- text: Comet sixty-seven P is about four kilometres across. Europe's Rosetta probe orbited it for two years.
+  caption: Comet 67P is about 4 km across. ESA's Rosetta orbited it for two years.
+  scene:
+    bg: space
+    planet:
+      kind: moon
+      r: 260
+      y: 1100
+      spin: 0.12
+    big: 4 KM WIDE.
+    big_y: 520
+- text: It's so small that its gravity is about fifty thousand times weaker than Earth's.
+  caption: Its gravity is about 50,000 times weaker than Earth's.
+  scene:
+    bg: space
+    stat:
+      to: 50000
+      unit: X
+      label: WEAKER THAN EARTH
+    stat_y: 520
+    scout:
+      x: 760
+      y: 1050
+      s: 0.6
+      pose: float
+- text: You would weigh about as much as two paper clips. The speed to escape forever is about one metre per second. A slow walk.
+  caption: You'd weigh about as much as two paper clips. Escape speed is about 1 m/s.
+  scene:
+    bg: space
+    rows:
+    - l: YOU
+      r: 2 PAPER CLIPS
+    - l: ESCAPE
+      r: 1 M/S
+      mark: ok
+    rows_y: 640
+- text: Its lander, Philae, found out. It bounced off and flew for nearly two hours.
+  scene:
+    bg: space
+    planet:
+      kind: moon
+      r: 240
+      y: 1350
+      spin: 0.15
+    big: 2 HOURS IN THE AIR.
+    big_y: 560
+    scout:
+      x: 780
+      y: 900
+      s: 0.55
+      pose: fall
+      drift: 40
+- text: It finally stopped in a shadow by a cliff, where its solar panels barely saw the Sun.
+  scene:
+    bg: dark
+    color:
+    - 14
+    - 16
+    - 26
+    big: STUCK IN THE SHADE.
+    big_y: 640
+- text: And the comet stinks. Rosetta sniffed rotten eggs and ammonia, like a horse stable, in the gas around it.
+  scene:
+    bg: space
+    rows:
+    - l: ROTTEN EGGS
+      r: HYDROGEN SULPHIDE
+    - l: HORSE STABLE
+      r: AMMONIA
+    rows_y: 640
+- text: Send this to someone who would jump anyway.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who would jump anyway.
+    share_y: 360
+    nocaptions: true

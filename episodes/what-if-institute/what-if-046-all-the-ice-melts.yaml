@@ -1,0 +1,124 @@
+channel: what-if-institute
+id: what-if-046-all-the-ice-melts
+series: What If You
+number: 46
+title: What if all the ice on Earth melted? 🌊
+hook: Seas would rise about 70 metres.
+description: 'If every glacier and ice sheet melted, the sea would rise about 70 metres, mostly from Antarctica. It would take thousands of years, but seas are already rising.
+
+  '
+sources:
+- 'USGS, Ice, snow and glaciers and the water cycle: melting all glaciers and ice caps would raise sea level about 70 m. https://www.usgs.gov/special-topics/water-science-school/science/ice-snow-and-glaciers-and-water-cycle'
+- 'Fretwell, P. et al. (2013). Bedmap2. The Cryosphere 7, 375-393: Antarctic ice equals about 58 m of sea level; Greenland about 7.4 m (Morlighem et al. 2017).'
+- 'IPCC AR6 WG1 (2021): global mean sea level rose about 0.20 m between 1901 and 2018; rate rose from about 1.3 mm/yr (1901-1971) to 3.7 mm/yr (2006-2018); complete loss of the ice sheets would take many
+  centuries to millennia.'
+lines:
+- text: Melt all the ice, and seas rise seventy metres.
+  caption: Melt all the ice, and seas rise 70 m.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    planet:
+      kind: earth
+      r: 300
+      y: 1250
+      spin: 0.08
+    stat:
+      to: 70
+      unit: ' M'
+      label: SEA LEVEL RISE
+    stat_y: 760
+- text: That's like a twenty-storey building. London, Amsterdam, Shanghai and Miami would be under the sea.
+  caption: About a 20-storey building. London, Amsterdam, Shanghai and Miami, underwater.
+  scene:
+    bg: descent
+    colors:
+    - - 10
+      - 30
+      - 60
+    - - 30
+      - 90
+      - 140
+    speed: 200
+    big: 20 STOREYS.
+    big_y: 640
+- text: Most of it comes from Antarctica. Its ice alone holds about fifty-eight metres.
+  caption: Antarctica's ice alone holds about 58 m.
+  scene:
+    bg: surface
+    colors:
+    - - 150
+      - 180
+      - 220
+    - - 225
+      - 235
+      - 245
+    stat:
+      to: 58
+      unit: ' M'
+      label: ANTARCTICA
+    stat_y: 520
+- text: Greenland adds about seven more. Mountain glaciers, less than half a metre.
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 34
+    - 60
+    rows:
+    - l: ANTARCTICA
+      r: 58 M
+    - l: GREENLAND
+      r: 7 M
+    - l: GLACIERS
+      r: UNDER 0.5 M
+    rows_y: 620
+- text: Floating sea ice doesn't count. It already displaces its weight in water, like ice in a glass.
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 34
+    - 60
+    big: SEA ICE DOESN'T COUNT.
+    big_y: 640
+- text: Melting it all would take thousands of years. But the sea has already risen about twenty centimetres since 1900.
+  caption: The sea has already risen about 20 cm since 1900.
+  scene:
+    bg: descent
+    colors:
+    - - 10
+      - 30
+      - 60
+    - - 30
+      - 90
+      - 140
+    speed: 200
+    stat:
+      to: 20
+      unit: ' CM'
+      label: SINCE 1900
+    stat_y: 520
+- text: And it's speeding up. The yearly rise is now nearly three times faster than in the early 1900s.
+  scene:
+    bg: space
+    planet:
+      kind: earth
+      r: 330
+      y: 1150
+      spin: 0.08
+    big: SPEEDING UP.
+    big_y: 480
+- text: Send this to someone who lives near the sea.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who lives near the sea.
+    share_y: 360
+    nocaptions: true

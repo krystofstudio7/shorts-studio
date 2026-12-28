@@ -1,0 +1,117 @@
+channel: what-if-institute
+id: what-if-045-snowflake
+series: What If You
+number: 45
+title: What if you zoomed into a snowflake? ❄️
+hook: Every snowflake is a weather diary.
+description: 'A snowflake''s shape records the temperature and humidity of every layer of cloud it fell through. Six sides, always, because of how water freezes.
+
+  '
+sources:
+- 'Kenneth Libbrecht, Caltech, SnowCrystals.com: six-fold symmetry from the hexagonal ice lattice; branching (dendrite) growth strongest near -15 °C in humid air; all six arms grow alike because they share
+  the same conditions. http://www.snowcrystals.com/'
+- 'Nakaya, U. (1954). Snow Crystals: Natural and Artificial. Harvard University Press. (morphology diagram linking shape to temperature and humidity)'
+- 'Smithsonian Institution Archives: Wilson A. Bentley photographed a single snow crystal in 1885, the first known photograph.'
+lines:
+- text: Every snowflake is a weather diary.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 34
+    - 60
+    big: A WEATHER DIARY.
+    big_y: 760
+    scout:
+      x: 820
+      y: 1500
+      s: 0.6
+      pose: stand
+- text: It starts as a speck of dust high in a cloud. Water vapour freezes onto it, making a tiny six-sided crystal.
+  scene:
+    bg: descent
+    colors:
+    - - 20
+      - 34
+      - 60
+    - - 120
+      - 150
+      - 200
+    speed: 300
+    big: A SPECK OF DUST.
+    big_y: 640
+- text: Always six sides, because water molecules lock together in ice in a hexagon pattern.
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 34
+    - 60
+    big: ALWAYS SIX.
+    big_y: 640
+- text: As it falls, it passes through warmer, colder, wetter and drier air. Each layer changes how it grows.
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 34
+    - 60
+    rows:
+    - l: ABOUT -2 °C
+      r: THIN PLATES
+    - l: ABOUT -5 °C
+      r: NEEDLES
+    - l: ABOUT -15 °C
+      r: BIG BRANCHES
+      mark: ok
+    rows_y: 620
+- text: All six arms travel together through the same air, at the same moment. So they grow almost alike.
+  scene:
+    bg: descent
+    colors:
+    - - 20
+      - 34
+      - 60
+    - - 120
+      - 150
+      - 200
+    speed: 300
+    big: SIX ARMS, ONE JOURNEY.
+    big_y: 640
+- text: In 1885, a Vermont farmer named Wilson Bentley took the first photograph of a single snowflake.
+  scene:
+    bg: dark
+    color:
+    - 20
+    - 34
+    - 60
+    tag: VERMONT, 1885
+    big: THE FIRST SNOWFLAKE PHOTO.
+    big_y: 640
+- text: No two alike? For big, branched flakes, it's practically true. Each takes a slightly different path down.
+  scene:
+    bg: descent
+    colors:
+    - - 20
+      - 34
+      - 60
+    - - 120
+      - 150
+      - 200
+    speed: 300
+    big: NO TWO PATHS ALIKE.
+    big_y: 640
+- text: Send this to someone who has never looked closely at a snowflake.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who has never looked closely at a snowflake.
+    share_y: 360
+    nocaptions: true

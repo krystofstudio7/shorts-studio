@@ -1,0 +1,112 @@
+channel: mind-mites
+id: brain-test-035
+series: Brain Test
+number: 35
+title: 'Brain Test #35: A million seconds vs a billion ⏱️'
+hook: A million seconds or a billion? Guess.
+description: A million seconds is about 11.6 days. A billion seconds is about 31.7 years. Our brains squash big numbers together.
+sources:
+- 'Arithmetic: 1,000,000 s / 86,400 = 11.57 days; 1,000,000,000 s / 31,557,600 = 31.7 years; 1 trillion s = about 31,700 years.'
+- Landy, D., Silbert, N., & Goldin, A. (2013). Estimating large numbers. Cognitive Science 37(5), 775-799. Many people place 1 million near the middle of a line from 1 thousand to 1 billion.
+lines:
+- text: A million seconds is about eleven days. How long is a billion seconds?
+  caption: A million seconds is about 11 days. How long is a billion?
+  scene:
+    rows:
+    - l: A
+      r: ABOUT 4 MONTHS
+    - l: B
+      r: ABOUT 3 YEARS
+    - l: C
+      r: ABOUT 32 YEARS
+    rows_y: 720
+    mite:
+      x: 860
+      y: 1700
+      s: 0.45
+      mood: waiting
+    countdown: 3
+    countdown_y: 1620
+- text: A million seconds is about eleven and a half days. Less than two weeks.
+  caption: A million seconds is about 11.6 days.
+  scene:
+    bg: dark
+    stat:
+      to: 11.6
+      unit: ' DAYS'
+      label: ONE MILLION SECONDS
+      decimals: 1
+    stat_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: A billion seconds is about thirty-two years. So C.
+  caption: A billion seconds is about 31.7 years. So C.
+  scene:
+    stat:
+      to: 31.7
+      unit: ' YEARS'
+      label: ONE BILLION SECONDS
+      decimals: 1
+    stat_y: 640
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: Most people guess way too low. The words sound close, million, billion, so the brain files them close together.
+  scene:
+    bg: dark
+    big: THEY SOUND CLOSE.
+    big_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: smug
+- text: In one study, many people put a million near the middle of a line from a thousand to a billion. It belongs right next to the thousand.
+  scene:
+    big: IT'S NOWHERE NEAR THE MIDDLE.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: shock
+- text: A trillion seconds? About thirty-two thousand years. Before farming existed.
+  caption: A trillion seconds is about 31,700 years.
+  scene:
+    bg: dark
+    stat:
+      to: 31700
+      unit: ' YEARS'
+      label: ONE TRILLION SECONDS
+    stat_y: 640
+    mite:
+      x: 540
+      y: 1660
+      s: 0.6
+      mood: shock
+- text: Next time you hear million or billion in the news, turn it into time. The gap becomes obvious.
+  scene:
+    big: TURN IT INTO TIME.
+    big_y: 760
+    mite:
+      x: 540
+      y: 1650
+      s: 0.8
+      mood: happy
+- text: Send this to someone who mixes up millions and billions.
+  pause: 1.0
+  scene:
+    share: Send this to someone who mixes up millions and billions.
+    share_y: 560
+    mite:
+      x: 540
+      y: 1000
+      s: 1.3
+      mood: happy
+      pop: true
+    nocaptions: true

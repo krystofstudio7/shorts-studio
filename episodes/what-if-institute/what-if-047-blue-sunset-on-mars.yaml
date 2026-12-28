@@ -1,0 +1,122 @@
+channel: what-if-institute
+id: what-if-047-blue-sunset-on-mars
+series: What If You
+number: 47
+title: On Mars, the sunset is blue 🔵
+hook: On Mars, sunsets are blue.
+description: 'NASA''s Curiosity rover photographed a blue sunset on Mars in 2015. Fine Martian dust lets blue light through near the Sun, the opposite of Earth.
+
+  '
+sources:
+- 'NASA/JPL, Curiosity''s view of a Martian sunset (sol 956, 15 April 2015), Gale Crater: blue glow around the Sun because fine dust scatters blue light forward near the Sun''s direction. https://www.jpl.nasa.gov/images/pia19400-sunset-in-mars-gale-crater/'
+- 'NASA, Why is the sky blue (Earth): air molecules scatter short blue wavelengths across the sky (Rayleigh scattering), leaving reds at sunset. https://spaceplace.nasa.gov/blue-sky/'
+- Mars is about 1.52 times farther from the Sun than Earth, so the Sun appears about two thirds as wide.
+lines:
+- text: On Mars, sunsets are blue.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: surface
+    colors:
+    - - 70
+      - 110
+      - 170
+    - - 110
+      - 60
+      - 40
+    big: BLUE SUNSETS.
+    big_y: 760
+    scout:
+      x: 820
+      y: 1500
+      s: 0.6
+      pose: stand
+- text: NASA's Curiosity rover photographed one in 2015, from inside Gale Crater.
+  scene:
+    photo:
+      src: assets/whatif/mars-surface-nasa-3.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+    tag: GALE CRATER, 2015
+- text: On Earth, it's the opposite. Tiny air molecules scatter blue light all over the sky, so the sky looks blue.
+  scene:
+    bg: surface
+    colors:
+    - - 90
+      - 150
+      - 230
+    - - 60
+      - 110
+      - 60
+    big: EARTH, BLUE SKY.
+    big_y: 560
+- text: At sunset, light crosses more air. The blue gets scattered away before it reaches you, and the reds are left.
+  scene:
+    bg: surface
+    colors:
+    - - 230
+      - 120
+      - 60
+    - - 40
+      - 30
+      - 40
+    big: EARTH, RED SUNSET.
+    big_y: 560
+- text: Mars has very little air, but lots of fine dust. Those grains spread red light across the sky by day.
+  scene:
+    bg: surface
+    colors:
+    - - 200
+      - 140
+      - 90
+    - - 150
+      - 70
+      - 40
+    big: MARS, ORANGE SKY.
+    big_y: 560
+- text: And they send blue light forward, close to the Sun. So as the Sun sets, a cold blue glow surrounds it.
+  scene:
+    bg: surface
+    colors:
+    - - 60
+      - 100
+      - 170
+    - - 90
+      - 50
+      - 35
+    rows:
+    - l: EARTH SUNSET
+      r: RED
+    - l: MARS SUNSET
+      r: BLUE
+      mark: ok
+    rows_y: 620
+- text: The Sun looks smaller there too. Mars is farther away, so it's about two thirds as wide.
+  caption: From Mars, the Sun looks about 2/3 as wide.
+  scene:
+    bg: surface
+    colors:
+    - - 60
+      - 100
+      - 170
+    - - 90
+      - 50
+      - 35
+    big: 2/3 THE SIZE.
+    big_y: 560
+- text: Send this to someone who loves a good sunset.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who loves a good sunset.
+    share_y: 360
+    nocaptions: true

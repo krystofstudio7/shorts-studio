@@ -1,0 +1,99 @@
+channel: stoic-ember
+id: story-037-cato-barefoot
+series: One Stoic Story
+number: 37
+title: Rome's most respected senator walked out barefoot. On purpose.
+hook: He dressed badly on purpose.
+description: 'Plutarch says Cato the Younger went out barefoot and in a plain dark toga to train himself to be ashamed only of what is truly shameful. One Stoic Story.
+
+  '
+sources:
+- 'Plutarch, Life of Cato the Younger 6 and 44, trans. Bernadotte Perrin (Loeb, 1919), public domain: when bright purple was fashionable, Cato wore dark; he often went out barefoot and without a tunic,
+  training himself to be ashamed only of what was truly shameful. Paraphrased here.'
+lines:
+- text: A senator went out barefoot. On purpose.
+  nocap: true
+  pause: 0.4
+  scene:
+    setting: city
+    figures:
+    - x: 540
+      pose: walking
+      h: 560
+- text: Cato the Younger was one of the most respected men in Rome, and a devoted Stoic.
+  scene:
+    tag: ROME · 1ST CENTURY BC
+    photo:
+      src: assets/stoic/roman-forum-commons-2.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+      pan:
+      - 0.05
+      - 0
+- text: When bright purple togas were in fashion, he wore a plain dark one.
+  scene:
+    setting: city
+    figures:
+    - x: 360
+      pose: standing
+      h: 560
+    - x: 700
+      pose: standing
+      h: 540
+      facing: -1
+    rows:
+    - l: ROME
+      r: BRIGHT PURPLE
+    - l: CATO
+      r: PLAIN DARK
+    rows_y: 520
+- text: He often went out in public barefoot, without a tunic. People laughed. That was the point.
+  scene:
+    setting: city
+    figures:
+    - x: 540
+      pose: walking
+      h: 560
+    big: PEOPLE LAUGHED.
+    big_y: 520
+- text: The historian Plutarch says Cato was training himself to feel shame only for what is truly shameful.
+  scene:
+    setting: black
+    big: ASHAMED ONLY OF WHAT'S WRONG.
+    big_y: 720
+    embers: 1.2
+- text: Not for old clothes. Not for being laughed at. Only for lying, cowardice, cruelty.
+  scene:
+    setting: black
+    rows:
+    - l: OLD CLOTHES
+      r: FINE
+    - l: LAUGHTER
+      r: FINE
+    - l: LYING
+      r: SHAMEFUL
+      mark: ok
+    rows_y: 640
+- text: Try a small version. Do one harmless thing that feels a bit embarrassing. And notice that nothing bad happens.
+  scene:
+    setting: night
+    figures:
+    - x: 540
+      pose: standing
+      h: 540
+- text: Send this to someone who worries what people think.
+  pause: 1.0
+  scene:
+    setting: sea
+    figures:
+    - x: 540
+      ground: 1180
+      pose: standing
+      h: 200
+    share: Send this to someone who worries what people think.
+    share_y: 520
+    nocaptions: true

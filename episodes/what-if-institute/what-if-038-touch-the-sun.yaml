@@ -1,0 +1,108 @@
+channel: what-if-institute
+id: what-if-038-touch-the-sun
+series: What If You
+number: 38
+title: What if you flew closer to the Sun than anything ever? ☀️
+hook: This probe flew through the Sun's atmosphere.
+description: 'Parker Solar Probe passed 6.1 million km from the Sun''s surface at about 690,000 km/h, the fastest object ever built, protected by a heat shield.
+
+  '
+sources:
+- 'NASA, Parker Solar Probe closest approach on 24 December 2024: about 6.1 million km (3.8 million miles) from the solar surface at about 692,000 km/h (430,000 mph), the fastest human-made object. https://science.nasa.gov/mission/parker-solar-probe/'
+- 'NASA/Johns Hopkins APL: the heat shield faces about 980 °C (1,800 °F) while instruments behind it stay near 30 °C (85 °F). https://parkersolarprobe.jhuapl.edu/'
+- 'NASA: the corona is over a million degrees, far hotter than the visible surface (about 5,500 °C); why is still being studied. https://science.nasa.gov/sun/'
+lines:
+- text: This probe flew through the Sun's atmosphere.
+  nocap: true
+  pause: 0.4
+  scene:
+    photo:
+      src: assets/whatif/solar-flare-nasa-1.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+    big: IT SURVIVED.
+    big_y: 760
+- text: On Christmas Eve 2024, Parker Solar Probe passed just six point one million kilometres from the Sun's surface.
+  caption: In December 2024, Parker Solar Probe passed 6.1 million km from the Sun.
+  scene:
+    photo:
+      src: assets/whatif/solar-flare-nasa-2.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.15
+    stat:
+      to: 6.1
+      unit: ' M KM'
+      label: FROM THE SURFACE
+      decimals: 1
+    stat_y: 460
+- text: It was moving at about six hundred and ninety thousand kilometres an hour. The fastest thing humans have ever built.
+  caption: About 690,000 km/h, the fastest thing we've ever built.
+  scene:
+    bg: space
+    stat:
+      to: 690000
+      unit: ' KM/H'
+      label: TOP SPEED
+    stat_y: 520
+    scout:
+      x: 780
+      y: 1050
+      s: 0.6
+      pose: float
+      drift: 40
+- text: Its front shield faces nearly one thousand degrees. Behind it, the instruments stay near room temperature.
+  caption: The shield faces about 980 °C. Behind it, about 30 °C.
+  scene:
+    photo:
+      src: assets/whatif/solar-flare-nasa-3.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    rows:
+    - l: FRONT
+      r: ABOUT 980 °C
+    - l: BEHIND
+      r: ABOUT 30 °C
+      mark: ok
+    rows_y: 420
+- text: Why go there? The Sun's outer atmosphere is over a million degrees, far hotter than the surface below it. We still don't fully know why.
+  caption: The corona is over a million degrees, far hotter than the surface. Nobody fully knows why.
+  scene:
+    bg: space
+    big: HOTTER FURTHER OUT?
+    big_y: 640
+- text: Parker is sampling that air directly, to find out what heats it and what drives the solar wind.
+  scene:
+    photo:
+      src: assets/whatif/solar-flare-nasa-4.jpg
+      focus:
+      - 0.5
+      - 0.5
+      zoom:
+      - 1.0
+      - 1.12
+    big: TASTING THE SUN.
+    big_y: 420
+- text: Send this to someone who thinks nothing survives the Sun.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who thinks nothing survives the Sun.
+    share_y: 360
+    nocaptions: true

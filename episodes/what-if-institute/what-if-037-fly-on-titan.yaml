@@ -1,0 +1,72 @@
+channel: what-if-institute
+id: what-if-037-fly-on-titan
+series: What If You
+number: 37
+title: What if you could fly on Titan? 🟠
+hook: On Titan, you could fly with wings.
+description: 'Saturn''s moon Titan has thick air and weak gravity, so a person with strapped-on wings could fly. NASA''s Dragonfly drone is going there.
+
+  '
+sources:
+- 'NASA, Titan: surface pressure about 1.5 times Earth''s, gravity about 1/7 of Earth''s (0.14 g), surface about -179 °C, lakes and seas of liquid methane and ethane near the poles, methane rain. https://science.nasa.gov/saturn/moons/titan/'
+- 'NASA, Dragonfly: rotorcraft lander planned to launch in 2028 and arrive at Titan in 2034. https://science.nasa.gov/mission/dragonfly/'
+lines:
+- text: On Saturn's moon Titan, you could strap on wings and fly.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: surface
+    colors: [[190, 120, 60], [110, 70, 40]]
+    scout: {x: 540, y: 900, s: 0.9, pose: float}
+- text: Its air is thicker than ours. At the ground, the pressure is about one and a half times Earth's.
+  caption: The air pressure is about 1.5 times Earth's.
+  scene:
+    bg: surface
+    colors: [[190, 120, 60], [110, 70, 40]]
+    stat: {to: 1.5, unit: 'X', label: EARTH'S AIR PRESSURE, decimals: 1}
+    stat_y: 520
+- text: And gravity is weak. You'd weigh about one seventh of what you do on Earth.
+  caption: You'd weigh about 1/7 of your Earth weight.
+  scene:
+    bg: surface
+    colors: [[190, 120, 60], [110, 70, 40]]
+    big: 1/7 OF YOUR WEIGHT.
+    big_y: 560
+    scout: {x: 760, y: 1000, s: 0.7, pose: float, drift: -40}
+- text: Thick air pushes hard on wings, and weak gravity pulls lightly. Flap, and you'd lift off.
+  scene:
+    bg: surface
+    colors: [[190, 120, 60], [110, 70, 40]]
+    rows:
+    - {l: AIR, r: THICK}
+    - {l: GRAVITY, r: WEAK}
+    - {l: YOU, r: FLYING, mark: ok}
+    rows_y: 620
+- text: Dress warmly, though. It's about minus one hundred and seventy-nine degrees.
+  caption: It's about -179 °C.
+  scene:
+    bg: surface
+    colors: [[150, 110, 80], [70, 55, 45]]
+    stat: {to: -179, unit: ' °C', label: AT THE SURFACE}
+    stat_y: 520
+- text: So cold that methane, a gas at home, falls as rain and fills lakes and seas near the poles.
+  scene:
+    bg: descent
+    colors: [[60, 50, 40], [140, 100, 60]]
+    big: IT RAINS METHANE.
+    big_y: 640
+- text: NASA is sending a flying drone called Dragonfly. It should reach Titan in 2034.
+  scene:
+    bg: surface
+    colors: [[190, 120, 60], [110, 70, 40]]
+    scout: {x: 760, y: 1050, s: 0.6, pose: float}
+    big: DRAGONFLY, 2034.
+    big_y: 520
+- text: Send this to someone who always wanted to fly.
+  pause: 1.0
+  scene:
+    bg: space
+    scout: {x: 540, y: 820, s: 0.9, pose: wave}
+    share: Send this to someone who always wanted to fly.
+    share_y: 360
+    nocaptions: true

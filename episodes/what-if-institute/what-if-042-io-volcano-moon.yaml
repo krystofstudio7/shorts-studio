@@ -1,0 +1,107 @@
+channel: what-if-institute
+id: what-if-042-io-volcano-moon
+series: What If You
+number: 42
+title: What if you landed on Io, the volcano moon? 🌋
+hook: This moon has 400 active volcanoes.
+description: 'Jupiter''s moon Io is the most volcanic place in the solar system, heated by Jupiter''s gravity squeezing it. NASA''s Juno flew past it in 2023 and 2024.
+
+  '
+sources:
+- 'NASA, Io: about 400 active volcanoes, the most volcanically active world in the solar system; tidal heating from Jupiter and orbital resonance with Europa and Ganymede; plumes up to about 400 km. https://science.nasa.gov/jupiter/jupiter-moons/io/'
+- 'NASA Juno: close Io flybys on 30 December 2023 and 3 February 2024 at about 1,500 km; Loki Patera lava lake with a glass-smooth crust. https://www.nasa.gov/missions/juno/'
+- 'NASA: radiation at Io is extreme, a lethal dose for a human within hours.'
+lines:
+- text: This moon has four hundred active volcanoes.
+  caption: This moon has 400 active volcanoes.
+  nocap: true
+  pause: 0.4
+  scene:
+    bg: space
+    planet:
+      kind: jupiter
+      r: 300
+      y: 1250
+      spin: 0.06
+    big: 400 VOLCANOES.
+    big_y: 760
+- text: It's the most volcanic place in the whole solar system. Its surface keeps getting painted with new lava.
+  scene:
+    bg: surface
+    colors:
+    - - 200
+      - 170
+      - 60
+    - - 120
+      - 70
+      - 20
+    big: ALWAYS ERUPTING.
+    big_y: 560
+- text: Why? Jupiter's gravity squeezes Io as it orbits. Its neighbour moons keep its orbit stretched, so the squeezing never stops.
+  scene:
+    bg: space
+    planet:
+      kind: jupiter
+      r: 360
+      y: 1150
+      spin: 0.06
+    big: SQUEEZED.
+    big_y: 480
+- text: All that flexing rubs the inside like dough being kneaded, and heats it until rock melts.
+  scene:
+    bg: descent
+    colors:
+    - - 60
+      - 20
+      - 10
+    - - 200
+      - 90
+      - 30
+    big: HEATED BY GRAVITY.
+    big_y: 640
+- text: Some eruptions throw plumes up to about four hundred kilometres into space.
+  caption: Some plumes rise up to about 400 km.
+  scene:
+    bg: space
+    stat:
+      to: 400
+      unit: ' KM'
+      label: PLUME HEIGHT
+    stat_y: 520
+- text: NASA's Juno flew within fifteen hundred kilometres of Io and photographed a giant lava lake with a crust as smooth as glass.
+  caption: Juno flew within about 1,500 km and saw a lava lake smooth as glass.
+  scene:
+    bg: space
+    planet:
+      kind: jupiter
+      r: 300
+      y: 1250
+      spin: 0.06
+    big: SMOOTH AS GLASS.
+    big_y: 520
+- text: Don't stay long. Jupiter's radiation at Io would give you a deadly dose within hours.
+  scene:
+    bg: dark
+    color:
+    - 40
+    - 30
+    - 10
+    big: DEADLY IN HOURS.
+    big_y: 640
+    scout:
+      x: 760
+      y: 1050
+      s: 0.6
+      pose: fall
+- text: Send this to someone who thinks Earth has a lot of volcanoes.
+  pause: 1.0
+  scene:
+    bg: space
+    scout:
+      x: 540
+      y: 820
+      s: 0.9
+      pose: wave
+    share: Send this to someone who thinks Earth has a lot of volcanoes.
+    share_y: 360
+    nocaptions: true

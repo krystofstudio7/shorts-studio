@@ -435,7 +435,7 @@
     },
     "mind-mites/brain-test-029": {
       "yt": {
-        "views": 414,
+        "views": 415,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -467,10 +467,10 @@
     },
     "mind-mites/brain-test-031": {
       "yt": {
-        "views": 658,
+        "views": 660,
         "likes": 4,
         "comments": 0,
-        "shares": null,
+        "shares": 0,
         "reach": null
       },
       "ig": {
@@ -482,6 +482,22 @@
       }
     },
     "mind-mites/brain-test-032": {
+      "yt": {
+        "views": 152,
+        "likes": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      "ig": {
+        "views": 122,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "reach": 108
+      }
+    },
+    "mind-mites/brain-test-033": {
       "yt": {
         "views": 0,
         "likes": 0,
@@ -942,7 +958,7 @@
     },
     "stoic-ember/story-030-dawn-new-year": {
       "yt": {
-        "views": 618,
+        "views": 619,
         "likes": 17,
         "comments": 0,
         "shares": 0,
@@ -958,10 +974,10 @@
     },
     "stoic-ember/story-031-janus-new-year": {
       "yt": {
-        "views": 47,
+        "views": 48,
         "likes": 0,
         "comments": 0,
-        "shares": null,
+        "shares": 0,
         "reach": null
       },
       "ig": {
@@ -973,6 +989,22 @@
       }
     },
     "stoic-ember/story-032-musonius-practice": {
+      "yt": {
+        "views": 32,
+        "likes": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      "ig": {
+        "views": 8,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "reach": 4
+      }
+    },
+    "stoic-ember/story-033-to-himself": {
       "yt": {
         "views": 0,
         "likes": 0,
@@ -1427,7 +1459,7 @@
     "what-if-institute/what-if-031-year-on-mars": {
       "yt": {
         "views": 804,
-        "likes": 8,
+        "likes": 7,
         "comments": 0,
         "shares": 0,
         "reach": null
@@ -1458,10 +1490,10 @@
     },
     "what-if-institute/what-if-033-fireworks-on-the-moon": {
       "yt": {
-        "views": 40,
+        "views": 42,
         "likes": 1,
         "comments": 0,
-        "shares": null,
+        "shares": 0,
         "reach": null
       },
       "ig": {
@@ -1473,6 +1505,22 @@
       }
     },
     "what-if-institute/what-if-034-see-every-star": {
+      "yt": {
+        "views": 45,
+        "likes": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      "ig": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "reach": 0
+      }
+    },
+    "what-if-institute/what-if-035-artemis-free-return": {
       "yt": {
         "views": 0,
         "likes": 0,

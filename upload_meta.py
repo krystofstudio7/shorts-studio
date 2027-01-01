@@ -125,9 +125,29 @@ def instagram_wait_and_publish(ig, cid, token, path):
     return call("POST", f"{GRAPH}/{ig}/media_publish", data={"creation_id": cid, "access_token": token})["id"]
 
 
+def instagram_container(ig, token, data):
+    """Create a Reel container with Instagram's "AI info" label on, since our narration is AI.
+
+    Meta keeps unlabelled realistic AI media out of recommendations to non-followers, and the label can only
+    be set when the container is created. If this Graph version rejects the flag, create the container without it."""
+    global AI_LABEL_OK
+    if AI_LABEL_OK:
+        try:
+            return call("POST", f"{GRAPH}/{ig}/media", data={**data, "is_ai_generated": "true", "access_token": token})
+        except MetaError as e:
+            if "is_ai_generated" not in str(e) and "(#100)" not in str(e):
+                raise
+            AI_LABEL_OK = False
+            print(f"::warning::Instagram rejected the AI label flag ({str(e)[:160]}); posting without it")
+    return call("POST", f"{GRAPH}/{ig}/media", data={**data, "access_token": token})
+
+
+AI_LABEL_OK = True
+
+
 def instagram_from_url(ig, token, url, text, path):
-    cid = call("POST", f"{GRAPH}/{ig}/media", data={"media_type": "REELS", "video_url": url, "caption": text,
-                                                   "share_to_feed": "true", "access_token": token})["id"]
+    cid = instagram_container(ig, token, {"media_type": "REELS", "video_url": url, "caption": text,
+                                          "share_to_feed": "true"})["id"]
     return instagram_wait_and_publish(ig, cid, token, path)
 
 
@@ -135,8 +155,8 @@ def instagram_resumable(ig, token, path, text, tries=6, wait=20):
     """Direct upload. Instagram's upload server rejects the same file at random (ProcessingFailedError,
     error 2207076; about 1 attempt in 3 succeeded in tests on 17 Nov 2026), so retry with a fresh container."""
     for n in range(1, tries + 1):
-        box = call("POST", f"{GRAPH}/{ig}/media", data={"media_type": "REELS", "upload_type": "resumable", "caption": text,
-                                                       "share_to_feed": "true", "access_token": token})
+        box = instagram_container(ig, token, {"media_type": "REELS", "upload_type": "resumable", "caption": text,
+                                              "share_to_feed": "true"})
         try:
             push_bytes(box.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VERSION}/{box['id']}", token, path)
             return instagram_wait_and_publish(ig, box["id"], token, path)

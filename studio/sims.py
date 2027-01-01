@@ -483,7 +483,120 @@ def earth_build(img, cfg, t, st):
     return img
 
 
-SIMS = {"black_hole": black_hole, "tunnel": tunnel, "earth_build": earth_build}
+# ---------------------------------------------------------------- the Great Pyramid, course by course
+PYR_H, PYR_BASE, PYR_BLOCKS, PYR_YEARS = 146.6, 230.3, 2_300_000, 20
+
+
+def _lerp(a, b, k):
+    return tuple(int(x + (y - x) * k) for x, y in zip(a, b))
+
+
+def pyramid_build(img, cfg, t, st):
+    """The Great Pyramid of Khufu rising course by course, seen from a low three-quarter angle.
+
+    cfg: rise [from, to] (fraction of the final 146.6 m height, swept across the line window), casing (0-1, or [from, to] to fade
+    in the white limestone skin), x, y (centre of the base), w (base width in px), hud_y, ramp (bool), boat (bool).
+    Blocks placed and years elapsed follow the volume built: a pyramid holds most of its stone near the bottom.
+    """
+    cx, gy, bw = cfg.get("x", 600), cfg.get("y", 1280), cfg.get("w", 760)
+    h0, h1 = cfg.get("rise", [0, 1])
+    w0, w1 = cfg.get("_win", (0, cfg.get("dur", 6.0)))
+    k = min(max((t - w0) / max(w1 - w0, 0.1), 0), 1)
+    k = ease(k) if cfg.get("ease", True) else k
+    h = h0 + (h1 - h0) * k                      # fraction of the final height
+    vol = 1 - (1 - h) ** 3                      # fraction of the stone in place
+    cs = cfg.get("casing", 0)
+    casing = float(cs[0] + (cs[1] - cs[0]) * k) if isinstance(cs, (list, tuple)) else float(cs)
+    img = img.copy()
+    d = ImageDraw.Draw(img, "RGBA")
+    # desert floor and the Nile
+    d.rectangle([0, gy, W, H], fill=(196, 160, 104))
+    d.polygon([(0, gy + 150), (W, gy + 90), (W, gy + 190), (0, gy + 260)], fill=(52, 98, 140))
+    d.line([(0, gy + 150), (W, gy + 90)], fill=(120, 170, 200), width=3)
+    ph = bw * PYR_H / PYR_BASE                  # full height in px
+    depth = bw * 0.16                           # how far the right face recedes
+    apex = (cx + depth * 0.25, gy - ph)
+    L, R, B = (cx - bw / 2, gy), (cx + bw / 2 - depth, gy), (cx + bw / 2, gy - depth * 0.35)
+
+    def at(p, q, f):
+        return (p[0] + (apex[0] - p[0]) * f, p[1] + (apex[1] - p[1]) * f) if q is None else None
+
+    # ghost outline of the finished pyramid
+    d.polygon([L, R, apex], fill=(255, 255, 255, 28), outline=(255, 255, 255, 150), width=3)
+    d.polygon([R, B, apex], fill=(255, 255, 255, 14), outline=(255, 255, 255, 110), width=3)
+    if h > 0.001:
+        Lh, Rh, Bh = at(L, None, h), at(R, None, h), at(B, None, h)
+        sand_l, sand_r = (214, 176, 116), (164, 128, 82)
+        white_l, white_r = (246, 240, 226), (200, 192, 178)
+        cl, cr = _lerp(sand_l, white_l, casing), _lerp(sand_r, white_r, casing)
+        d.polygon([L, R, Rh, Lh], fill=cl)
+        d.polygon([R, B, Bh, Rh], fill=cr)
+        # courses of stone: lines every ~1.4 m, fading out as the smooth casing goes on
+        a = int(150 * (1 - casing))
+        if a > 8:
+            n = int(h * PYR_H / 2.8)
+            for i in range(1, n + 1):
+                f = i * 2.8 / PYR_H
+                p, q, r = at(L, None, f), at(R, None, f), at(B, None, f)
+                d.line([p, q], fill=(120, 90, 55, a), width=2)
+                d.line([q, r], fill=(90, 66, 40, a), width=2)
+            # stagger the vertical joints on the front face so it reads as blocks
+            rng = np.random.default_rng(3)
+            for i in range(n):
+                f0, f1 = i * 2.8 / PYR_H, (i + 1) * 2.8 / PYR_H
+                p0, q0 = at(L, None, f0), at(R, None, f0)
+                for u in rng.uniform(0, 1, 9):
+                    x = p0[0] + (q0[0] - p0[0]) * u
+                    if at(L, None, f1)[0] < x < at(R, None, f1)[0]:
+                        d.line([(x, p0[1]), (x, at(L, None, f1)[1])], fill=(120, 90, 55, a // 2), width=1)
+        if h < 0.995:
+            # the working platform on top, with tiny workers
+            d.polygon([Lh, Rh, Bh, (Lh[0] + (Bh[0] - Rh[0]), Lh[1] + (Bh[1] - Rh[1]))], fill=(226, 190, 130))
+            rng = np.random.default_rng(int(t * 6))
+            for _ in range(6):
+                u = rng.uniform(0.1, 0.9)
+                x, y = Lh[0] + (Rh[0] - Lh[0]) * u, Lh[1] - 3
+                d.rectangle([x - 2, y - 9, x + 2, y], fill=(60, 40, 25))
+        elif cfg.get("capstone", True):
+            g = 0.5 + 0.5 * math.sin(t * 4)
+            d.polygon([at(L, None, 0.97), at(R, None, 0.97), apex], fill=_lerp((230, 190, 80), (255, 235, 150), g))
+    # ramp: drawn as a ghost, because nobody knows its exact shape
+    if cfg.get("ramp", True) and 0.02 < h < 0.98:
+        top = at(L, None, h)
+        foot = (max(20, L[0] - bw * 0.22), gy)
+        d.polygon([foot, (foot[0] + 70, gy), (top[0] + 40, top[1]), (top[0] - 10, top[1])], fill=(170, 130, 85, 150))
+        for j in range(4):  # sleds of stone being dragged up
+            u = ((t * 0.18) + j / 4) % 1
+            x, y = foot[0] + 30 + (top[0] + 10 - foot[0] - 30) * u, gy + (top[1] - gy) * u
+            d.rectangle([x - 12, y - 18, x + 12, y - 2], fill=(222, 200, 160), outline=(110, 85, 55))
+        d.text((max(30, foot[0]), gy + 18), "RAMP? (DEBATED)", font=_hud_font(26), fill=(255, 255, 255, 200))
+    # a cargo boat with limestone from the Tura quarries across the river
+    if cfg.get("boat", True):
+        bx = (t * 40) % (W + 300) - 150
+        by = gy + 170 - bx * 0.06
+        d.polygon([(bx - 70, by), (bx + 70, by), (bx + 50, by + 22), (bx - 50, by + 22)], fill=(110, 70, 40))
+        d.rectangle([bx - 30, by - 22, bx + 30, by], fill=(236, 228, 210))
+        d.line([(bx - 46, by), (bx - 46, by - 70)], fill=(90, 60, 35), width=4)
+    # game HUD
+    hx, hy = 70, cfg.get("hud_y", 1500)
+    d.rounded_rectangle([hx, hy, W - hx, hy + 260], 26, fill=(8, 12, 30, 235), outline=(255, 210, 60), width=4)
+    fl_, fv = _hud_font(30), _hud_font(54)
+    cols = [("YEAR", f"{max(1, math.ceil(vol * PYR_YEARS - 1e-9)) if h > 0 else 0}/{PYR_YEARS}"),
+            ("BLOCKS", f"{vol * PYR_BLOCKS / 1e6:.2f}M"),
+            ("HEIGHT", f"{h * PYR_H:.0f} M")]
+    cw = (W - 2 * hx - 80) / 3
+    for i, (lab, val) in enumerate(cols):
+        x = hx + 40 + i * cw
+        d.text((x, hy + 26), lab, font=fl_, fill=(170, 180, 210))
+        d.text((x, hy + 66), val, font=fv, fill=(255, 255, 255))
+    bx0, bx1, by = hx + 40, W - hx - 40, hy + 190
+    d.text((bx0, by - 40), "STONE IN PLACE", font=_hud_font(26), fill=(255, 210, 60))
+    d.rounded_rectangle([bx0, by, bx1, by + 18], 9, fill=(30, 36, 70))
+    d.rounded_rectangle([bx0, by, max(bx0 + 18, bx0 + (bx1 - bx0) * vol), by + 18], 9, fill=(255, 140, 60))
+    return img
+
+
+SIMS = {"black_hole": black_hole, "tunnel": tunnel, "earth_build": earth_build, "pyramid_build": pyramid_build}
 
 
 def draw(img, cfg, t, st):

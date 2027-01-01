@@ -222,23 +222,44 @@ def meta_health(rep):
     return pages
 
 
+# Meta renames and retires Reel metrics; asking for one bad name fails the whole call ("(#100) The value
+# must be a valid insights metric"). So ask for each metric on its own and fall back to the next candidate.
+FB_METRICS = {"views": ["fb_reels_total_plays", "blue_reels_play_count", "post_video_views"],
+              "reach": ["post_impressions_unique", "post_video_views_unique"]}
+
+
 def facebook_stats(rows, pages, rep):
     from upload_meta import GRAPH, MetaError, call
-    failed = 0
+    failed, bad, last = 0, set(), None
     for r in rows:
         page = (pages or {}).get(r["channel"])
         if not (r.get("facebook_id") and page):
             continue
-        try:
-            data = call("GET", f"{GRAPH}/{r['facebook_id']}/video_insights",
-                        params={"metric": "blue_reels_play_count,post_impressions_unique", "access_token": page["page_token"]})
-            vals = {m["name"]: (m.get("values") or [{}])[0].get("value", 0) for m in data.get("data", [])}
-            r["fb"] = {"views": int(vals.get("blue_reels_play_count", 0)), "reach": int(vals.get("post_impressions_unique", 0))}
-        except (MetaError, requests.RequestException) as e:
+        got = {}
+        for key, names in FB_METRICS.items():
+            for name in names:
+                if name in bad:
+                    continue
+                try:
+                    data = call("GET", f"{GRAPH}/{r['facebook_id']}/video_insights",
+                                params={"metric": name, "access_token": page["page_token"]})
+                except (MetaError, requests.RequestException) as e:
+                    if "valid insights metric" in str(e):
+                        bad.add(name)
+                        continue
+                    last = e
+                    break
+                vals = [(m.get("values") or [{}])[0].get("value", 0) for m in data.get("data", [])]
+                if vals:
+                    got[key] = int(vals[0] or 0)
+                    break
+        if got:
+            r["fb"] = {"views": got.get("views", 0), "reach": got.get("reach")}
+        else:
             failed += 1
-            last = e
     if failed:
-        rep.warn("Facebook", f"Reel insights failed for {failed} video(s): `{str(last)[:160]}`")
+        why = f"`{str(last)[:160]}`" if last else "no metric name worked: " + ", ".join(sorted(bad))
+        rep.warn("Facebook", f"Reel insights failed for {failed} video(s): {why}")
 
 
 # ---------------------------------------------------------------- how today's videos look
@@ -361,12 +382,30 @@ def todays_videos(rep, today, videos_dir, day_dir):
 
 # ---------------------------------------------------------------- performance
 
-def snapshot(rows, subs):
+COUNTERS = ("views", "likes", "comments", "shares", "reach")
+
+
+def snapshot(rows, subs, prev=None, rep=None):
+    """Lifetime counters never go down. Instagram sometimes answers 0 for one metric of a Reel (14 Dec 2026:
+    32 of 42 Reels at once, with other metrics of the same Reel intact), so keep yesterday's value then."""
     snap = {"date": str(TODAY), "subs": subs, "videos": {}}
+    held = {}
     for r in rows:
-        v = {p: {k: r[p].get(k) for k in ("views", "likes", "comments", "shares", "reach")} for p, _ in PLATFORMS if r.get(p)}
+        key = f"{r['channel']}/{r['id']}"
+        v = {p: {k: r[p].get(k) for k in COUNTERS} for p, _ in PLATFORMS if r.get(p)}
+        for p, m in v.items():
+            old = ((prev or {}).get("videos", {}).get(key, {}).get(p) or {})
+            for k in COUNTERS:
+                if isinstance(old.get(k), (int, float)) and (m.get(k) is None or m[k] < old[k]):
+                    m[k] = old[k]
+                    held.setdefault(p, set()).add(key)
         if v:
-            snap["videos"][f"{r['channel']}/{r['id']}"] = v
+            snap["videos"][key] = v
+    names = dict(PLATFORMS)
+    for p, keys in held.items():
+        if rep:
+            rep.warn(names.get(p, p), f"{len(keys)} video(s) came back with lower numbers than yesterday; "
+                                       "kept yesterday's (a lifetime count can't drop, so it's an API glitch).")
     return snap
 
 
@@ -479,8 +518,8 @@ def main():
         rep.warn("Instagram", f"reading Reel insights failed: `{str(e)[:200]}`")
     if pages:
         facebook_stats(rows, pages, rep)
-    snap = snapshot(rows, subs)
     prev = previous_snapshot()
+    snap = snapshot(rows, subs, prev, rep)
     with open(os.path.join(day_dir, "stats.json"), "w") as f:
         json.dump(snap, f, indent=2)
     perf = performance_md(rows, snap, prev, yesterday)
